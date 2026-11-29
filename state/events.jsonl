@@ -1723,3 +1723,12 @@
 {"d": "2026-11-28", "k": "supervin|domaine-louis-lequin-et-fils-santenay-vieilles-vignes-2016", "e": "gone"}
 {"d": "2026-11-28", "k": "supervin|parusso-mosconi-barolo-2018-i-traekasse", "e": "gone"}
 {"d": "2026-11-28", "k": "supervin|tesch-riesling-t-nahe-2022", "e": "gone"}
+{"d": "2026-11-29", "k": "supervin|prosper-maufoux-macon-ige-grand-terroir-2024", "e": "chg", "ps": 129.95, "p6": null, "p12": null}
+{"d": "2026-11-29", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-aligote-2024-1635136", "e": "chg", "ps": 190.0, "p6": null, "p12": null}
+{"d": "2026-11-29", "k": "jyskvin|https://www.jyskvin.dk/barolo-cannubi-2018-2410736", "e": "chg", "ps": 670.0, "p6": null, "p12": null}
+{"d": "2026-11-29", "k": "jyskvin|https://www.jyskvin.dk/kinki-2023-3181736", "e": "chg", "ps": 330.0, "p6": null, "p12": null}
+{"d": "2026-11-29", "k": "jyskvin|https://www.jyskvin.dk/tormenta-2022-3177636", "e": "chg", "ps": 389.0, "p6": null, "p12": null}
+{"d": "2026-11-29", "k": "uhrskov|https://www.uhrskov-vine.dk/bourgogne-aligote-le-chapitre-2025-gramont", "e": "new", "ps": 199.0, "p6": null, "p12": null}
+{"d": "2026-11-29", "k": "uhrskov|https://www.uhrskov-vine.dk/savigny-les-beaunes-aux-vergelesses-2025-gramont", "e": "new", "ps": 380.0, "p6": null, "p12": null}
+{"d": "2026-11-29", "k": "uhrskov|https://www.uhrskov-vine.dk/bourgogne-chard-cuvee-reserve-2022-roche-de-bellene", "e": "chg", "ps": 259.0, "p6": 135.0, "p12": null}
+{"d": "2026-11-29", "k": "uhrskov|https://www.uhrskov-vine.dk/mercurey-vielles-vignes-2023-tupinier-bautista", "e": "gone"}
