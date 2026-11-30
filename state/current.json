@@ -16,16 +16,16 @@
 "jyskvin|https://www.jyskvin.dk/auxey-duresses-1er-cru-le-bas-des-duresses-2022-1586936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Auxey Duresses 1er Cru 'Le Bas des Duresses'… DOMAINE DENIS CARRÉ, FRANKRIG 275,00 DKK v/1 stk. 465,00 DKK Tilbud Denne pris udløber om: 0 d",
+"name": "Auxey Duresses 1er Cru 'Le Bas des Duresses'… DOMAINE DENIS CARRÉ, FRANKRIG 415,00 DKK v/3 stk. 465,00 DKK v/1 stk.",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/auxey-duresses-1er-cru-le-bas-des-duresses-2022-1586936",
-"ps": 275.0,
+"ps": 415.0,
 "p6": null,
 "p12": null,
-"before": 465.0,
-"exp": "2026-11-29",
+"before": null,
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/auxey-duresses-1er-cru-le-bas-des-duresses-2023-1608836": {
 "shop": "jyskvin",
@@ -333,7 +333,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-27",
-"since": "2026-11-29"
+"since": "2026-11-29",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/barolo-del-comune-la-morra-2021-2392336": {
 "shop": "jyskvin",
@@ -473,7 +474,8 @@
 "before": 365.0,
 "exp": "2026-11-29",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
@@ -492,16 +494,16 @@
 "jyskvin|https://www.jyskvin.dk/barolo-noi-2019-2410636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point James Suckling 94 point Robert Parker’s Wine Advocate Barolo, Noi 2019 VIRNA BORGOGNO, ITALIEN 179,00 DKK v/6 stk. 355,00 DKK v/1 s",
+"name": "94 point James Suckling 94 point Robert Parker’s Wine Advocate Barolo, Noi 2019 VIRNA BORGOGNO, ITALIEN 319,00 DKK v/6 stk. 355,00 DKK v/1 s",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-noi-2019-2410636",
 "ps": 355.0,
-"p6": 179.0,
+"p6": 319.0,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-27"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/barolo-riserva-runcot-2020-2404136": {
 "shop": "jyskvin",
@@ -535,30 +537,30 @@
 "jyskvin|https://www.jyskvin.dk/beaune-1er-cru-les-tuvilains-2023-1609236": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Beaune 1er Cru 'Les Tuvilains' 2023 DOMAINE DENIS CARRÉ, FRANKRIG 285,00 DKK v/1 stk. 455,00 DKK Tilbud Denne pris udløber om: 0 dage 17 tim",
+"name": "Beaune 1er Cru 'Les Tuvilains' 2023 DOMAINE DENIS CARRÉ, FRANKRIG 400,00 DKK v/3 stk. 455,00 DKK v/1 stk.",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/beaune-1er-cru-les-tuvilains-2023-1609236",
-"ps": 285.0,
-"p6": null,
-"p12": null,
-"before": 455.0,
-"exp": "2026-11-29",
-"first": "2026-11-24",
-"since": "2026-11-25"
-},
-"jyskvin|https://www.jyskvin.dk/bourgogne-aligote-2024-1635136": {
-"shop": "jyskvin",
-"src": "jyskvin_tilbud.json",
-"name": "Bourgogne Aligoté 2024 DOMAINE GRIVOT-GOISOT, FRANKRIG 190,00 DKK v/1 stk. Udsolgt",
-"group": "bourgogne",
-"url": "https://www.jyskvin.dk/bourgogne-aligote-2024-1635136",
-"ps": 190.0,
+"ps": 400.0,
 "p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-29"
+"since": "2026-11-30"
+},
+"jyskvin|https://www.jyskvin.dk/bourgogne-aligote-2024-1635136": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Bourgogne Aligoté 2024 DOMAINE GRIVOT-GOISOT, FRANKRIG 165,00 DKK v/6 stk. 190,00 DKK v/1 stk. Udsolgt",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/bourgogne-aligote-2024-1635136",
+"ps": 190.0,
+"p6": 165.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-11-24",
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136": {
 "shop": "jyskvin",
@@ -577,30 +579,30 @@
 "jyskvin|https://www.jyskvin.dk/bourgogne-chardonnay-2023-1587536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Houlbergs Vinblog Bourgogne Chardonnay 2023 DOMAINE SORINE, FRANKRIG 175,00 DKK v/3 stk. 285,00 DKK v/1 stk. Tilbud Denne pris udløber om: 0",
+"name": "Houlbergs Vinblog Bourgogne Chardonnay 2023 DOMAINE SORINE, FRANKRIG 255,00 DKK v/3 stk. 285,00 DKK v/1 stk.",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/bourgogne-chardonnay-2023-1587536",
-"ps": 175.0,
+"ps": 255.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/bourgogne-chardonnay-cotes-d-auxerre-2023-1593236": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "93 point Vin.connaisseur Houlbergs Vinblog Bourgogne Chardonnay, Côtes d'… DOMAINE GRIVOT-GOISOT, FRANKRIG 125,00 DKK v/6 stk. 215,00 DKK v/",
+"name": "93 point Vin.connaisseur Houlbergs Vinblog Bourgogne Chardonnay, Côtes d'… DOMAINE GRIVOT-GOISOT, FRANKRIG 189,00 DKK v/6 stk. 215,00 DKK v/",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/bourgogne-chardonnay-cotes-d-auxerre-2023-1593236",
 "ps": 215.0,
-"p6": 125.0,
+"p6": 189.0,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-27"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/bourgogne-chardonnay-cuvee-elegance-2023-1596936": {
 "shop": "jyskvin",
@@ -614,7 +616,8 @@
 "before": 360.0,
 "exp": "2026-11-29",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/bourgogne-hautes-cotes-de-nuits-cuvee-des-copains-2023-1596636": {
 "shop": "jyskvin",
@@ -628,7 +631,8 @@
 "before": 360.0,
 "exp": "2026-11-29",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/bourgogne-pinot-noir-2023-1587836": {
 "shop": "jyskvin",
@@ -647,16 +651,16 @@
 "jyskvin|https://www.jyskvin.dk/bourgogne-rouge-les-lormes-2023-1608936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "92 point Vin.connaisseur 92 point Rasmus Christensen - Winewherever Bourgogne Rouge 'Les Lormes' 2023 DOMAINE DENIS CARRÉ, FRANKRIG 159,00 D",
+"name": "92 point Vin.connaisseur 92 point Rasmus Christensen - Winewherever Bourgogne Rouge 'Les Lormes' 2023 DOMAINE DENIS CARRÉ, FRANKRIG 235,00 D",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/bourgogne-rouge-les-lormes-2023-1608936",
-"ps": 265.0,
-"p6": 159.0,
+"ps": 235.0,
+"p6": null,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-25"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/camino-de-los-arrieros-2022-3187636": {
 "shop": "jyskvin",
@@ -784,7 +788,8 @@
 "before": 2190.0,
 "exp": "2026-11-29",
 "first": "2026-11-28",
-"since": "2026-11-28"
+"since": "2026-11-28",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/chassagne-montrachet-cuvee-heritage-2021-1567436": {
 "shop": "jyskvin",
@@ -966,7 +971,8 @@
 "before": 745.0,
 "exp": "2026-11-29",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2022-1520636": {
 "shop": "jyskvin",
@@ -1148,7 +1154,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-29"
+"since": "2026-11-29",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-avene-2023-2388036": {
 "shop": "jyskvin",
@@ -1167,44 +1174,44 @@
 "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-avene-2024-2407736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "93 point James Suckling Nr. 3 | 100-150 | Nebbiolo-test Berl... Langhe Nebbiolo, Avene 2024 MASSIMO RIVETTI, ITALIEN 145,00 DKK v/6 stk. 175",
+"name": "93 point James Suckling Nr. 3 | 100-150 | Nebbiolo-test Berl... Langhe Nebbiolo, Avene 2024 MASSIMO RIVETTI, ITALIEN 109,95 DKK v/6 stk. 175",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/langhe-nebbiolo-avene-2024-2407736",
 "ps": 175.0,
-"p6": 145.0,
+"p6": 109.95,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-il-2020-2411636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "90 point Robert Parker’s Wine Advocate Langhe Nebbiolo \"Il\" 2020 VIRNA BORGOGNO, ITALIEN 99,95 DKK v/6 stk. 245,00 DKK v/1 stk. Tilbud Denne",
+"name": "90 point Robert Parker’s Wine Advocate Langhe Nebbiolo \"Il\" 2020 VIRNA BORGOGNO, ITALIEN 219,00 DKK v/6 stk. 245,00 DKK v/1 stk.",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/langhe-nebbiolo-il-2020-2411636",
 "ps": 245.0,
-"p6": 99.95,
+"p6": 219.0,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-27"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-il-2021-2410536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "91 point James Suckling Langhe Nebbiolo \"Il\" 2021 VIRNA BORGOGNO, ITALIEN 99,95 DKK v/6 stk. 245,00 DKK v/1 stk. Tilbud Denne pris udløber o",
+"name": "91 point James Suckling Langhe Nebbiolo \"Il\" 2021 VIRNA BORGOGNO, ITALIEN 219,00 DKK v/6 stk. 245,00 DKK v/1 stk.",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/langhe-nebbiolo-il-2021-2410536",
 "ps": 245.0,
-"p6": 99.95,
+"p6": 219.0,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-27"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-magnum-2024-2398044": {
 "shop": "jyskvin",
@@ -1336,30 +1343,30 @@
 "jyskvin|https://www.jyskvin.dk/matilda-nieves-2023-3185736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Vinhjernen TESTVINDER Din Vin Guide Matilda Nieves 2023 BODEGAS RECTORAL DE AMANDI, SPANIEN 99,95 DKK v/6 stk. 155,00 DKK v/1 stk. Tilbud De",
+"name": "Vinhjernen TESTVINDER Din Vin Guide Matilda Nieves 2023 BODEGAS RECTORAL DE AMANDI, SPANIEN 115,00 DKK v/6 stk. 155,00 DKK v/1 stk.",
 "group": "galicien_bierzo",
 "url": "https://www.jyskvin.dk/matilda-nieves-2023-3185736",
 "ps": 155.0,
-"p6": 99.95,
+"p6": 115.0,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-27"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/mazis-chambertin-grand-cru-2022-1555636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "96 point The World of Fine Wine 94-96 point Vinous Mazis-Chambertin Grand Cru 2022 DOMAINE TORTOCHOT, FRANKRIG 1.950,00 DKK v/1 stk. 3.130,0",
+"name": "96 point The World of Fine Wine 94-96 point Vinous Mazis-Chambertin Grand Cru 2022 DOMAINE TORTOCHOT, FRANKRIG 2.700,00 DKK v/2 stk. 3.130,0",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/mazis-chambertin-grand-cru-2022-1555636",
-"ps": 1950.0,
+"ps": 2700.0,
 "p6": null,
 "p12": null,
-"before": 3130.0,
-"exp": "2026-11-29",
+"before": null,
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-28"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/melaphyr-riesling-trocken-2025-4279636": {
 "shop": "jyskvin",
@@ -1534,16 +1541,16 @@
 "jyskvin|https://www.jyskvin.dk/niederhauser-hermannshohle-riesling-trocken-2025-4282936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "96 point Stuart Pigott 93 point Din Vin Guide Niederhäuser Hermannshöhle Riesl… WEINGUT JAKOB SCHNEIDER, TYSKLAND 125,00 DKK v/6 stk. 210,00",
+"name": "96 point Stuart Pigott 93 point Din Vin Guide Niederhäuser Hermannshöhle Riesl… WEINGUT JAKOB SCHNEIDER, TYSKLAND 189,00 DKK v/3 stk. 210,00",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/niederhauser-hermannshohle-riesling-trocken-2025-4282936",
-"ps": 210.0,
-"p6": 125.0,
+"ps": 189.0,
+"p6": null,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-26"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/niederhauser-hermannshohle-riesling-trocken-magnus-2024-4274736": {
 "shop": "jyskvin",
@@ -1781,7 +1788,8 @@
 "before": 530.0,
 "exp": "2026-11-29",
 "first": "2026-11-27",
-"since": "2026-11-27"
+"since": "2026-11-27",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/pommard-1er-cru-les-charmots-2024-1644236": {
 "shop": "jyskvin",
@@ -1851,7 +1859,8 @@
 "before": 409.0,
 "exp": "2026-11-29",
 "first": "2026-11-28",
-"since": "2026-11-28"
+"since": "2026-11-28",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/pouilly-fuisse-les-raidillons-2021-1545936": {
 "shop": "jyskvin",
@@ -2108,16 +2117,16 @@
 "jyskvin|https://www.jyskvin.dk/riesling-spatlese-piesporter-goldtropfchen-2022-4267836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Riesling Spätlese, Piesporter Goldtröpfc… WEINGUT JOSEF ROSCH, TYSKLAND 175,00 DKK v/3 stk. 275,00 DKK v/1 stk. Tilbud Denne pris udløber om",
+"name": "Riesling Spätlese, Piesporter Goldtröpfc… WEINGUT JOSEF ROSCH, TYSKLAND 245,00 DKK v/3 stk. 275,00 DKK v/1 stk.",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/riesling-spatlese-piesporter-goldtropfchen-2022-4267836",
-"ps": 175.0,
+"ps": 245.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/riesling-steil-und-steinig-2023-4277236": {
 "shop": "jyskvin",
@@ -2150,16 +2159,16 @@
 "jyskvin|https://www.jyskvin.dk/riesling-trocken-dhroner-hofberg-2023-4265136": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "93 point Vinexpressen Riesling Trocken, Dhroner Hofberg 2023 WEINGUT JOSEF ROSCH, TYSKLAND 149,00 DKK v/6 stk. 245,00 DKK v/1 stk. Tilbud De",
+"name": "93 point Vinexpressen Riesling Trocken, Dhroner Hofberg 2023 WEINGUT JOSEF ROSCH, TYSKLAND 219,00 DKK v/3 stk. 245,00 DKK v/1 stk.",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/riesling-trocken-dhroner-hofberg-2023-4265136",
-"ps": 245.0,
-"p6": 149.0,
+"ps": 219.0,
+"p6": null,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/riesling-trocken-forster-2023-4273436": {
 "shop": "jyskvin",
@@ -2402,16 +2411,16 @@
 "jyskvin|https://www.jyskvin.dk/robert-weil-riesling-trocken-2025-4279936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Vinexpressen GODT KØB Din Vin Guide Robert Weil, Riesling Trocken 2025 WEINGUT ROBERT WEIL, TYSKLAND 89,95 DKK v/6 stk. 139,95 DKK v/1 stk. ",
+"name": "Vinexpressen GODT KØB Din Vin Guide Robert Weil, Riesling Trocken 2025 WEINGUT ROBERT WEIL, TYSKLAND 99,95 DKK v/6 stk. 139,95 DKK v/1 stk.",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/robert-weil-riesling-trocken-2025-4279936",
 "ps": 139.95,
-"p6": 89.95,
+"p6": 99.95,
 "p12": null,
 "before": null,
-"exp": "2026-11-29",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-25"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/roc-2023-3196536": {
 "shop": "jyskvin",
@@ -2444,16 +2453,16 @@
 "jyskvin|https://www.jyskvin.dk/rottgen-riesling-trocken-2023-4274036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "92 point Mosel Fine Wines Röttgen, Riesling Trocken 2023 WEINGUT FRIES, TYSKLAND 250,00 DKK v/1 stk. 380,00 DKK Tilbud Denne pris udløber om",
+"name": "92 point Mosel Fine Wines Röttgen, Riesling Trocken 2023 WEINGUT FRIES, TYSKLAND 340,00 DKK v/3 stk. 380,00 DKK v/1 stk.",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/rottgen-riesling-trocken-2023-4274036",
-"ps": 250.0,
+"ps": 340.0,
 "p6": null,
 "p12": null,
-"before": 380.0,
-"exp": "2026-11-29",
+"before": null,
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/rully-blanc-2023-1588936": {
 "shop": "jyskvin",
@@ -2677,7 +2686,8 @@
 "before": null,
 "exp": "2026-11-29",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/tinto-barrica-2023-3196736": {
 "shop": "jyskvin",
@@ -2696,16 +2706,16 @@
 "jyskvin|https://www.jyskvin.dk/tormenta-2022-3177636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "96 point René Langdahl 95 point Robert Parker’s Wine Advocate Tormenta 2022 VERONICA ORTEGA, SPANIEN 389,00 DKK v/1 stk. Udsolgt",
+"name": "96 point René Langdahl 95 point Robert Parker’s Wine Advocate Tormenta 2022 VERONICA ORTEGA, SPANIEN 349,00 DKK v/3 stk. 389,00 DKK v/1 stk.",
 "group": "galicien_bierzo",
 "url": "https://www.jyskvin.dk/tormenta-2022-3177636",
-"ps": 389.0,
+"ps": 349.0,
 "p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-29"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/tormenta-2023-3196236": {
 "shop": "jyskvin",
@@ -2780,16 +2790,16 @@
 "jyskvin|https://www.jyskvin.dk/uhlen-riesling-trocken-2021-4260936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Rasmus Christensen - Winewherever Uhlen, Riesling Trocken 2021 WEINGUT FRIES, TYSKLAND 290,00 DKK v/1 stk. 450,00 DKK Tilbud Denne ",
+"name": "94 point Rasmus Christensen - Winewherever Uhlen, Riesling Trocken 2021 WEINGUT FRIES, TYSKLAND 405,00 DKK v/3 stk. 450,00 DKK v/1 stk.",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/uhlen-riesling-trocken-2021-4260936",
-"ps": 290.0,
+"ps": 405.0,
 "p6": null,
 "p12": null,
-"before": 450.0,
-"exp": "2026-11-29",
+"before": null,
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-30"
 },
 "jyskvin|https://www.jyskvin.dk/uhlen-riesling-trocken-2023-4273836": {
 "shop": "jyskvin",
@@ -3375,7 +3385,7 @@
 "laudrup|https://laudrup.dk/products/rebholz-riesling-spatlese-kastanienbusch-vdp-grosse-lage": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 49% SIDSTE CHANCE SPAR 49% SIDSTE CHANCE Tyskland | Pfalz | Riesling 2018 Rebholz Riesling Spätlese Kastanienbusch VDP Grosse Lage 309,",
+"name": "UDSOLGT SIDSTE CHANCE UDSOLGT SIDSTE CHANCE Tyskland | Pfalz | Riesling 2018 Rebholz Riesling Spätlese Kastanienbusch VDP Grosse Lage 309,00",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/rebholz-riesling-spatlese-kastanienbusch-vdp-grosse-lage",
 "ps": 309.0,
@@ -4157,7 +4167,8 @@
 "before": 399.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-26"
+"since": "2026-11-26",
+"gone": "2026-11-30"
 },
 "supervin|chateau-de-melin-hautes-cotes-de-beaune-blanc-2024-bio": {
 "shop": "supervin",
@@ -5041,7 +5052,8 @@
 "before": 299.95,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-28"
+"since": "2026-11-28",
+"gone": "2026-11-30"
 },
 "supervin|domaine-les-vignes-devant-rully-les-varots-rouge-2024": {
 "shop": "supervin",
@@ -5687,7 +5699,8 @@
 "before": 1499.95,
 "exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-11-30"
 },
 "supervin|domaine-tremeaux-mercurey-2024": {
 "shop": "supervin",
@@ -6290,7 +6303,8 @@
 "before": 1869.7,
 "exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-11-30"
 },
 "supervin|jc-guyaux-batard-montrachet-grand-cru-2020": {
 "shop": "supervin",
@@ -7623,7 +7637,8 @@
 "before": 229.95,
 "exp": null,
 "first": "2026-11-26",
-"since": "2026-11-29"
+"since": "2026-11-29",
+"gone": "2026-11-30"
 },
 "supervin|prosper-maufoux-macon-rouge-2024": {
 "shop": "supervin",
@@ -19373,6 +19388,34 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/nsg-creux-fraiche-2025-gramont": {
+"shop": "uhrskov",
+"src": "uhrskov_hvid.json",
+"name": "Machard de Gramont Nuits-Saint-Georges Blanc Creux Fraiche Eux 2025 Machard De Gramont ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/nsg-creux-fraiche-2025-gramont",
+"ps": 450.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-11-30",
+"since": "2026-11-30"
+},
+"uhrskov|https://www.uhrskov-vine.dk/nsg-les-damodes-2025-gramont": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Machard de Gramont Nuits-Saint-Georges Les Damodes 2025 Machard De Gramont ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/nsg-les-damodes-2025-gramont",
+"ps": 630.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-11-30",
+"since": "2026-11-30"
+},
 "uhrskov|https://www.uhrskov-vine.dk/nuits-saint-georges-1-cru-2021-aux-boudots-lucien-le-moine": {
 "shop": "uhrskov",
 "src": "uhrskov.json",
@@ -20045,6 +20088,34 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/pommard-2016-les-rugiens-1er-cru-fracois-gaunoux-1": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Francois Gaunoux Pommard 2016 1er CRU Les Rugiens, Domaine Francois Gaunoux ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/pommard-2016-les-rugiens-1er-cru-fracois-gaunoux-1",
+"ps": 1199.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-11-30",
+"since": "2026-11-30"
+},
+"uhrskov|https://www.uhrskov-vine.dk/pommard-2018-les-rugiens-1er-cru-fracois-gaunoux": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Francois Gaunoux Pommard 2018 1er CRU Les Rugiens, Domaine Francois Gaunoux ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/pommard-2018-les-rugiens-1er-cru-fracois-gaunoux",
+"ps": 1199.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-11-30",
+"since": "2026-11-30"
+},
 "uhrskov|https://www.uhrskov-vine.dk/pommard-2019-1er-cru-les-epenots-fracois-gaunoux": {
 "shop": "uhrskov",
 "src": "uhrskov.json",
@@ -20099,7 +20170,22 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-11-30"
+},
+"uhrskov|https://www.uhrskov-vine.dk/pommard-2022-les-tavannes-fracois-gaunoux": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Francois Gaunoux Pommard 2022 Les Tavannes, Domaine Francois Gaunoux ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/pommard-2022-les-tavannes-fracois-gaunoux",
+"ps": 499.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-11-30",
+"since": "2026-11-30"
 },
 "uhrskov|https://www.uhrskov-vine.dk/pommard-2025-1er-cru-les-chanlins-domaine-chavy-chouet": {
 "shop": "uhrskov",
@@ -20632,6 +20718,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-les-houlieres-2025-gramont-2": {
+"shop": "uhrskov",
+"src": "uhrskov_hvid.json",
+"name": "Machard de Gramont Puligny-Montrachet les Houlieres 2025 Machard De Gramont ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/puligny-montrachet-les-houlieres-2025-gramont-2",
+"ps": 650.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-11-30",
+"since": "2026-11-30"
 },
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-terres-de-velle-2021": {
 "shop": "uhrskov",
