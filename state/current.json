@@ -480,14 +480,14 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk.",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 30",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -845,19 +845,20 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "jyskvin|https://www.jyskvin.dk/cobrana-2022-3177736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gastro 95 point Robert Parker’s Wine Advocate Cobrana 2022 VERONICA ORTEGA, SPANIEN 295,00 DKK v/2 stk. 395,00 DKK v/1 stk.",
+"name": "Gastro 95 point Robert Parker’s Wine Advocate Cobrana 2022 VERONICA ORTEGA, SPANIEN 295,00 DKK v/2 stk. 395,00 DKK v/1 stk. Tilbud Denne pri",
 "group": "galicien_bierzo",
 "url": "https://www.jyskvin.dk/cobrana-2022-3177736",
 "ps": 295.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -899,21 +900,21 @@
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk.",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 30 dage 17 timer ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -1019,21 +1020,21 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2024-1536436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin, Vieilles Vignes 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 479,00 DKK v/2 stk. 599,00 DKK v/1 stk.",
+"name": "Gevrey Chambertin, Vieilles Vignes 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 479,00 DKK v/2 stk. 599,00 DKK v/1 stk. Tilbud Denne pris udløber om",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2024-1536436",
 "ps": 479.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
 "jyskvin|https://www.jyskvin.dk/godello-2024-3188836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Godello 2024 JOAQUIN REBOLLEDO, SPANIEN 149,95 DKK v/3 stk. 169,95 DKK v/1 stk.",
+"name": "Godello 2024 JOAQUIN REBOLLEDO, SPANIEN 149,95 DKK v/3 stk. 169,95 DKK v/1 stk. Udsolgt",
 "group": "galicien_bierzo",
 "url": "https://www.jyskvin.dk/godello-2024-3188836",
 "ps": 149.95,
@@ -1138,7 +1139,7 @@
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -1169,26 +1170,27 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-avene-2024-2407736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "93 point James Suckling Nr. 3 | 100-150 | Nebbiolo-test Berl... Langhe Nebbiolo, Avene 2024 MASSIMO RIVETTI, ITALIEN 109,95 DKK v/6 stk. 175",
+"name": "93 point James Suckling Nr. 3 | 100-150 | Nebbiolo-test Berl... Langhe Nebbiolo, Avene 2024 MASSIMO RIVETTI, ITALIEN 145,00 DKK v/6 stk. 175",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/langhe-nebbiolo-avene-2024-2407736",
 "ps": 175.0,
-"p6": 109.95,
+"p6": 145.0,
 "p12": null,
 "before": null,
-"exp": "2026-11-30",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-30"
+"since": "2026-12-01"
 },
 "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-il-2020-2411636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "90 point Robert Parker’s Wine Advocate Langhe Nebbiolo \"Il\" 2020 VIRNA BORGOGNO, ITALIEN 219,00 DKK v/6 stk. 245,00 DKK v/1 stk.",
+"name": "90 point Robert Parker’s Wine Advocate Langhe Nebbiolo \"Il\" 2020 VIRNA BORGOGNO, ITALIEN 219,00 DKK v/6 stk. 245,00 DKK v/1 stk. Udsolgt",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/langhe-nebbiolo-il-2020-2411636",
 "ps": 245.0,
@@ -1253,7 +1255,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "jyskvin|https://www.jyskvin.dk/langhe-rosso-2025-2407636": {
 "shop": "jyskvin",
@@ -1294,7 +1297,7 @@
 "p6": 165.0,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -2061,16 +2064,16 @@
 "jyskvin|https://www.jyskvin.dk/riesling-spatlese-2018-4275636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "92 point Robert Parker’s Wine Advocate 93 point Falstaff Riesling Spätlese 2018 WEINGUT ROBERT WEIL, TYSKLAND 315,00 DKK v/3 stk. 350,00 DKK",
+"name": "92 point Robert Parker’s Wine Advocate 93 point Falstaff Riesling Spätlese 2018 WEINGUT ROBERT WEIL, TYSKLAND 225,00 DKK v/3 stk. 350,00 DKK",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/riesling-spatlese-2018-4275636",
-"ps": 315.0,
+"ps": 225.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "jyskvin|https://www.jyskvin.dk/riesling-spatlese-2022-4259336": {
 "shop": "jyskvin",
@@ -2334,7 +2337,7 @@
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -2635,14 +2638,14 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk.",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 30 d",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -2783,7 +2786,7 @@
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -3032,7 +3035,7 @@
 "laudrup|https://laudrup.dk/products/aj-vaona-gevrey-chambertin": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 56% SIDSTE CHANCE SPAR 56% SIDSTE CHANCE Frankrig | Bourgogne | Pinot Noir 2023 AJ Vaona Gevrey-Chambertin 629,00 kr. 1.399,75 kr.",
+"name": " SPAR 56% Sidste chance Frankrig|Bourgogne|Pinot Noir 2023 AJ Vaona Gevrey-Chambertin 629,00 kr. 1.399,75 kr. / ",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/aj-vaona-gevrey-chambertin",
 "ps": 629.0,
@@ -3061,7 +3064,7 @@
 "laudrup|https://laudrup.dk/products/aj-vaona-vosne-romanee": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 51% SIDSTE CHANCE SPAR 51% SIDSTE CHANCE Frankrig | Bourgogne | Pinot Noir 2023 AJ Vaona Vosne-Romanee 779,00 kr. 1.559,00 kr.",
+"name": " SPAR 51% Sidste chance Frankrig|Bourgogne|Pinot Noir 2023 AJ Vaona Vosne-Romanee 779,00 kr. 1.559,00 kr. / ",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/aj-vaona-vosne-romanee",
 "ps": 779.0,
@@ -3075,7 +3078,7 @@
 "laudrup|https://laudrup.dk/products/attis-rias-baixas-sitta-0-5-l-pereiras-dessert": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 51% SPAR 51% Spanien | Rìas Baixas | Albariño 2022 Attis Sitta Pereiras (Halvflaske) 180,00 kr. 364,00 kr.",
+"name": "SPAR 51% SPAR 51% Spanien | Rìas Baixas | Albariño 2022Attis Sitta Pereiras (Halvflaske) 180,00 kr. 364,00 kr.",
 "group": "galicien_bierzo",
 "url": "https://laudrup.dk/products/attis-rias-baixas-sitta-0-5-l-pereiras-dessert",
 "ps": 180.0,
@@ -3089,7 +3092,7 @@
 "laudrup|https://laudrup.dk/products/bader-laroche-rheinhessen": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "UDSOLGT UDSOLGT Tyskland | Rheinhessen | Riesling 2021 Bäder LaRoche Rheinhessen 159,00 kr. 399,00 kr. 4,2 Vivino",
+"name": "UDSOLGT UDSOLGT Tyskland | Rheinhessen | Riesling 2021Bäder LaRoche Rheinhessen 159,00 kr. 399,00 kr. 4,2 Vivino",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/bader-laroche-rheinhessen",
 "ps": 159.0,
@@ -3103,7 +3106,7 @@
 "laudrup|https://laudrup.dk/products/bader-laroche-rheinhessen-1": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 61% SPAR 61% Tyskland | Rheinhessen | Riesling 2022 Bäder LaRoche Rheinhessen 159,00 kr. 399,00 kr.",
+"name": "SPAR 61% SPAR 61% Tyskland | Rheinhessen | Riesling 2022Bäder LaRoche Rheinhessen 159,00 kr. 399,00 kr.",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/bader-laroche-rheinhessen-1",
 "ps": 159.0,
@@ -3117,7 +3120,7 @@
 "laudrup|https://laudrup.dk/products/barale-barolo-oko": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Italien | Piemonte | Nebbiolo 2021 Barale Barolo 299,00 kr. 505,00 kr. 90 point Robert Parker",
+"name": "SPAR 41% SPAR 41% Italien | Piemonte | Nebbiolo 2021Barale Barolo 299,00 kr. 505,00 kr. 90 point Robert Parker",
 "group": "nebbiolo",
 "url": "https://laudrup.dk/products/barale-barolo-oko",
 "ps": 299.0,
@@ -3131,7 +3134,7 @@
 "laudrup|https://laudrup.dk/products/brandini-langhe-nebbiolo-filari-corti-oko-bio": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "EKSTRA NEDSAT EKSTRA NEDSAT Italien | Piemonte | Nebbiolo 2024 Brandini Langhe Nebbiolo - Filari Corti Fra 165,00 kr. Spar 38% ved køb af 6 ",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Italien | Piemonte | Nebbiolo 2024Brandini Langhe Nebbiolo - Filari Corti Fra 165,00 kr. Spar 38% ved køb af 6 s",
 "group": "nebbiolo",
 "url": "https://laudrup.dk/products/brandini-langhe-nebbiolo-filari-corti-oko-bio",
 "ps": null,
@@ -3145,7 +3148,7 @@
 "laudrup|https://laudrup.dk/products/louis-latour-gevrey-chambertin-1": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 38% SPAR 38% Frankrig | Bourgogne | Pinot Noir 2023 Louis Latour Gevrey-Chambertin 629,00 kr. 1.005,00 kr.",
+"name": "SPAR 38% SPAR 38% Frankrig | Bourgogne | Pinot Noir 2023Louis Latour Gevrey-Chambertin 629,00 kr. 1.005,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/louis-latour-gevrey-chambertin-1",
 "ps": 629.0,
@@ -3159,7 +3162,7 @@
 "laudrup|https://laudrup.dk/products/louis-latour-givry-rouge": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": " EKSTRA NEDSAT Frankrig|Bourgogne|Pinot Noir 2023 Louis Latour Givry Rouge Fra 199,00 kr. / Spar 51% ved køb af 6 stk 3,9 Vivino ",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Pinot Noir 2023Louis Latour Givry Rouge Fra 199,00 kr. Spar 51% ved køb af 6 stk 3,9 Vivi",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/louis-latour-givry-rouge",
 "ps": null,
@@ -3173,7 +3176,7 @@
 "laudrup|https://laudrup.dk/products/louis-latour-rully-blanc": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Chardonnay 2024 Louis Latour Rully Blanc Fra 199,00 kr. Spar 51% ved køb af 3 stk 91 poin",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Chardonnay 2024Louis Latour Rully Blanc Fra 199,00 kr. Spar 51% ved køb af 3 stk 91 point",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/louis-latour-rully-blanc",
 "ps": 199.0,
@@ -3187,7 +3190,7 @@
 "laudrup|https://laudrup.dk/products/neirano-barbaresco-docg": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 60% SPAR 60% Italien | Piemonte | Nebbiolo 2016 Neirano Barbaresco DOCG 145,00 kr. 359,00 kr. 3,9 Vivino",
+"name": "SPAR 60% SPAR 60% Italien | Piemonte | Nebbiolo 2016Neirano Barbaresco DOCG 145,00 kr. 359,00 kr. 3,9 Vivino",
 "group": "nebbiolo",
 "url": "https://laudrup.dk/products/neirano-barbaresco-docg",
 "ps": 145.0,
@@ -3201,7 +3204,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-gevrey-chambertin-champerrier-du-dessus-1": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 38% SPAR 38% Frankrig | Bourgogne | Pinot Noir 2022 P. Hardi Gevrey Chambertin \"Champerrier du dessus\" 629,00 kr. 1.005,00 kr. 4,1 Vivi",
+"name": "SPAR 38% SPAR 38% Frankrig | Bourgogne | Pinot Noir 2022P. Hardi Gevrey Chambertin \"Champerrier du dessus\" 629,00 kr. 1.005,00 kr. 4,1 Vivin",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-gevrey-chambertin-champerrier-du-dessus-1",
 "ps": 629.0,
@@ -3215,7 +3218,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-meursault-blanc": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "UDSOLGT UDSOLGT Frankrig | Bourgogne | Chardonnay 2022 Philippe le Hardi Meursault 729,00 kr. 1.204,00 kr. 4,3 Vivino",
+"name": "UDSOLGT UDSOLGT Frankrig | Bourgogne | Chardonnay 2022Philippe le Hardi Meursault 729,00 kr. 1.204,00 kr. 4,3 Vivino",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-meursault-blanc",
 "ps": 729.0,
@@ -3244,7 +3247,7 @@
 "laudrup|https://laudrup.dk/products/patrick-pestre-hautes-cotes-de-beaune-blanc-1": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Chardonnay 2024 Patrick Pestre Hautes-Côtes de Beaune Blanc Fra 170,00 kr. Spar 40% ved k",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Chardonnay 2024Patrick Pestre Hautes-Côtes de Beaune Blanc Fra 170,00 kr. Spar 40% ved kø",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/patrick-pestre-hautes-cotes-de-beaune-blanc-1",
 "ps": 170.0,
@@ -3258,7 +3261,7 @@
 "laudrup|https://laudrup.dk/products/patrick-pestre-hautes-cotes-de-beaune-rouge": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Pinot Noir 2024 Patrick Pestre Hautes-Côtes de Beaune Rouge Fra 170,00 kr. Spar 40% ved k",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Pinot Noir 2024Patrick Pestre Hautes-Côtes de Beaune Rouge Fra 170,00 kr. Spar 40% ved kø",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/patrick-pestre-hautes-cotes-de-beaune-rouge",
 "ps": 170.0,
@@ -3272,7 +3275,7 @@
 "laudrup|https://laudrup.dk/products/paul-gauffroy-gevrey-chambertin-rouge": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 51% SPAR 51% Frankrig | Bourgogne | Pinot Noir 2023 Paul Gauffroy Gevrey-Chambertin 409,00 kr. 819,00 kr.",
+"name": "SPAR 51% SPAR 51% Frankrig | Bourgogne | Pinot Noir 2023Paul Gauffroy Gevrey-Chambertin 409,00 kr. 819,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/paul-gauffroy-gevrey-chambertin-rouge",
 "ps": 409.0,
@@ -3286,7 +3289,7 @@
 "laudrup|https://laudrup.dk/products/paul-gauffroy-meursault-1-cru-les-cras-blanc": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 51% SPAR 51% Frankrig | Bourgogne | Chardonnay 2023 Paul Gauffroy Meursault 1. Cru 'Les Cras' 849,00 kr. 1.699,00 kr.",
+"name": "SPAR 51% SPAR 51% Frankrig | Bourgogne | Chardonnay 2023Paul Gauffroy Meursault 1. Cru 'Les Cras' 849,00 kr. 1.699,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/paul-gauffroy-meursault-1-cru-les-cras-blanc",
 "ps": 849.0,
@@ -3300,7 +3303,7 @@
 "laudrup|https://laudrup.dk/products/paul-gauffroy-monthelie-rouge": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "UDSOLGT EKSTRA NEDSAT UDSOLGT EKSTRA NEDSAT Frankrig | Bourgogne | Pinot Noir 2023 Paul Gauffroy Monthelie Rouge 349,00 kr.",
+"name": "UDSOLGT EKSTRA NEDSAT UDSOLGT EKSTRA NEDSAT Frankrig | Bourgogne | Pinot Noir 2023Paul Gauffroy Monthelie Rouge 349,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/paul-gauffroy-monthelie-rouge",
 "ps": 349.0,
@@ -3329,7 +3332,7 @@
 "laudrup|https://laudrup.dk/products/paul-gauffroy-rully-blanc": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": " EKSTRA NEDSAT Frankrig|Bourgogne|Chardonnay 2023 Paul Gauffroy Rully Blanc Fra 185,00 kr. / Spar 50% ved køb af 3 stk ",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Chardonnay 2023Paul Gauffroy Rully Blanc Fra 185,00 kr. Spar 50% ved køb af 3 stk",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/paul-gauffroy-rully-blanc",
 "ps": 185.0,
@@ -3343,7 +3346,7 @@
 "laudrup|https://laudrup.dk/products/pio-cesare-barolo-1": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 49% SPAR 49% Italien | Piemonte | Nebbiolo 2022 Pio Cesare Barolo 449,00 kr. 865,00 kr. 4,2 Vivino",
+"name": "SPAR 49% SPAR 49% Italien | Piemonte | Nebbiolo 2022Pio Cesare Barolo 449,00 kr. 865,00 kr. 4,2 Vivino",
 "group": "nebbiolo",
 "url": "https://laudrup.dk/products/pio-cesare-barolo-1",
 "ps": 449.0,
@@ -3357,7 +3360,7 @@
 "laudrup|https://laudrup.dk/products/pio-cesare-barolo-ornato": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 38% SPAR 38% Italien | Piemonte | Nebbiolo 2020 Pio Cesare Barolo Ornato 899,00 kr. 1.450,00 kr. 98 point James Suckling 95 point Rober",
+"name": "SPAR 38% SPAR 38% Italien | Piemonte | Nebbiolo 2020Pio Cesare Barolo Ornato 899,00 kr. 1.450,00 kr. 98 point James Suckling 95 point Robert",
 "group": "nebbiolo",
 "url": "https://laudrup.dk/products/pio-cesare-barolo-ornato",
 "ps": 899.0,
@@ -3371,7 +3374,7 @@
 "laudrup|https://laudrup.dk/products/rebholz-riesling-buntsandstein-trocken-oko-bio": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 49% SIDSTE CHANCE SPAR 49% SIDSTE CHANCE Tyskland | Pfalz | Riesling 2023 Rebholz Riesling Buntsandstein Trocken 239,00 kr. 465,00 kr. ",
+"name": " SPAR 49% Sidste chance Tyskland|Pfalz|Riesling 2023 Rebholz Riesling Buntsandstein Trocken 239,00 kr. 465,00 kr. / 93point James Suckling 9",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/rebholz-riesling-buntsandstein-trocken-oko-bio",
 "ps": 239.0,
@@ -3385,7 +3388,7 @@
 "laudrup|https://laudrup.dk/products/rebholz-riesling-spatlese-kastanienbusch-vdp-grosse-lage": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "UDSOLGT SIDSTE CHANCE UDSOLGT SIDSTE CHANCE Tyskland | Pfalz | Riesling 2018 Rebholz Riesling Spätlese Kastanienbusch VDP Grosse Lage 309,00",
+"name": "UDSOLGT SIDSTE CHANCE UDSOLGT SIDSTE CHANCE Tyskland | Pfalz | Riesling 2018Rebholz Riesling Spätlese Kastanienbusch VDP Grosse Lage 309,00 ",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/rebholz-riesling-spatlese-kastanienbusch-vdp-grosse-lage",
 "ps": 309.0,
@@ -3399,7 +3402,7 @@
 "laudrup|https://laudrup.dk/products/rebholz-riesling-trocken-oko-bio": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 48% SIDSTE CHANCE SPAR 48% SIDSTE CHANCE Tyskland | Pfalz | Riesling 2024 Rebholz Riesling Trocken 139,00 kr. 265,00 kr. 94 point James",
+"name": " SPAR 48% Sidste chance Tyskland|Pfalz|Riesling 2024 Rebholz Riesling Trocken 139,00 kr. 265,00 kr. / 94point James Suckling 92point Robert ",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/rebholz-riesling-trocken-oko-bio",
 "ps": 139.0,
@@ -3428,7 +3431,7 @@
 "laudrup|https://laudrup.dk/products/rebholz-weisser-burgunder-oko-bio-1": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 48% SIDSTE CHANCE SPAR 48% SIDSTE CHANCE Tyskland | Pfalz | Pinot-blanc/Weißburgunder 2023 Rebholz Weisser Burgunder 139,00 kr. 265,00 ",
+"name": "SPAR 48% SIDSTE CHANCE SPAR 48% SIDSTE CHANCE Tyskland | Pfalz | Pinot-blanc/Weißburgunder 2023Rebholz Weisser Burgunder 139,00 kr. 265,00 k",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/rebholz-weisser-burgunder-oko-bio-1",
 "ps": 139.0,
@@ -3442,7 +3445,7 @@
 "laudrup|https://laudrup.dk/products/van-volxem-bockstein-riesling-spatlese-1": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "Tyskland | Mosel | Riesling 2023 Van Volxem Bockstein Riesling Spätlese Fra 356,00 kr. Spar 20% ved køb af 6 stk 96 point Robert Parker",
+"name": "Tyskland | Mosel | Riesling 2023Van Volxem Bockstein Riesling Spätlese Fra 356,00 kr. Spar 20% ved køb af 6 stk 96 point Robert Parker",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/van-volxem-bockstein-riesling-spatlese-1",
 "ps": null,
@@ -3456,7 +3459,7 @@
 "laudrup|https://laudrup.dk/products/van-volxem-scharzhofberger-gg-riesling-vdp": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 40% SPAR 40% Tyskland | Saar | Riesling 2023 Van Volxem Scharzhofberger GG Riesling VDP 569,00 kr. 945,00 kr. 94 point James Suckling 9",
+"name": "SPAR 40% SPAR 40% Tyskland | Saar | Riesling 2023Van Volxem Scharzhofberger GG Riesling VDP 569,00 kr. 945,00 kr. 94 point James Suckling 97",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/van-volxem-scharzhofberger-gg-riesling-vdp",
 "ps": 569.0,
@@ -3470,7 +3473,7 @@
 "laudrup|https://laudrup.dk/products/vincent-bouzereau-bourgogne-blanc-cote-dor": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 38% SPAR 38% Frankrig | Bourgogne | Chardonnay 2024 Vincent Bouzereau Bourgogne Blanc Cote d'Or 235,00 kr. 375,00 kr. 4,1 Vivino",
+"name": "SPAR 38% SPAR 38% Frankrig | Bourgogne | Chardonnay 2024Vincent Bouzereau Bourgogne Blanc Cote d'Or 235,00 kr. 375,00 kr. 4,1 Vivino",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/vincent-bouzereau-bourgogne-blanc-cote-dor",
 "ps": 235.0,
@@ -3484,7 +3487,7 @@
 "laudrup|https://laudrup.dk/products/vincent-bouzereau-bourgogne-rouge-cote-dor": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "UDSOLGT UDSOLGT Frankrig | Bourgogne | Pinot Noir 2023 Vincent Bouzereau Bourgogne Rouge Cote d'Or 229,00 kr. 365,00 kr.",
+"name": "UDSOLGT UDSOLGT Frankrig | Bourgogne | Pinot Noir 2023Vincent Bouzereau Bourgogne Rouge Cote d'Or 229,00 kr. 365,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/vincent-bouzereau-bourgogne-rouge-cote-dor",
 "ps": 229.0,
@@ -3502,12 +3505,12 @@
 "group": "etna",
 "url": "https://www.supervin.dk/alberelli-di-giodo-sicilia-carricante-2020",
 "ps": 709.95,
-"p6": 297.93,
+"p6": 504.95,
 "p12": null,
 "before": 709.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|alberelli-di-giodo-sicilia-carricante-2021": {
 "shop": "supervin",
@@ -3516,12 +3519,12 @@
 "group": "etna",
 "url": "https://www.supervin.dk/alberelli-di-giodo-sicilia-carricante-2021",
 "ps": 709.95,
-"p6": 297.93,
+"p6": 369.95,
 "p12": null,
 "before": 709.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|alberelli-di-giodo-sicilia-carricante-2022": {
 "shop": "supervin",
@@ -3544,12 +3547,12 @@
 "group": "etna",
 "url": "https://www.supervin.dk/animantica-etna-rosso-2022",
 "ps": 809.95,
-"p6": 439.15,
+"p6": 499.95,
 "p12": null,
 "before": 809.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|axel-pauly-generations-riesling-feinherb-mosel-2025": {
 "shop": "supervin",
@@ -3924,12 +3927,12 @@
 "group": "nebbiolo",
 "url": "https://www.supervin.dk/broccardo-barolo-i-tre-pais-2020",
 "ps": 339.95,
-"p6": 196.23,
+"p6": 219.95,
 "p12": null,
 "before": 339.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|broccardo-barolo-i-tre-pais-2021": {
 "shop": "supervin",
@@ -4036,12 +4039,12 @@
 "group": "nebbiolo",
 "url": "https://www.supervin.dk/broccardo-barolo-san-giovanni-riserva-2017",
 "ps": 489.95,
-"p6": 296.38,
+"p6": 349.95,
 "p12": null,
 "before": 489.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-26"
+"since": "2026-12-01"
 },
 "supervin|casali-1-barolo-og-5-barbera": {
 "shop": "supervin",
@@ -4205,12 +4208,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/chateau-des-correaux-pouilly-fuisse-2025",
 "ps": 329.95,
-"p6": 168.78,
+"p6": 199.95,
 "p12": null,
 "before": 329.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-25"
+"since": "2026-12-01"
 },
 "supervin|closerie-des-alisiers-stephane-brocard-meursault-vieilles-vignes-2023": {
 "shop": "supervin",
@@ -4238,7 +4241,8 @@
 "before": 1159.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|damilano-barolo-docg-cannubi-2018": {
 "shop": "supervin",
@@ -4252,7 +4256,8 @@
 "before": 1209.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|damilano-barolo-docg-cannubi-2019": {
 "shop": "supervin",
@@ -4280,7 +4285,8 @@
 "before": 1259.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|damilano-barolo-docg-cannubi-2021": {
 "shop": "supervin",
@@ -4294,7 +4300,8 @@
 "before": 1259.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|damilano-barolo-docg-cannubi-2021-3-styks-i-traekasse": {
 "shop": "supervin",
@@ -4364,7 +4371,8 @@
 "before": 1059.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|damilano-barolo-docg-liste-2020": {
 "shop": "supervin",
@@ -4372,13 +4380,13 @@
 "name": "Damilano Barolo DOCG Liste 2020 i 3 styks trækasse",
 "group": "nebbiolo",
 "url": "https://www.supervin.dk/damilano-barolo-docg-liste-2020",
-"ps": 555.21,
+"ps": 599.95,
 "p6": null,
 "p12": null,
 "before": 1009.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|damilano-barolo-docg-raviole-2021": {
 "shop": "supervin",
@@ -4406,7 +4414,8 @@
 "before": 2509,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|damilano-barolo-docg-riserva-cannubi-1752-2017": {
 "shop": "supervin",
@@ -4462,7 +4471,8 @@
 "before": 229.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|domaine-bouthenet-clerc-maranges-le-clos-rouge": {
 "shop": "supervin",
@@ -4528,12 +4538,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-chavy-chouet-bourgogne-rouge-la-taupe-2022",
 "ps": 459.95,
-"p6": 182.95,
+"p6": 249.95,
 "p12": null,
 "before": 459.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-26"
+"since": "2026-12-01"
 },
 "supervin|domaine-chavy-chouet-meursault-les-grands-charrons-2023": {
 "shop": "supervin",
@@ -4641,12 +4651,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-gauffroy-beaune-1er-cru-les-bressandes-2022",
 "ps": 609.95,
-"p6": 307.11,
+"p6": 374.95,
 "p12": null,
 "before": 609.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|domaine-gauffroy-marc-fils-volnay-2022": {
 "shop": "supervin",
@@ -4655,12 +4665,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-gauffroy-marc-fils-volnay-2022",
 "ps": 499.95,
-"p6": 252.66,
+"p6": 354.95,
 "p12": null,
 "before": 499.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|domaine-geantet-pansiot-bourgogne-pinot-fin-2023": {
 "shop": "supervin",
@@ -4669,12 +4679,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-geantet-pansiot-bourgogne-pinot-fin-2023",
 "ps": 509.95,
-"p6": 226.88,
+"p6": 284.95,
 "p12": null,
 "before": 509.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-26"
+"since": "2026-12-01"
 },
 "supervin|domaine-geantet-pansiot-chambolle-musigny-1-er-cru-2024": {
 "shop": "supervin",
@@ -4809,12 +4819,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-geantet-pansiot-gevrey-chambertin-domaine-2023",
 "ps": 1009.95,
-"p6": 418.11,
+"p6": 559.95,
 "p12": null,
 "before": 1009.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|domaine-geantet-pansiot-gevrey-chambertin-en-champs-2024": {
 "shop": "supervin",
@@ -5038,7 +5048,8 @@
 "before": 199.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-25"
+"since": "2026-11-25",
+"gone": "2026-12-01"
 },
 "supervin|domaine-les-vignes-devant-rully-les-varots-blanc-2023": {
 "shop": "supervin",
@@ -5062,12 +5073,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-les-vignes-devant-rully-les-varots-rouge-2024",
 "ps": 279.95,
-"p6": 156.13,
+"p6": 179.95,
 "p12": null,
 "before": 279.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-25"
+"since": "2026-12-01"
 },
 "supervin|domaine-louis-fleurot-nuits-saint-georges-vieilles-vignes-2023": {
 "shop": "supervin",
@@ -5152,7 +5163,8 @@
 "before": 849.95,
 "exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|domaine-louis-lequin-et-fils-chassagne-montrachet-1er-cru-morgeot-blanc-2023": {
 "shop": "supervin",
@@ -5203,12 +5215,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-louis-lequin-et-fils-santenay-1er-cru-clos-rousseau-2022",
 "ps": 399.95,
-"p6": 199.65,
+"p6": 249.95,
 "p12": null,
 "before": 399.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|domaine-louis-lequin-et-fils-santenay-1er-cru-la-comme-2022": {
 "shop": "supervin",
@@ -5231,12 +5243,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-louis-lequin-et-fils-santenay-1er-cru-le-passe-temps-2022",
 "ps": 379.95,
-"p6": 199.45,
+"p6": 249.95,
 "p12": null,
 "before": 379.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|domaine-louis-lequin-et-fils-santenay-les-charmes-2022": {
 "shop": "supervin",
@@ -5321,7 +5333,8 @@
 "before": 309.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|domaine-louis-lequin-santenay-les-charmes-2018": {
 "shop": "supervin",
@@ -5344,12 +5357,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-louis-lequin-santenay-les-charmes-2020",
 "ps": 339.95,
-"p6": 186.74,
+"p6": 254.95,
 "p12": null,
 "before": 339.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-25"
+"since": "2026-12-01"
 },
 "supervin|domaine-maldant-pauvelot-aloxe-corton-1-cru-valozieres-2016": {
 "shop": "supervin",
@@ -5400,12 +5413,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-michel-marc-rossignol-volnay-1er-cru-les-pitures-2023",
 "ps": 499.95,
-"p6": 308.46,
+"p6": 399.95,
 "p12": null,
 "before": 499.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|domaine-michel-rebourgeon-pommard-1er-cru-2021": {
 "shop": "supervin",
@@ -5489,7 +5502,8 @@
 "before": 399.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|domaine-pagnier-chablis-1er-cru-mont-de-milieu-2024": {
 "shop": "supervin",
@@ -5503,7 +5517,8 @@
 "before": 379.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|domaine-pagnier-chablis-1er-cru-vaucoupin-2023": {
 "shop": "supervin",
@@ -5638,12 +5653,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-prudhon-fils-saint-aubin-le-ban-2024",
 "ps": 609.95,
-"p6": 266.85,
+"p6": 299.95,
 "p12": null,
 "before": 609.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|domaine-roblot-marchand-chambolle-musigny-2024": {
 "shop": "supervin",
@@ -5652,12 +5667,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-roblot-marchand-chambolle-musigny-2024",
 "ps": 899.95,
-"p6": 399.85,
+"p6": 549.95,
 "p12": null,
 "before": 899.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|domaine-roblot-marchand-echezeaux-grand-cru-rouge-2022": {
 "shop": "supervin",
@@ -5709,12 +5724,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/domaine-tremeaux-mercurey-2024",
 "ps": 299.95,
-"p6": 166.66,
+"p6": 189.95,
 "p12": null,
 "before": 299.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-26"
+"since": "2026-12-01"
 },
 "supervin|drei-kronen-kellerei-riesling-medium-sweet-mosel-2025": {
 "shop": "supervin",
@@ -5835,12 +5850,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/henri-de-villamont-auxey-duresses-la-canee-2020",
 "ps": 329.95,
-"p6": 153.78,
+"p6": 229.95,
 "p12": null,
 "before": 329.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|henri-de-villamont-beaune-1er-cru-les-teurons-2021": {
 "shop": "supervin",
@@ -5897,7 +5912,8 @@
 "before": 219.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|henri-de-villamont-bourgogne-hautes-cotes-de-beaune-2023": {
 "shop": "supervin",
@@ -5967,7 +5983,8 @@
 "before": 349.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|henri-de-villamont-clos-de-vougeot-grand-cru-2012": {
 "shop": "supervin",
@@ -5976,12 +5993,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/henri-de-villamont-clos-de-vougeot-grand-cru-2012",
 "ps": 1609.95,
-"p6": 765.48,
+"p6": 1299.95,
 "p12": null,
 "before": 1609.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|henri-de-villamont-corton-charlemagne-grand-cru-2019": {
 "shop": "supervin",
@@ -6093,7 +6110,8 @@
 "before": 709.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|henri-de-villamont-meursault-2023": {
 "shop": "supervin",
@@ -6163,7 +6181,8 @@
 "before": 379.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|henri-de-villamont-puligny-montrachet-2024": {
 "shop": "supervin",
@@ -6172,12 +6191,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/henri-de-villamont-puligny-montrachet-2024",
 "ps": 799.95,
-"p6": 447.33,
+"p6": 549.95,
 "p12": null,
 "before": 799.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|henri-de-villamont-rully-blanc-2022": {
 "shop": "supervin",
@@ -6228,12 +6247,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/henri-de-villamont-savigny-les-beaune-2020",
 "ps": 329.95,
-"p6": 143.78,
+"p6": 179.95,
 "p12": null,
 "before": 329.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-25"
+"since": "2026-12-01"
 },
 "supervin|henri-de-villamont-savigny-les-beaune-aux-fourneaux-2021": {
 "shop": "supervin",
@@ -6242,12 +6261,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/henri-de-villamont-savigny-les-beaune-aux-fourneaux-2021",
 "ps": 319.95,
-"p6": 163.73,
+"p6": 199.95,
 "p12": null,
 "before": 319.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-25"
+"since": "2026-12-01"
 },
 "supervin|henri-de-villamont-volnay-2017": {
 "shop": "supervin",
@@ -6275,7 +6294,8 @@
 "before": 1139.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|hospices-de-beaune-corton-charlemagne-grand-cru-cuvee-francois-de-salins-2020": {
 "shop": "supervin",
@@ -6542,7 +6562,8 @@
 "before": 509.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|manzone-barolo-docg-castelletto-2021": {
 "shop": "supervin",
@@ -6747,12 +6768,12 @@
 "group": "galicien_bierzo",
 "url": "https://www.supervin.dk/martin-codax-cuatro-pasos-black-bierzo-2021",
 "ps": 179.95,
-"p6": 88.44,
+"p6": 114.95,
 "p12": null,
 "before": 179.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|martin-codax-mara-martin-godello-monterrei-2025": {
 "shop": "supervin",
@@ -6846,12 +6867,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/meursault-blanc-la-barre-2023",
 "ps": 749.95,
-"p6": 436.78,
+"p6": 499.95,
 "p12": null,
 "before": 749.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|meursault-blanc-vieilles-vignes-2024": {
 "shop": "supervin",
@@ -7028,12 +7049,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/michel-rebourgeon-pommard-cuvee-william-2022",
 "ps": 709.95,
-"p6": 368.36,
+"p6": 449.95,
 "p12": null,
 "before": 709.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|michel-rebourgeon-pommard-cuvee-william-2023": {
 "shop": "supervin",
@@ -7140,12 +7161,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/michel-rebourgeon-pommard-les-noizons-2022",
 "ps": 1059.95,
-"p6": 456.84,
+"p6": 599.95,
 "p12": null,
 "before": 1059.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|michel-rebourgeon-pommard-les-noizons-2023": {
 "shop": "supervin",
@@ -7182,12 +7203,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/michel-rebourgeon-pommard-les-perrieres-2022",
 "ps": 909.95,
-"p6": 447.98,
+"p6": 574.95,
 "p12": null,
 "before": 909.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-26"
+"since": "2026-12-01"
 },
 "supervin|michel-rebourgeon-pommard-les-perrieres-2023": {
 "shop": "supervin",
@@ -7238,12 +7259,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/michel-rebourgeon-pommard-trois-terroirs-2023",
 "ps": 709.95,
-"p6": 347.89,
+"p6": 454.95,
 "p12": null,
 "before": 709.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|michel-rebourgeon-volnay-1er-cru-carelle-sous-la-chapelle-23": {
 "shop": "supervin",
@@ -7309,12 +7330,12 @@
 "group": "nebbiolo",
 "url": "https://www.supervin.dk/parusso-barolo-docg-bussia-2018-i-traekasse",
 "ps": 959.95,
-"p6": 555.55,
+"p6": 754.95,
 "p12": null,
 "before": 959.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|parusso-barolo-docg-bussia-riserva-oro-2013-i-traekasse": {
 "shop": "supervin",
@@ -7336,13 +7357,13 @@
 "name": "Parusso DOCG Bussia Riserva \"Oro\" Vigna Rocche 2013 MAGNUM i trækasse",
 "group": "nebbiolo",
 "url": "https://www.supervin.dk/parusso-docg-bussia-riserva-oro-vigna-rocche-2013-magnum",
-"ps": 2483,
+"ps": 2999.95,
 "p6": null,
 "p12": null,
 "before": 4210,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|parusso-mosconi-barolo-2018-i-traekasse": {
 "shop": "supervin",
@@ -8011,12 +8032,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/rossignol-fevrier-pere-fils-volnay-carelle-sous-1er-cru-22",
 "ps": 1009.95,
-"p6": 444.51,
+"p6": 599.95,
 "p12": null,
 "before": 1009.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|rossignol-fevrier-pere-fils-volnay-clos-la-cave-202": {
 "shop": "supervin",
@@ -8025,12 +8046,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/rossignol-fevrier-pere-fils-volnay-clos-la-cave-202",
 "ps": 759.95,
-"p6": 362.58,
+"p6": 474.95,
 "p12": null,
 "before": 759.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|rossignol-fevrier-pere-fils-volnay-robardelle-1er-cru-2022": {
 "shop": "supervin",
@@ -8053,12 +8074,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/rossignol-fevrier-pere-fils-volnay-vielle-vignes-2022",
 "ps": 709.95,
-"p6": 307.11,
+"p6": 429.95,
 "p12": null,
 "before": 709.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|rudi-ruttger-neuleininger-feuermannchen-riesling-trocken-pfalz-2023": {
 "shop": "supervin",
@@ -8128,7 +8149,8 @@
 "before": 209.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|stephane-brocard-closerie-des-alisiers-pouilly-fuisse-triologie-de-terroirs-2025": {
 "shop": "supervin",
@@ -8150,13 +8172,13 @@
 "name": "Stéphane Brocard Closerie des Alisiers Saint Veran Vieilles Vignes 2024",
 "group": "bourgogne",
 "url": "https://www.supervin.dk/stephane-brocard-closerie-des-alisiers-saint-veran-vieilles-vignes-2024",
-"ps": 299.95,
-"p6": 119.95,
+"ps": 119.95,
+"p6": null,
 "p12": null,
 "before": 299.95,
-"exp": "2027-01-06",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|stephane-brocard-etienne-delar-corton-les-renardes-2022": {
 "shop": "supervin",
@@ -8184,7 +8206,8 @@
 "before": 899.95,
 "exp": "2026-11-30",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-01"
 },
 "supervin|stephane-brocard-macon-fuisse-2023": {
 "shop": "supervin",
@@ -8207,12 +8230,12 @@
 "group": "bourgogne",
 "url": "https://www.supervin.dk/stephane-brocard-rully-vignoble-st-paul",
 "ps": 309.95,
-"p6": 163.88,
+"p6": 199.95,
 "p12": null,
 "before": 309.95,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-26"
+"since": "2026-12-01"
 },
 "supervin|tenute-neirano-barbaresco-docg-2022": {
 "shop": "supervin",
@@ -8294,7 +8317,7 @@
 "p6": 99.95,
 "p12": null,
 "before": 259.95,
-"exp": "2026-11-30",
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -8416,13 +8439,13 @@
 "name": "Tesch Riesling Lohrer Berg Vintage Box",
 "group": "riesling_de",
 "url": "https://www.supervin.dk/tesch-riesling-lohrer-berg-vintage-box",
-"ps": 646.95,
+"ps": 929.95,
 "p6": null,
 "p12": null,
 "before": 1569.7,
-"exp": "2026-11-30",
+"exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "supervin|tesch-riesling-rothenberg-nahe-2023": {
 "shop": "supervin",
@@ -8670,12 +8693,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/aligote-2025-les-marechaux-domaine-chavy-chouet-2-1",
 "ps": 225.0,
-"p6": 169.0,
+"p6": 179.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/aloxe-corton-1er-cru-2017-fournieres-domaine-lupe-cholet": {
 "shop": "uhrskov",
@@ -10685,13 +10708,13 @@
 "name": "Machard de Gramont Bourgogne Aligoté le Chapitre 2025 Machard De Gramont ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/bourgogne-aligote-le-chapitre-2025-gramont",
-"ps": 199.0,
+"ps": 190.0,
 "p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-29",
-"since": "2026-11-29"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-aligote-raisins-dores-domaine-michel-lafarge": {
 "shop": "uhrskov",
@@ -11148,12 +11171,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/bourgogne-chard-2025-les-genevrieres-frederic-esmonin",
 "ps": 289.0,
-"p6": 139.0,
+"p6": 149.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-chard-cuvee-reserve-2022-roche-de-bellene": {
 "shop": "uhrskov",
@@ -11806,12 +11829,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/bourgogne-rouge-2025-la-taupe-domaine-chavy-chouet",
 "ps": 339.0,
-"p6": 199.0,
+"p6": 225.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-rouge-cuvee-etienne-2022-meo-camuzet": {
 "shop": "uhrskov",
@@ -17224,12 +17247,12 @@
 "group": "riesling_de",
 "url": "https://www.uhrskov-vine.dk/magnum-jean-baptiste-2024-riesling",
 "ps": 349.0,
-"p6": 229.0,
+"p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/magnum-meur-grands-charrons-2022-bouzereau": {
 "shop": "uhrskov",
@@ -17546,12 +17569,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/maranges-blanc-2024-les-meurees-domaine-chavy-chouet",
 "ps": 399.0,
-"p6": 249.0,
+"p6": 299.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/maranges-rouge-2025-les-plantes-domaine-chavy-chouet-2": {
 "shop": "uhrskov",
@@ -17560,12 +17583,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/maranges-rouge-2025-les-plantes-domaine-chavy-chouet-2",
 "ps": 399.0,
-"p6": 249.0,
+"p6": 299.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/marsannay-2018-meo-camuzet": {
 "shop": "uhrskov",
@@ -18107,12 +18130,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/meursault-1er-cru-les-genevrieres-2025-chavy-chouet",
 "ps": 1399.0,
-"p6": 899.0,
+"p6": 999.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/meursault-1er-cru-les-narvaux-2025-chavy-chouet": {
 "shop": "uhrskov",
@@ -18121,12 +18144,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/meursault-1er-cru-les-narvaux-2025-chavy-chouet",
 "ps": 1399.0,
-"p6": 899.0,
+"p6": 999.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/meursault-1er-cru-porusot-2020-lucien-le-moine": {
 "shop": "uhrskov",
@@ -18387,12 +18410,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/meursault-clos-de-corvees-de-citeau-2025-monopole",
 "ps": 925.0,
-"p6": 549.0,
+"p6": 675.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/meursault-genevrieres-1-cru-2022-bouzereau": {
 "shop": "uhrskov",
@@ -18499,12 +18522,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/meursault-les-narvaux-2025-chavy-chouet",
 "ps": 925.0,
-"p6": 549.0,
+"p6": 675.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/meursault-les-tessons-2023-michel-bouzereau": {
 "shop": "uhrskov",
@@ -19394,13 +19417,13 @@
 "name": "Machard de Gramont Nuits-Saint-Georges Blanc Creux Fraiche Eux 2025 Machard De Gramont ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/nsg-creux-fraiche-2025-gramont",
-"ps": 450.0,
+"ps": 430.0,
 "p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-30",
-"since": "2026-11-30"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/nsg-les-damodes-2025-gramont": {
 "shop": "uhrskov",
@@ -20194,12 +20217,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/pommard-2025-1er-cru-les-chanlins-domaine-chavy-chouet",
 "ps": 999.0,
-"p6": 625.0,
+"p6": 749.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/pommard-clos-bizot-2017-domaine-lupe-cholet": {
 "shop": "uhrskov",
@@ -20376,12 +20399,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/puligny-montrachet-1er-cru-2024-les-folatieres-chavy-chouet",
 "ps": 1399.0,
-"p6": 899.0,
+"p6": 999.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-1er-cru-2025-la-garenne-gerard-thomas": {
 "shop": "uhrskov",
@@ -20404,12 +20427,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/puligny-montrachet-1er-cru-2025-les-champ-gain-2",
 "ps": 1399.0,
-"p6": 899.0,
+"p6": 999.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-1er-cru-2025-les-enseigneres-chavy-chouet": {
 "shop": "uhrskov",
@@ -20418,12 +20441,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/puligny-montrachet-1er-cru-2025-les-enseigneres-chavy-chouet",
 "ps": 925.0,
-"p6": 549.0,
+"p6": 675.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-2017-les-enseigneres-ramonet": {
 "shop": "uhrskov",
@@ -20880,12 +20903,12 @@
 "group": "riesling_de",
 "url": "https://www.uhrskov-vine.dk/riesling-kabinett-2022-graacher-himmelreich-prum",
 "ps": 379.0,
-"p6": 285.0,
+"p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/riesling-kabinett-2022-wehlener-sonnenuhr-prum": {
 "shop": "uhrskov",
@@ -20964,12 +20987,12 @@
 "group": "riesling_de",
 "url": "https://www.uhrskov-vine.dk/riesling-spatlese-2023-zeltinger-sonnenuhr-prum",
 "ps": 379.0,
-"p6": 299.0,
+"p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/riesling-trocken-2024-karl-schaeffer-pfalz": {
 "shop": "uhrskov",
@@ -21384,12 +21407,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/saint-aubin-murgers-dents-chien-2025-chavy-chouet",
 "ps": 1099.0,
-"p6": 699.0,
+"p6": 799.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-01"
 },
 "uhrskov|https://www.uhrskov-vine.dk/saint-aubin-premier-cru-2021-la-chateniere": {
 "shop": "uhrskov",
