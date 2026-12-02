@@ -480,7 +480,7 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 30",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 29",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
@@ -907,7 +907,7 @@
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 30 dage 17 timer ",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 29 dage 17 timer ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
@@ -2638,7 +2638,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 30 d",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 29 d",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
@@ -10310,6 +10310,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/beaune-2016-1er-cru-clos-des-mouches-fracois-gaunoux": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Francois Gaunoux Beaune 2016 1er CRU Clos des Mouches, Domaine Francois Gaunoux ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/beaune-2016-1er-cru-clos-des-mouches-fracois-gaunoux",
+"ps": 599.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-02",
+"since": "2026-12-02"
+},
 "uhrskov|https://www.uhrskov-vine.dk/beaune-boucherottes-2020-premier-cru-louis-jadot": {
 "shop": "uhrskov",
 "src": "uhrskov.json",
@@ -11162,7 +11176,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-02"
 },
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-chard-2025-les-genevrieres-frederic-esmonin": {
 "shop": "uhrskov",
@@ -13925,16 +13940,16 @@
 "uhrskov|https://www.uhrskov-vine.dk/cote-de-beaune-villages-2020-louis-jadot": {
 "shop": "uhrskov",
 "src": "uhrskov.json",
-"name": "Louis Jadot Cote De Beaune-Villages 2020 Louis Jadot, Bourgogne ",
+"name": "Louis Jadot Cote De Beaune-Villages 2023 Louis Jadot, Bourgogne ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/cote-de-beaune-villages-2020-louis-jadot",
-"ps": 315.0,
-"p6": 279.0,
+"ps": 329.0,
+"p6": 299.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-02"
 },
 "uhrskov|https://www.uhrskov-vine.dk/cote-de-beaune-villages-2023-louis-jadot": {
 "shop": "uhrskov",

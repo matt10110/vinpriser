@@ -1,0 +1,43 @@
+{
+ "url": "https://laudrup.dk/collections/tilbud?page={p}",
+ "total_reported": 6,
+ "count": 7,
+ "items": [
+  {
+   "href": "https://laudrup.dk/products/laudrup-vin-gavekort",
+   "text": "Laudrup Vin\nTilbud\nVinhuse\nRødvin\nHvidvin\nMousserende\nDessert- og hedvine\nAndre",
+   "page": 1
+  },
+  {
+   "href": "https://laudrup.dk/products/madeira-justinos-sercial-10-years-dry",
+   "text": "SPAR 50%\nSPAR 50%\n\nPortugal\n|\nMadeira\n|\nSercial\n\nNVMadeira Justinos Sercial 10 years Dry\n\n192,00 kr. 384,00 kr.",
+   "page": 1
+  },
+  {
+   "href": "https://laudrup.dk/products/moinet-blanc-de-blancs-spumante-millesimato-extra-dry",
+   "text": "EKSTRA NEDSAT\nEKSTRA NEDSAT\n\nItalien\n\nNVMoinét Blanc de Blancs Spumante Millesimato Extra Dry\n\nFra 60,00 kr.\nSpar\n60%\nved køb af 6 stk",
+   "page": 1
+  },
+  {
+   "href": "https://laudrup.dk/products/clos-bellane-chateauneuf-du-pape-urgonien-1-14",
+   "text": "SPAR 37%\nSPAR 37%\n\nFrankrig\n|\nRhône\n|\nGrenache\n\n2020Clos Bellane Chateauneuf-du-Pape Urgonien 1.14\n\n449,00 kr. 705,00 kr.",
+   "page": 1
+  },
+  {
+   "href": "https://laudrup.dk/products/rico-nuevo-vereda-de-las-tordigas-garnacha",
+   "text": "SPAR 39%\nSPAR 39%\n\nSpanien\n|\nSierra de Gredos\n|\nGrenache\n\n2021Rico Nuevo Vereda de Las Tordigas Garnacha\n\n185,00 kr. 299,00 kr.\n94\npoint\nJames Suckling",
+   "page": 1
+  },
+  {
+   "href": "https://laudrup.dk/products/p-hardi-santenay-rouge-les-hates-oko-bio",
+   "text": "SPAR 39%\nSPAR 39%\n\nFrankrig\n|\nBourgogne\n|\nPinot Noir\n\n2021Philippe le Hardi Santenay Rouge 'Les Hâtes'\n\n279,00 kr. 456,00 kr.\n4,1\nVivino",
+   "page": 1
+  },
+  {
+   "href": "https://laudrup.dk/products/p-hardi-santenay-rouge-1er-cru-la-comme",
+   "text": "SPAR 41%\nSPAR 41%\n\nFrankrig\n|\nBourgogne\n|\nPinot Noir\n\n2020Philippe le Hardi Santenay Rouge 1. Cru 'La Comme'\n\n445,00 kr. 745,00 kr.\n4,1\nVivino",
+   "page": 1
+  }
+ ],
+ "robots_skipped": []
+}

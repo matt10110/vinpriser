@@ -1856,3 +1856,6 @@
 {"d": "2026-12-01", "k": "supervin|manzone-barolo-docg-castelletto-2020", "e": "gone"}
 {"d": "2026-12-01", "k": "supervin|stephane-brocard-closerie-des-alisiers-chablis-vieilles-vignes-2025", "e": "gone"}
 {"d": "2026-12-01", "k": "supervin|stephane-brocard-gevrey-chambertin-1er-cru-fonteny-2009", "e": "gone"}
+{"d": "2026-12-02", "k": "uhrskov|https://www.uhrskov-vine.dk/beaune-2016-1er-cru-clos-des-mouches-fracois-gaunoux", "e": "new", "ps": 599.0, "p6": null, "p12": null}
+{"d": "2026-12-02", "k": "uhrskov|https://www.uhrskov-vine.dk/cote-de-beaune-villages-2020-louis-jadot", "e": "chg", "ps": 329.0, "p6": 299.0, "p12": null}
+{"d": "2026-12-02", "k": "uhrskov|https://www.uhrskov-vine.dk/bourgogne-chard-2024-les-genevrieres-frederic-esmonin-123", "e": "gone"}
