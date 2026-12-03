@@ -1,0 +1,41 @@
+scrape.py fejlede 2026-12-03T06:29:39+01:00
+                                                     ~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/matt101/vinpriser/scrape.py", line 556, in scrape_homepage
+    goto(page, url)
+    ~~~~^^^^^^^^^^^
+  File "/home/matt101/vinpriser/scrape.py", line 172, in goto
+    page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matt101/vinpriser/.venv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18528, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        )
+        ^
+    )
+    ^
+  File "/home/matt101/vinpriser/.venv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/home/matt101/vinpriser/.venv/lib/python3.13/site-packages/playwright/_impl/_page.py", line 564, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matt101/vinpriser/.venv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 157, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/home/matt101/vinpriser/.venv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/matt101/vinpriser/.venv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://laudrup.dk/", waiting until "domcontentloaded"
+
+2026-12-03T06:29:39 Færdig: {} fejl: ['supervin', 'jyskvin', 'jyskvin_tilbud', 'uhrskov', 'uhrskov_hvid', 'uhrskov_outlet', 'uhrskov_nebbiolo', 'uhrskov_tysk_hvid', 'laudrup', 'forside_supervin', 'forside_jyskvin', 'forside_uhrskov', 'forside_laudrup']
