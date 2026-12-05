@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-05",
+ "regler": {
+  "grupper": {
+   "bourgogne": {
+    "navn": "Bourgogne",
+    "loft": 350
+   },
+   "riesling_de": {
+    "navn": "Tysk Riesling",
+    "loft": 250
+   },
+   "nebbiolo": {
+    "navn": "Piemonte/Nebbiolo",
+    "loft": 250
+   },
+   "etna": {
+    "navn": "Etna",
+    "loft": 250
+   },
+   "jura": {
+    "navn": "Jura",
+    "loft": 250
+   },
+   "galicien_bierzo": {
+    "navn": "Bierzo/Galicien",
+    "loft": 250
+   }
+  },
+  "fald_1_3_fl": 0.15,
+  "fald_6_fl": 0.2,
+  "historik_dage": 14
+ },
+ "kilder": {
+  "supervin.json": {
+   "ok": false,
+   "vine": 74,
+   "overvaaget_siden": "2026-11-24"
+  },
+  "jyskvin_tilbud.json": {
+   "ok": true,
+   "vine": 303,
+   "overvaaget_siden": "2026-11-24"
+  },
+  "uhrskov.json": {
+   "ok": true,
+   "vine": 431,
+   "overvaaget_siden": "2026-11-24"
+  },
+  "uhrskov_hvid.json": {
+   "ok": true,
+   "vine": 295,
+   "overvaaget_siden": "2026-11-24"
+  },
+  "uhrskov_outlet.json": {
+   "ok": true,
+   "vine": 13,
+   "overvaaget_siden": "2026-11-24"
+  },
+  "uhrskov_nebbiolo.json": {
+   "ok": true,
+   "vine": 218,
+   "overvaaget_siden": "2026-11-24"
+  },
+  "uhrskov_tysk_hvid.json": {
+   "ok": true,
+   "vine": 106,
+   "overvaaget_siden": "2026-11-24"
+  },
+  "laudrup.json": {
+   "ok": true,
+   "vine": 17,
+   "overvaaget_siden": "2026-11-24"
+  }
+ },
+ "candidates": [
+  {
+   "type": "ny",
+   "butik": "laudrup",
+   "gruppe": "Bierzo/Galicien",
+   "navn": "SPAR 61% SPAR 61% Spanien | Albariño 2023Pazo Pondal Albariño Rías Baixas 119,00 kr. 299,00 kr. 4,0 Vivino",
+   "url": "https://laudrup.dk/products/pazo-pondal-albarino-rias-baixas",
+   "pris": 119.0,
+   "antal": 1,
+   "priser": {
+    "1": 119.0
+   },
+   "butikkens_foerpris": 299.0,
+   "butikkens_rabat": 0.602,
+   "egen_60d_pris": null,
+   "reelt_fald": null,
+   "historik_dage": null,
+   "udloeber": null,
+   "loft": 250,
+   "styrke": 0.863,
+   "butikkens_typiske_rabat": 0.4
+  },
+  {
+   "type": "ny_6",
+   "butik": "laudrup",
+   "gruppe": "Bourgogne",
+   "navn": "Vin på tilbud Forside Vin på tilbud Filtrer 73 produkter Sorter efter Fremhævet Mest relevante Bestsellere Alfabetisk, A-Å Alfabetisk, Å-A P",
+   "url": "https://laudrup.dk/products/louis-latour-chablis",
+   "pris": 175.0,
+   "antal": 6,
+   "priser": {
+    "6": 175.0
+   },
+   "butikkens_foerpris": 343.14,
+   "butikkens_rabat": 0.49,
+   "egen_60d_pris": null,
+   "reelt_fald": null,
+   "historik_dage": null,
+   "udloeber": null,
+   "loft": 350,
+   "styrke": 0.495,
+   "butikkens_typiske_rabat": 0.0
+  }
+ ]
+}

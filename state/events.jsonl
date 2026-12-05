@@ -1859,3 +1859,174 @@
 {"d": "2026-12-02", "k": "uhrskov|https://www.uhrskov-vine.dk/beaune-2016-1er-cru-clos-des-mouches-fracois-gaunoux", "e": "new", "ps": 599.0, "p6": null, "p12": null}
 {"d": "2026-12-02", "k": "uhrskov|https://www.uhrskov-vine.dk/cote-de-beaune-villages-2020-louis-jadot", "e": "chg", "ps": 329.0, "p6": 299.0, "p12": null}
 {"d": "2026-12-02", "k": "uhrskov|https://www.uhrskov-vine.dk/bourgogne-chard-2024-les-genevrieres-frederic-esmonin-123", "e": "gone"}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-pinot-noir-cotes-d-auxerre-2024-1563936", "e": "new", "ps": 220.0, "p6": 199.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-pinot-noir-cotes-d-auxerre-2025-1646536", "e": "new", "ps": 220.0, "p6": 199.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chablis-2025-1640836", "e": "new", "ps": 215.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/vire-clesse-symphonie-2023-1635636", "e": "new", "ps": 215.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-chardonnay-2024-1622836", "e": "new", "ps": 249.0, "p6": 225.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-pinot-noir-2024-1623336", "e": "new", "ps": 249.0, "p6": 225.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-aligote-cuvee-fraternelle-2023-1596836", "e": "new", "ps": 240.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-cuvee-gerard-2025-1645936", "e": "new", "ps": 285.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-blanc-sous-la-velle-2024-1643436", "e": "new", "ps": 295.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chablis-2024-1634936", "e": "new", "ps": 295.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/santenay-vieilles-vignes-2023-1587936", "e": "new", "ps": 299.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-rouge-2023-1556136", "e": "new", "ps": 305.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/auxey-duresses-les-vireux-2023-1608636", "e": "new", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/auxey-duresses-les-vireux-2024-1643536", "e": "new", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-chardonnay-cuvee-elegance-2023-1596936", "e": "back", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/bourgogne-hautes-cotes-de-nuits-cuvee-des-copains-2023-1596636", "e": "back", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/mercurey-premier-cru-les-velley-2023-1589636", "e": "new", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/saint-romain-le-jarron-2024-1643936", "e": "new", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1644436", "e": "new", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chablis-1er-cru-fourchaume-2025-1640936", "e": "new", "ps": 329.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/santenay-1-er-cru-clos-rousseau-2024-1623536", "e": "new", "ps": 329.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/rully-premier-cru-les-cloux-2023-1590636", "e": "new", "ps": 345.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/santenay-1-er-cru-la-maladiere-vieilles-vignes-2024-1623636", "e": "new", "ps": 345.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/pouilly-fuisse-1er-cru-les-vignes-blanches-2022-1620136", "e": "back", "ps": 369.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/pouilly-fuisse-1er-cru-les-vignes-blanches-2023-1642536", "e": "new", "ps": 369.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/volnay-rouge-2019-1409436", "e": "new", "ps": 369.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chablis-1er-cru-fourchaume-les-cotes-de-fontenay-2023-1600736", "e": "new", "ps": 375.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/monthelie-les-vieilles-vignes-cuvee-genereuse-2022-1567836", "e": "new", "ps": 384.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/beaune-1er-cru-les-tuvilains-2024-1644136", "e": "new", "ps": 385.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/marsannay-la-cote-2025-1645836", "e": "new", "ps": 385.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/pommard-les-noizons-2024-1644336", "e": "new", "ps": 385.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/fixin-la-place-2025-1645736", "e": "new", "ps": 395.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/rully-premier-cru-les-gresigny-2022-1590736", "e": "new", "ps": 395.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chassagne-montrachet-vieilles-vignes-2023-1588336", "e": "new", "ps": 415.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/domaine-sorine-chassagne-montrachet-vieilles-vignes-2021-1488536", "e": "new", "ps": 415.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/pommard-1er-cru-les-charmots-2023-1593136", "e": "back", "ps": 479.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-terroir-du-domaine-2024-1536636", "e": "new", "ps": 495.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-terroir-du-domaine-2025-1645636", "e": "new", "ps": 495.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/saint-aubin-1er-cru-les-combes-au-sud-2024-1643836", "e": "new", "ps": 545.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chassagne-montrachet-2024-1623136", "e": "new", "ps": 549.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2025-1645536", "e": "new", "ps": 549.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/meursault-2024-1623236", "e": "new", "ps": 549.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/morey-saint-denis-2023-1640736", "e": "new", "ps": 575.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chambolle-musigny-derriere-le-four-2025-1645336", "e": "new", "ps": 595.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chambolle-musigny-derriere-le-four-2024-1533936", "e": "new", "ps": 595.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chassagne-montrachet-2025-1643236", "e": "new", "ps": 595.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/meursault-les-tillets-2024-1643636", "e": "new", "ps": 600.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/meursault-vieilles-vignes-2024-1643736", "e": "new", "ps": 600.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/nuits-saint-georges-1er-cru-les-charmois-2021-1567536", "e": "new", "ps": 600.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chablis-1er-cru-fourchaume-2023-1634636", "e": "new", "ps": 615.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chablis-1er-cru-mont-de-milieu-2023-1634736", "e": "new", "ps": 615.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-craipillot-2025-1645436", "e": "new", "ps": 665.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-craipillot-2024-1534936", "e": "new", "ps": 665.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-2023-1597036", "e": "back", "ps": 675.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2018-1356436", "e": "new", "ps": 765.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-lavaux-st-jacques-2024-1533836", "e": "new", "ps": 775.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-lavaux-st-jacques-2025-1645236", "e": "new", "ps": 775.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/morey-saint-denis-1er-cru-renaissance-2023-1590536", "e": "new", "ps": 895.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/morey-saint-denis-1er-cru-renaissance-2018-1356736", "e": "new", "ps": 919.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/morey-saint-denis-1er-cru-renaissance-2021-1521036", "e": "new", "ps": 919.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2021-1520736", "e": "new", "ps": 1039.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-magnum-2022-1619644", "e": "new", "ps": 1175.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/charmes-chambertin-grand-cru-2023-1590036", "e": "new", "ps": 1900.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/charmes-chambertin-grand-cru-2022-1555436", "e": "new", "ps": 1900.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/charmes-chambertin-grand-cru-2021-1555336", "e": "back", "ps": 1990.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chambertin-grand-cru-2022-1555236", "e": "new", "ps": 3280.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chambertin-grand-cru-2023-1590136", "e": "new", "ps": 3280.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/spindler-riesling-halbtrocken-deidesheimer-nonnenstuck-2023-4279036", "e": "new", "ps": 149.0, "p6": 135.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-forster-ungeheuer-2023-4271136", "e": "new", "ps": 165.0, "p6": 149.95, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-klostergarten-kabinett-2023-4272636", "e": "new", "ps": 205.0, "p6": 185.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-2025-4280636", "e": "new", "ps": 215.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-2024-4275136", "e": "new", "ps": 215.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/terrassen-riesling-trocken-2023-4274136", "e": "back", "ps": 230.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-kiedricher-2022-4259036", "e": "new", "ps": 240.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-kiedrich-turmberg-2023-4266136", "e": "new", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-kiedrich-turmberg-2025-4280536", "e": "new", "ps": 325.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/niederhauser-hermannshohle-uber-m-hausen-riesling-trocken-2023-4271336", "e": "new", "ps": 465.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/uhlen-roth-lay-riesling-trocken-2020-4261036", "e": "new", "ps": 465.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/uhlen-roth-lay-riesling-trocken-2021-4264536", "e": "new", "ps": 465.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/niederhauser-klamm-riesling-trocken-magnum-2025-4281744", "e": "new", "ps": 515.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-auslese-kiedrich-grafenberg-0-5-fl-2022-4266624", "e": "new", "ps": 515.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-kiedrich-grafenberg-gg-2024-4280936", "e": "new", "ps": 525.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-kiedrich-grafenberg-gg-2023-4275436", "e": "new", "ps": 525.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-kiedrich-grafenberg-gg-2018-4241936", "e": "new", "ps": 559.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-niederhauser-klamm-eiswein-0-5-fl-2012-4254924", "e": "new", "ps": 775.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/trittenheimer-apotheke-riesling-beerenauslese-0-375-l-2021-4257524", "e": "new", "ps": 870.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-monte-vacano-2022-4275536", "e": "new", "ps": 2000.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/riesling-trocken-monte-vacano-2023-4281036", "e": "new", "ps": 2000.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-il-2020-2411636", "e": "chg", "ps": 245.0, "p6": 119.95, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barolo-noi-2019-2410636", "e": "chg", "ps": 355.0, "p6": 199.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-2024-2398036", "e": "new", "ps": 230.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/langhe-nebbiolo-gavarini-2025-2404336", "e": "new", "ps": 239.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/triacca-sforzato-di-valtellina-san-domenico-2021-2393136", "e": "new", "ps": 240.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/valtellina-superiore-prestigio-2021-2393336", "e": "new", "ps": 240.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barbaresco-2021-2387736", "e": "new", "ps": 255.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barolo-cannubi-2018-2410736", "e": "back", "ps": 670.0, "p6": 289.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barolo-neirane-2020-2275036", "e": "back", "ps": 329.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barolo-la-serra-2020-2275136", "e": "new", "ps": 369.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barolo-la-serra-2021-2392536", "e": "new", "ps": 369.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barbaresco-curra-2021-2398736", "e": "new", "ps": 719.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barbaresco-curra-2020-2385936", "e": "new", "ps": 719.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barbaresco-riserva-2016-2386436", "e": "new", "ps": 1075.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/barbaresco-riserva-magnum-2016-2386444", "e": "new", "ps": 2095.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/croceferro-etna-rosso-doc-2023-2398936", "e": "new", "ps": 235.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/trainara-etna-bianco-doc-2023-2389836", "e": "new", "ps": 235.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/sensazione-di-lava-2023-2409436", "e": "new", "ps": 375.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/centenario-2018-2409336", "e": "new", "ps": 560.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/mencia-2024-3191436", "e": "new", "ps": 144.0, "p6": 129.95, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/vino-de-villa-2023-3130236", "e": "new", "ps": 189.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/la-llorona-2023-3189136", "e": "new", "ps": 280.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/kinki-2023-3181736", "e": "back", "ps": 300.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/kinki-2024-3203636", "e": "new", "ps": 300.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/careo-2024-3196036", "e": "new", "ps": 389.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/cobrana-a-bruxa-2023-3196636", "e": "new", "ps": 389.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/vosne-romanee-les-gaudichots-gramont-2024", "e": "chg", "ps": 1300.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/bourg-blanc-2023-les-femelottes-domaine-chavy-chouet", "e": "chg", "ps": 425.0, "p6": 275.0, "p12": null}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/chablis-grand-cru-grenouilles-2023-louis-michel", "e": "new", "ps": 829.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/barbaresco-a-r-2023-docg-albino-rocca", "e": "new", "ps": 249.0, "p6": 199.0, "p12": null}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/barbaresco-angelo-2019-docg-albino-rocca-1", "e": "new", "ps": 899.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/langhe-nebbiolo-2025-la-spinetta-doc-piemonte", "e": "new", "ps": 199.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/p-hardi-santenay-rouge-les-hates-oko-bio", "e": "new", "ps": 279.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/p-hardi-santenay-rouge-1er-cru-la-comme", "e": "new", "ps": 445.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/pazo-pondal-albarino-rias-baixas", "e": "new", "ps": 119.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/mosbacher-riesling-forst-kabinett-1", "e": "new", "ps": 115.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/nicolas-rossignol-aligote", "e": "new", "ps": 275.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/attis-rias-baixas-nana-albarino-vinas-vellas", "e": "new", "ps": 285.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/stephanie-vincent-michelet-chablis-grand-cru-valmur", "e": "new", "ps": 579.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/stephanie-vincent-michelet-chablis-1-cru-mont-de-milieu-bout", "e": "new", "ps": 289.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/nicolas-rossignol-savigny-les-beaune", "e": "new", "ps": 419.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/nicolas-rossignol-volnay-1-cru-mitans", "e": "new", "ps": 755.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/paul-gauffroy-saint-romain-blanc", "e": "new", "ps": 245.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/van-volxem-bockstein-riesling-spatlese", "e": "new", "ps": 275.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/simonnet-febvre-petit-chablis-bio", "e": "new", "ps": 189.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/p-hardi-mercurey-blanc-la-brigadiere-magnum", "e": "new", "ps": 455.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/p-hardi-cote-dor-blanc-clos-de-la-chaise-dieu-monopole-magnum-oko-bio", "e": "new", "ps": 419.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/p-hardi-saint-aubin-blanc-en-vesvau-magnum", "e": "new", "ps": 717.0, "p6": null, "p12": null}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/louis-latour-chablis", "e": "new", "ps": null, "p6": 175.0, "p12": null}
+{"d": "2026-12-05", "k": "jyskvin|https://www.jyskvin.dk/chablis-2023-1599336", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/aj-vaona-gevrey-chambertin", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/aj-vaona-vosne-romanee", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/attis-rias-baixas-sitta-0-5-l-pereiras-dessert", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/bader-laroche-rheinhessen", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/bader-laroche-rheinhessen-1", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/barale-barolo-oko", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/brandini-langhe-nebbiolo-filari-corti-oko-bio", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/louis-latour-gevrey-chambertin-1", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/louis-latour-givry-rouge", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/louis-latour-rully-blanc", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/neirano-barbaresco-docg", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/p-hardi-gevrey-chambertin-champerrier-du-dessus-1", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/p-hardi-meursault-blanc", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/patrick-pestre-hautes-cotes-de-beaune-blanc-1", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/patrick-pestre-hautes-cotes-de-beaune-rouge", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/paul-gauffroy-gevrey-chambertin-rouge", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/paul-gauffroy-meursault-1-cru-les-cras-blanc", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/paul-gauffroy-monthelie-rouge", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/paul-gauffroy-rully-blanc", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/pio-cesare-barolo-1", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/pio-cesare-barolo-ornato", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/rebholz-riesling-buntsandstein-trocken-oko-bio", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/rebholz-riesling-spatlese-kastanienbusch-vdp-grosse-lage", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/rebholz-riesling-trocken-oko-bio", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/rebholz-weisser-burgunder-oko-bio-1", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/van-volxem-bockstein-riesling-spatlese-1", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/van-volxem-scharzhofberger-gg-riesling-vdp", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/vincent-bouzereau-bourgogne-blanc-cote-dor", "e": "gone"}
+{"d": "2026-12-05", "k": "laudrup|https://laudrup.dk/products/vincent-bouzereau-bourgogne-rouge-cote-dor", "e": "gone"}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/barbaresco-a-r-2020-docg-albino-rocca", "e": "gone"}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/barolo-riserva-10-anni-2015-bel-colle-piemonte", "e": "gone"}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/chablis-grand-cru-grenouilles-2022-louis-michel", "e": "gone"}
+{"d": "2026-12-05", "k": "uhrskov|https://www.uhrskov-vine.dk/pommard-2019-1er-cru-les-epenots-fracois-gaunoux", "e": "gone"}
