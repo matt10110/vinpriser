@@ -1,0 +1,5784 @@
+{
+ "url": "https://www.supervin.dk/vin?Products_dk%5Btoggle%5D%5Bon_discount%5D=true",
+ "variant": "netvaerk",
+ "total_reported": 1626,
+ "count": 74,
+ "truncated": false,
+ "hits": [
+  {
+   "objectID": "166509",
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 127.96,
+      "inc": 159.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 83.96,
+      "inc": 104.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 54.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "Value Rating: ★★★★★★ 6/6",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6/6",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "terzetto-langhe-nebbiolo-2024",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "167111",
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Nerello Mascalese"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 127.96,
+      "inc": 159.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 99.96,
+      "inc": 124.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 69.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "baglio-onuri-nerello-mascalese-2025",
+   "group": "etna"
+  },
+  {
+   "objectID": "166564",
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Mencia"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 87.96,
+      "inc": 109.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 67.96,
+      "inc": 84.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 69.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/es_round.svg",
+     "altText": "Spanien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "martin-codax-pizarras-de-otero-bierzo-2025",
+   "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "166282",
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 167.96,
+      "inc": 209.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 131.96,
+      "inc": 164.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 79.95,
+       "to": "2027-03-31T22:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Berlingske",
+     "max_rating": "",
+     "rating_label": "TOP 5 Nebbiolo under 100,- [nummer 2]",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "terzetto-barbaresco-2023",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "166986",
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Godello"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 127.96,
+      "inc": 159.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 99.96,
+      "inc": 124.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 89.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Tim Atkin",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/es_round.svg",
+     "altText": "Spanien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "martin-codax-mara-martin-godello-monterrei-2025",
+   "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "166478",
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Godello"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 143.96,
+      "inc": 179.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 111.96,
+      "inc": 139.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 99.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 (Value for money)",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/es_round.svg",
+     "altText": "Spanien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "casar-de-burbia-godello-2025",
+   "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "166479",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Mencia"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 143.96,
+      "inc": 179.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 111.96,
+      "inc": 139.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 99.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Tim Atkin",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Guia Peñin",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/es_round.svg",
+     "altText": "Spanien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "casar-de-burbia-mencia-2022",
+   "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "166287",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 159.96,
+      "inc": 199.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 99.95,
+       "to": "2026-12-31T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "terzetto-barolo-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "118527",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Mencia"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 143.96,
+      "inc": 179.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 115.96,
+      "inc": 144.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 114.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vivir el Vino",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Tim Atkin",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/es_round.svg",
+     "altText": "Spanien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "martin-codax-cuatro-pasos-black-bierzo-2021",
+   "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "166493",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 159.96,
+      "inc": 199.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 135.96,
+      "inc": 169.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 119.95,
+       "to": "2027-03-31T22:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "The Wine Journal",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★★ 6/6 stjerner (Value for money)",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "casali-del-barone-barolo-docg-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "165195",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 183.96,
+      "inc": 229.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 139.96,
+      "inc": 174.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 139.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Eros Teboni, Best Sommelier of the World",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "casali-del-barone-barbaresco-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164913",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 159.96,
+      "inc": 199.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 131.96,
+      "inc": 164.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 139.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "tenute-neirano-barbaresco-docg-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "167140",
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 149.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 (Value)",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jeb Dunnuck",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-langhe-nebbiolo-il-crutin-2024",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "166480",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Mencia"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 199.96,
+      "inc": 249.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 159.96,
+      "inc": 199.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 149.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vivir el Vino",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Guia Peñin",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/es_round.svg",
+     "altText": "Spanien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "casar-de-burbia-hombros-mencia-2022",
+   "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "166286",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 247.96,
+      "inc": 309.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 219.96,
+      "inc": 274.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 169.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "tenute-neirano-barolo-docg-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "58324",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 247.96,
+      "inc": 309.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 219.96,
+      "inc": 274.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 179.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "tenute-neirano-barolo-docg-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "166487",
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Mencia"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 199.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Prisvurdering: ★★★★★★ 6/6",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 (Value for money)",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivir el Vino",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Guia Peñin",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/es_round.svg",
+     "altText": "Spanien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "casar-de-burbia-tebaida-mencia-2023",
+   "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "166522",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 271.96,
+      "inc": 339.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 227.96,
+      "inc": 284.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 214.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-i-tre-pais-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "109309",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 271.96,
+      "inc": 339.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 227.96,
+      "inc": 284.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 219.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Enthusiast",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-i-tre-pais-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "118347",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 271.96,
+      "inc": 339.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 227.96,
+      "inc": 284.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 224.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Kerin O'Keefe",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-i-tre-pais-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "166523",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 249.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-bricco-san-pietro-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "81864",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 447.96,
+      "inc": 559.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 331.96,
+      "inc": 414.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 249.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Owen Bargreen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Barolista",
+     "max_rating": "",
+     "rating_label": "93-94 Point",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "GASTRO",
+     "max_rating": "",
+     "rating_label": "5 stjerner ⭐⭐⭐⭐⭐",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "4,1 stjerner",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-gramolere-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "109313",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 249.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "Value rating 5 ud af 6 stjerner",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-san-giovanni-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "13844",
+   "field_vintage": 2018,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 243.96,
+      "inc": 304.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 259.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "92 point",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "International Wine Report",
+     "max_rating": "",
+     "rating_label": "92 point",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Best Italian Wines Annuario",
+     "max_rating": "",
+     "rating_label": "92 point",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "91 point",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "91 point",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Enthusiast",
+     "max_rating": "",
+     "rating_label": "90 point",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "93 point",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "92 point",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,0",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "94 point",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WineCritics.com",
+     "max_rating": "",
+     "rating_label": "92 point",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-i-tre-pais-2018",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "167292",
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Nerello Mascalese"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 443.96,
+      "inc": 554.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 269.95,
+       "to": "2026-12-31T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "giodo-nerello-mascalese-alberelli-di-giodo-2024",
+   "group": "etna"
+  },
+  {
+   "objectID": "117250",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nerello Mascalese"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 356,
+      "inc": 445,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 269.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ (6 ud af 6)",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinhulen.dk",
+     "max_rating": "",
+     "rating_label": "3 / 3 glas – BEDSTE ITALIENSKE VINE TESTET OG VURDERET I 2025",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Michael Godel",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "The Drinks Business",
+     "max_rating": "",
+     "rating_label": "94+ Point",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "giodo-nerello-mascalese-alberelli-di-giodo-2022",
+   "group": "etna"
+  },
+  {
+   "objectID": "118350",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 274.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "4,1 stjerner",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-san-giovanni-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "118348",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 274.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-bricco-san-pietro-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "109311",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 274.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "WINE OF THE WEEK",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6/6",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "Best In Show (97)",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "Best in Show | Top 50 wines",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-bricco-san-pietro-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "167134",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 447.96,
+      "inc": 559.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 331.96,
+      "inc": 414.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★★ 6/6 (Value)",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "4,1 stjerner",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-gramolere-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164327",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 407.96,
+      "inc": 509.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 323.96,
+      "inc": 404.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "Mine yndlingsvine",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6/6",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "95+ Point",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "Høj genkøbsfaktor (v/ 400 kr.)",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6/6",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-castelletto-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "81865",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 403.96,
+      "inc": 504.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-bricat-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "20244",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nerello Mascalese"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 287.2,
+      "inc": 359,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "95 Point",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "93 Point",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "94 Point",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "96+ Point",
+     "rating": 96,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "giodo-nerello-mascalese-alberelli-di-giodo-2020",
+   "group": "etna"
+  },
+  {
+   "objectID": "164547",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 407.96,
+      "inc": 509.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 363.96,
+      "inc": 454.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "GardiniNotes.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "6/6 STJERNER ★★★★★★",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Spectator",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-lecinquevigne-docg-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "32784",
+   "field_vintage": 2019,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Raffaele Vecchione WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-san-giovanni-2019",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "32782",
+   "field_vintage": 2019,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Wine Enthusiast",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Raffaele Vecchione WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-bricco-san-pietro-2019",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "13902",
+   "field_vintage": 2018,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 304.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Falstaff",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-san-giovanni-2018",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164329",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 403.96,
+      "inc": 504.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 324.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Jeb Dunnuck",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jancis Robinson",
+     "max_rating": "",
+     "rating_label": "17,5 / 20 Point",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-bricat-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "48353",
+   "field_vintage": 2019,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 431.96,
+      "inc": 539.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 339.96,
+      "inc": 424.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 344.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-castelletto-2019",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "167135",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 479.96,
+      "inc": 599.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 399.96,
+      "inc": 499.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 349.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-bricat-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "167133",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 407.96,
+      "inc": 509.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 323.96,
+      "inc": 404.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 349.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-castelletto-2022",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "58330",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nerello Mascalese"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 287.2,
+      "inc": 359,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 349.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Frederik Kreutzer",
+     "max_rating": "",
+     "rating_label": "96 Point TOP3 FAVORIT (46 rød- og hvidvine fra Etna)",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jeb Dunnuck",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "95 Point TESTVINDER– BEDSTE VIN",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jane Anson, Inside Bordeaux",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ (★) – 5½ ud af 6 stjerner",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "giodo-nerello-mascalese-alberelli-di-giodo-2021",
+   "group": "etna"
+  },
+  {
+   "objectID": "164548",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 407.96,
+      "inc": 509.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 363.96,
+      "inc": 454.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 349.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Ian D'Agata",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-lecinquevigne-docg-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "32785",
+   "field_vintage": 2017,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 391.96,
+      "inc": 489.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 323.96,
+      "inc": 404.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 349.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinhulen.dk",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "BEDSTE RØDVINE UNDER 400,-",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-san-giovanni-riserva-2017",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "21147",
+   "field_vintage": 2018,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 403.96,
+      "inc": 504.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 354.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Owen Bargreen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-bricat-2018",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "21144",
+   "field_vintage": 2018,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 407.96,
+      "inc": 509.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 347.96,
+      "inc": 434.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 359.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Bonnie Reinwald",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Owen Bargreen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-castelletto-2018",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "48357",
+   "field_vintage": 2019,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 463.96,
+      "inc": 579.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 371.96,
+      "inc": 464.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 364.95,
+       "to": "2027-03-31T22:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 98,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "#1 STØRSTE VINOPLEVELSER 2024",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "BEDSTE VINE UNDER 500,-",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Owen Bargreen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinhulen.dk",
+     "max_rating": "",
+     "rating_label": "3 ud af 3 røde glas 94",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "4,2 stjerner",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "Mine yndlingsvine 95",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "MINE YNDLINGSVINE",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-gramolere-2019",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "20246",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Carricante"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 567.96,
+      "inc": 709.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 299.2,
+      "inc": 374,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 369.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "alberelli-di-giodo-sicilia-carricante-2021",
+   "group": "etna"
+  },
+  {
+   "objectID": "32992",
+   "field_vintage": 2019,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 403.96,
+      "inc": 504.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 369.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "BEDSTE VINE UNDER 500,-",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Owen Bargreen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine-Searcher",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Enthusiast",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-bricat-2019",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "117842",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 403.96,
+      "inc": 504.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 374.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Michael Godel",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Enthusiast",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "4,1 stjerner Vivino",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "Value rating - 5 ud af 6 stjerner",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "broccardo-barolo-ravera-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "13412",
+   "field_vintage": 2017,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 447.96,
+      "inc": 559.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 363.96,
+      "inc": 454.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 374.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "94-97 Point",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "GODT KØB 94 Point",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "93-94 Point",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Ekstra Bladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-gramolere-2017",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "13288",
+   "field_vintage": 2017,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 423.96,
+      "inc": 529.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 355.96,
+      "inc": 444.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 384.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "The Real Review",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-castelletto-2017",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "13287",
+   "field_vintage": 2017,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 423.96,
+      "inc": 529.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 355.96,
+      "inc": 444.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 384.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-bricat-2017",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164550",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 511.96,
+      "inc": 639.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 467.96,
+      "inc": 584.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 399.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-docg-del-comune-di-serralunga-d-alba-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164549",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 487.96,
+      "inc": 609.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 443.96,
+      "inc": 554.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 399.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐4,3",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-docg-del-comune-di-serralunga-d-alba-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "10098",
+   "field_vintage": 2015,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 567.96,
+      "inc": 709.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 483.96,
+      "inc": 604.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 404.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Raffaele Vecchione WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WineCritics.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-castelletto-2015",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "6433",
+   "field_vintage": 2012,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 527.96,
+      "inc": 659.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 443.96,
+      "inc": 554.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 404.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "VV Wine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Spectator",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "4,1 stjerner",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-bricat-2012",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "58332",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Carricante"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 583.96,
+      "inc": 729.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 347.2,
+      "inc": 434,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 429.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Club Oenologique",
+     "max_rating": "",
+     "rating_label": "96 Point",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "95 Point",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jane Anson, Inside Bordeaux",
+     "max_rating": "",
+     "rating_label": "94 Point",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "94 Point",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "93 Point",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "93 Point",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "93 Point",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "alberelli-di-giodo-sicilia-carricante-2022",
+   "group": "etna"
+  },
+  {
+   "objectID": "118119",
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Nerello Mascalese"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 647.96,
+      "inc": 809.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 563.96,
+      "inc": 704.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 499.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Club Oenologique",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Falstaff",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "animantica-etna-rosso-2022",
+   "group": "etna"
+  },
+  {
+   "objectID": "13883",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Carricante"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 567.96,
+      "inc": 709.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 483.96,
+      "inc": 604.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 504.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "Reviewer's Favourites",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Ian D'Agata",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "alberelli-di-giodo-sicilia-carricante-2020",
+   "group": "etna"
+  },
+  {
+   "objectID": "167136",
+   "field_vintage": 2019,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 567.96,
+      "inc": 709.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 523.96,
+      "inc": 654.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 549.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-gramolere-riserva-2019-i-traekasse",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "81870",
+   "field_vintage": 2017,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 567.96,
+      "inc": 709.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 523.96,
+      "inc": 654.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 554.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Owen Bargreen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jeb Dunnuck",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-docg-gramolere-riserva-2017-i-traekasse",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164564",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 799.96,
+      "inc": 999.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 755.96,
+      "inc": 944.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 599.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐4,2",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-docg-raviole-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164553",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 3,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 807.96,
+      "inc": 1009.95,
+      "min": 1,
+      "max": 2,
+      "discount": []
+     },
+     {
+      "ex": 763.96,
+      "inc": 954.95,
+      "min": 3,
+      "max": -1,
+      "discount": {
+       "price": 599.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Spectator",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-docg-liste-2020",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164562",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 927.96,
+      "inc": 1159.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 883.96,
+      "inc": 1104.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 699.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Spectator",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,2",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-docg-cerequio-2021",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "15530",
+   "field_vintage": 2018,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 767.96,
+      "inc": 959.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 683.96,
+      "inc": 854.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 754.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Thomas Rydberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "4,4⭐",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "parusso-barolo-docg-bussia-2018-i-traekasse",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "166074",
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 3,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 1007.96,
+      "inc": 1259.95,
+      "min": 1,
+      "max": 2,
+      "discount": []
+     },
+     {
+      "ex": 963.96,
+      "inc": 1204.95,
+      "min": 3,
+      "max": -1,
+      "discount": {
+       "price": 799.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "GardiniNotes.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 99,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Ian D'Agata",
+     "max_rating": "",
+     "rating_label": "BEST 100 Italian Wines of the Year",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Spectator",
+     "max_rating": "",
+     "rating_label": "TOP 100 Wines of 2025 – bedste Barolo!",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Kerin O'Keefe",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐4,3",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-docg-cannubi-2021-3-styks-i-traekasse",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164557",
+   "field_vintage": 2019,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 1007.96,
+      "inc": 1259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 963.96,
+      "inc": 1204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 849.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "GardiniNotes.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 99,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Spectator",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Falstaff",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐4,3",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-docg-cannubi-2019",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "166484",
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Mencia"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 959.96,
+      "inc": 1199.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 799.96,
+      "inc": 999.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 899.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,5",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/es_round.svg",
+     "altText": "Spanien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "casar-de-burbia-el-castanal-2023",
+   "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "12719",
+   "field_vintage": 2013,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 1,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 1287.96,
+      "inc": 1609.95,
+      "min": 1,
+      "max": -1,
+      "discount": {
+       "price": 999.95,
+       "to": "2080-01-01T00:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "parusso-barolo-docg-bussia-riserva-oro-2013-i-traekasse",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "20245",
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Nerello Mascalese"
+   ],
+   "price_table": {
+    "def": 1,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 1423.96,
+      "inc": 1779.95,
+      "min": 1,
+      "max": -1,
+      "discount": {
+       "price": 1104.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "giodo-nerello-mascalese-alberelli-di-giodo-2020-magnum-i-traekasse",
+   "group": "etna"
+  },
+  {
+   "objectID": "167137",
+   "field_vintage": 2009,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 1,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 1599.96,
+      "inc": 1999.95,
+      "min": 1,
+      "max": -1,
+      "discount": {
+       "price": 1499.95,
+       "to": "2080-01-01T00:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Jeb Dunnuck",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,4",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "manzone-barolo-riserva-cento-anni-2009",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "164560",
+   "field_vintage": 2017,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 2007.2,
+      "inc": 2509,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 1923.2,
+      "inc": 2404,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 1699.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 98,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,5",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "damilano-barolo-docg-riserva-cannubi-1752-2017",
+   "group": "nebbiolo"
+  },
+  {
+   "objectID": "15531",
+   "field_vintage": 2013,
+   "field_grapes": [
+    "Nebbiolo"
+   ],
+   "price_table": {
+    "def": 1,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 3368,
+      "inc": 4210,
+      "min": 1,
+      "max": -1,
+      "discount": {
+       "price": 2999.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "WinesCritic.com",
+     "max_rating": "",
+     "rating_label": "97 Point",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Antonio Galloni",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/it_round.svg",
+     "altText": "Italien",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Trækasse",
+     "color": "wooden-box",
+     "type": "wooden-box"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "parusso-docg-bussia-riserva-oro-vigna-rocche-2013-magnum",
+   "group": "nebbiolo"
+  }
+ ],
+ "cards": [],
+ "attempts": [
+  {
+   "variant": "netvaerk",
+   "url": "https://www.supervin.dk/vin?Products_dk%5Btoggle%5D%5Bon_discount%5D=true",
+   "count": 1626,
+   "total": 1626,
+   "responses": 34,
+   "params": "attributesToHighlight=%5B%5D&attributesToRetrieve=%5B%22objectID%22%2C%22title%22%2C%22node_path%22%2C%22product_image_large%22%2C%22body_short%22%2C%22tags%22%2C%22badge_html%22%2C%22product_image_badge%22%2C%22price_table%22%2C%22hide_price_table%22%2C%22field_cta_hide_price%22%2C%22suggested_retail_price%22%2C%22saving_potential%22%2C%22show_discount%22%2C%22top_cta%22%2C%22commerce_stock_bool%22%2C%22field_cta_link%3Aurl%22%2C%22field_cta_link%3Atitle%22%2C%22field_is_b2b%22%2C%22field_type%22%2C%22product_sku%22%2C%22visma_id%22%2C%22wine_ratings%22%2C%22energy_label%22%2C%22energy_label_",
+   "groups": [
+    {
+     "params": "attributesToHighlight=%5B%5D&attributesToRetrieve=%5B%22objectID%22%2C%22title%22%2C%22node_path%22%2C%22product_image_large%22%2C%22body_short%22%2C%22tags%22%2C%22badge_html%22%2C%22product_image_badge%22%2C%22price_table%22%2C%22hide_price_table%22%2C%22field_cta_hide_price%22%2C%22suggested_reta",
+     "nbHits": 1626,
+     "count": 1626
+    }
+   ]
+  }
+ ],
+ "count_all": 1626
+}
