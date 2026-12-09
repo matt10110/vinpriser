@@ -604,7 +604,7 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 23",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 22",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
@@ -703,7 +703,7 @@
 "jyskvin|https://www.jyskvin.dk/bourgogne-aligote-cuvee-fraternelle-2023-1596836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Bourgogne Aligoté Cuvée Fraternelle 20… LUDOVIC MARTIN, FRANKRIG 240,00 DKK v/3 stk. 265,00 DKK v/1 stk.",
+"name": "Bourgogne Aligoté Cuvée Fraternelle 20… LUDOVIC MARTIN, FRANKRIG 240,00 DKK v/3 stk. 265,00 DKK v/1 stk. Udsolgt",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/bourgogne-aligote-cuvee-fraternelle-2023-1596836",
 "ps": 240.0,
@@ -985,7 +985,7 @@
 "jyskvin|https://www.jyskvin.dk/centenario-2018-2409336": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Centenario 2018 SCIARA, ITALIEN 560,00 DKK v/1 stk. 615,00 DKK Tilbud Denne pris udløber om: 9 dage 17 timer 40 min. 51 sek.",
+"name": "Centenario 2018 SCIARA, ITALIEN 560,00 DKK v/1 stk. 615,00 DKK Tilbud Denne pris udløber om: 8 dage 17 timer 41 min. 00 sek.",
 "group": "etna",
 "url": "https://www.jyskvin.dk/centenario-2018-2409336",
 "ps": 560.0,
@@ -1449,7 +1449,7 @@
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 23 dage 17 timer ",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 22 dage 17 timer ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
@@ -1659,7 +1659,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 23 dage",
+"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 22 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736",
 "ps": 425.0,
@@ -1813,7 +1813,7 @@
 "jyskvin|https://www.jyskvin.dk/hautes-cotes-de-beaune-la-perrieres-2024-1644036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Hautes Côtes de Beaune 'La Perrières'… DOMAINE DENIS CARRÉ, FRANKRIG 239,00 DKK v/3 stk. 269,00 DKK v/1 stk.",
+"name": "Vinbladet Hautes Côtes de Beaune 'La Perrières'… DOMAINE DENIS CARRÉ, FRANKRIG 239,00 DKK v/3 stk. 269,00 DKK v/1 stk.",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/hautes-cotes-de-beaune-la-perrieres-2024-1644036",
 "ps": 239.0,
@@ -2110,7 +2110,7 @@
 "jyskvin|https://www.jyskvin.dk/matilda-nieves-2023-3185736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Vinhjernen TESTVINDER Din Vin Guide Matilda Nieves 2023 BODEGAS RECTORAL DE AMANDI, SPANIEN 115,00 DKK v/6 stk. 155,00 DKK v/1 stk.",
+"name": "Vinhjernen Vinbladet Matilda Nieves 2023 BODEGAS RECTORAL DE AMANDI, SPANIEN 115,00 DKK v/6 stk. 155,00 DKK v/1 stk.",
 "group": "galicien_bierzo",
 "url": "https://www.jyskvin.dk/matilda-nieves-2023-3185736",
 "ps": 155.0,
@@ -4079,7 +4079,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 23 d",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 22 d",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
@@ -4135,7 +4135,7 @@
 "jyskvin|https://www.jyskvin.dk/sensazione-di-lava-2023-2409436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point James Suckling Sensazione di Lava 2023 SCIARA, ITALIEN 375,00 DKK v/1 stk. 415,00 DKK Tilbud Denne pris udløber om: 9 dage 17 timer",
+"name": "94 point James Suckling Sensazione di Lava 2023 SCIARA, ITALIEN 375,00 DKK v/1 stk. 415,00 DKK Tilbud Denne pris udløber om: 8 dage 17 timer",
 "group": "etna",
 "url": "https://www.jyskvin.dk/sensazione-di-lava-2023-2409436",
 "ps": 375.0,
@@ -4688,7 +4688,7 @@
 "laudrup|https://laudrup.dk/products/attis-rias-baixas-nana-albarino-vinas-vellas": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 40% SPAR 40% Spanien | Rìas Baixas | Albariño 2023Attis Nana Viñas Vellas 285,00 kr. 475,00 kr. 94 point James Suckling 93 point Decant",
+"name": "SPAR 40% SPAR 40% Spanien | Rìas Baixas | Albariño 2023 Attis Nana Viñas Vellas 285,00 kr. 475,00 kr. 94 point James Suckling 93 point Decan",
 "group": "galicien_bierzo",
 "url": "https://laudrup.dk/products/attis-rias-baixas-nana-albarino-vinas-vellas",
 "ps": 285.0,
@@ -4777,7 +4777,7 @@
 "laudrup|https://laudrup.dk/products/louis-latour-chablis": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "Vin på tilbud Forside Vin på tilbud Filtrer 73 produkter Sorter efter Fremhævet Mest relevante Bestsellere Alfabetisk, A-Å Alfabetisk, Å-A P",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Chablis | Chardonnay 2025 Louis Latour Chablis Fra 175,00 kr. Spar 49% ved køb af 6 stk",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/louis-latour-chablis",
 "ps": null,
@@ -4837,7 +4837,7 @@
 "laudrup|https://laudrup.dk/products/mosbacher-riesling-forst-kabinett-1": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "EKSTRA NEDSAT EKSTRA NEDSAT Tyskland | Pfalz | Riesling 2024Mosbacher Riesling Forst Kabinett Fra 115,00 kr. Spar 38% ved køb af 3 stk",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Tyskland | Pfalz | Riesling 2024 Mosbacher Riesling Forst Kabinett Fra 115,00 kr. Spar 38% ved køb af 3 stk",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/mosbacher-riesling-forst-kabinett-1",
 "ps": 115.0,
@@ -4866,7 +4866,7 @@
 "laudrup|https://laudrup.dk/products/nicolas-rossignol-aligote": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Aligoté 2023Nicolas Rossignol Aligoté 275,00 kr. 459,00 kr.",
+"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Aligoté 2023 Nicolas Rossignol Aligoté 275,00 kr. 459,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/nicolas-rossignol-aligote",
 "ps": 275.0,
@@ -4880,7 +4880,7 @@
 "laudrup|https://laudrup.dk/products/nicolas-rossignol-savigny-les-beaune": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Pinot Noir 2023Nicolas Rossignol Savigny-lés-Beaune 419,00 kr. 699,00 kr.",
+"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Pinot Noir 2023 Nicolas Rossignol Savigny-lés-Beaune 419,00 kr. 699,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/nicolas-rossignol-savigny-les-beaune",
 "ps": 419.0,
@@ -4894,7 +4894,7 @@
 "laudrup|https://laudrup.dk/products/nicolas-rossignol-volnay-1-cru-mitans": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Pinot Noir 2022Nicolas Rossignol Volnay 1.Cru Mitans 755,00 kr. 1.259,00 kr.",
+"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Pinot Noir 2022 Nicolas Rossignol Volnay 1.Cru Mitans 755,00 kr. 1.259,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/nicolas-rossignol-volnay-1-cru-mitans",
 "ps": 755.0,
@@ -4908,7 +4908,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-cote-dor-blanc-clos-de-la-chaise-dieu-monopole-magnum-oko-bio": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Chardonnay 2024Philippe le Hardi Côte d'or Blanc 'Clos de la Chaise Dieu' Monopole Magnum 419,00 kr",
+"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Chardonnay 2024 Philippe le Hardi Côte d'or Blanc 'Clos de la Chaise Dieu' Monopole Magnum 419,00 k",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-cote-dor-blanc-clos-de-la-chaise-dieu-monopole-magnum-oko-bio",
 "ps": 419.0,
@@ -4937,7 +4937,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-mercurey-blanc-la-brigadiere-magnum": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Chardonnay 2024Philippe le Hardi Mercurey Blanc 'La Brigardière' Magnum 455,00 kr. 759,00 kr. 4,1 V",
+"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Chardonnay 2024 Philippe le Hardi Mercurey Blanc 'La Brigardière' Magnum 455,00 kr. 759,00 kr. 4,1 ",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-mercurey-blanc-la-brigadiere-magnum",
 "ps": 455.0,
@@ -4966,7 +4966,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-saint-aubin-blanc-en-vesvau-magnum": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 40% SPAR 40% Frankrig | Bourgogne | Chardonnay 2023Philippe le Hardi Saint-Aubin 'En Vesvau' Magnum 717,00 kr. 1.195,00 kr. 4,1 Vivino",
+"name": "SPAR 40% SPAR 40% Frankrig | Bourgogne | Chardonnay 2023 Philippe le Hardi Saint-Aubin 'En Vesvau' Magnum 717,00 kr. 1.195,00 kr. 4,1 Vivino",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-saint-aubin-blanc-en-vesvau-magnum",
 "ps": 717.0,
@@ -4980,7 +4980,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-santenay-rouge-1er-cru-la-comme": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Pinot Noir 2020Philippe le Hardi Santenay Rouge 1. Cru 'La Comme' 445,00 kr. 745,00 kr. 4,1 Vivino",
+"name": " SPAR 41% Frankrig|Bourgogne|Pinot Noir 2020 Philippe le Hardi Santenay Rouge 1. Cru 'L... 445,00 kr. 745,00 kr. / 4,1 Vivino ",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-santenay-rouge-1er-cru-la-comme",
 "ps": 445.0,
@@ -4994,7 +4994,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-santenay-rouge-les-hates-oko-bio": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 39% SPAR 39% Frankrig | Bourgogne | Pinot Noir 2021Philippe le Hardi Santenay Rouge 'Les Hâtes' 279,00 kr. 456,00 kr. 4,1 Vivino",
+"name": " SPAR 39% Frankrig|Bourgogne|Pinot Noir 2021 Philippe le Hardi Santenay Rouge 'Les Hâtes' 279,00 kr. 456,00 kr. / 4,1 Vivino ",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-santenay-rouge-les-hates-oko-bio",
 "ps": 279.0,
@@ -5128,7 +5128,7 @@
 "laudrup|https://laudrup.dk/products/paul-gauffroy-saint-romain-blanc": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 50% SPAR 50% Frankrig | Bourgogne | Chardonnay 2024Paul Gauffroy Saint-Romain (2) 245,00 kr. 489,00 kr.",
+"name": "SPAR 50% SPAR 50% Frankrig | Bourgogne | Chardonnay 2024 Paul Gauffroy Saint-Romain 245,00 kr. 489,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/paul-gauffroy-saint-romain-blanc",
 "ps": 245.0,
@@ -5142,7 +5142,7 @@
 "laudrup|https://laudrup.dk/products/pazo-pondal-albarino-rias-baixas": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 61% SPAR 61% Spanien | Albariño 2023Pazo Pondal Albariño Rías Baixas 119,00 kr. 299,00 kr. 4,0 Vivino",
+"name": "SPAR 61% SPAR 61% Spanien | Albariño 2023 Pazo Pondal Albariño Rías Baixas 119,00 kr. 299,00 kr. 4,0 Vivino",
 "group": "galicien_bierzo",
 "url": "https://laudrup.dk/products/pazo-pondal-albarino-rias-baixas",
 "ps": 119.0,
@@ -5262,7 +5262,7 @@
 "laudrup|https://laudrup.dk/products/simonnet-febvre-petit-chablis-bio": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Chablis | Chardonnay 2023Simonnet-Febvre Petit Chablis Fra 189,00 kr. Spar 38% ved køb af 3 stk 89 po",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Chablis | Chardonnay 2023 Simonnet-Febvre Petit Chablis Fra 189,00 kr. Spar 38% ved køb af 3 stk 89 p",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/simonnet-febvre-petit-chablis-bio",
 "ps": 189.0,
@@ -5290,7 +5290,7 @@
 "laudrup|https://laudrup.dk/products/stephanie-vincent-michelet-chablis-grand-cru-valmur": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 38% SPAR 38% Frankrig | Chablis | Chardonnay 2023Stéphanie & Vincent Michelet Chablis Grand Cru Valmur 579,00 kr. 925,00 kr.",
+"name": "SPAR 38% SPAR 38% Frankrig | Chablis | Chardonnay 2023 Stéphanie & Vincent Michelet Chablis Grand Cru Valmur 579,00 kr. 925,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/stephanie-vincent-michelet-chablis-grand-cru-valmur",
 "ps": 579.0,
@@ -5304,7 +5304,7 @@
 "laudrup|https://laudrup.dk/products/van-volxem-bockstein-riesling-spatlese": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 39% SPAR 39% Tyskland | Mosel | Riesling 2022Van Volxem Bockstein Riesling Spätlese 275,00 kr. 445,00 kr.",
+"name": "SPAR 39% SPAR 39% Tyskland | Mosel | Riesling 2022 Van Volxem Bockstein Riesling Spätlese 275,00 kr. 445,00 kr.",
 "group": "riesling_de",
 "url": "https://laudrup.dk/products/van-volxem-bockstein-riesling-spatlese",
 "ps": 275.0,
@@ -18601,7 +18601,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-09"
 },
 "uhrskov|https://www.uhrskov-vine.dk/langhe-nebbiolo-2025-la-spinetta-doc-piemonte": {
 "shop": "uhrskov",
@@ -18616,6 +18617,20 @@
 "exp": null,
 "first": "2026-12-05",
 "since": "2026-12-05"
+},
+"uhrskov|https://www.uhrskov-vine.dk/langhe-nebbiolo-2025-la-spinetta-doc-piemonte-1": {
+"shop": "uhrskov",
+"src": "uhrskov_nebbiolo.json",
+"name": "La Spinetta Langhe Nebbiolo 2025 La Spinetta DOC, Piemonte ",
+"group": "nebbiolo",
+"url": "https://www.uhrskov-vine.dk/langhe-nebbiolo-2025-la-spinetta-doc-piemonte-1",
+"ps": 199.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-09",
+"since": "2026-12-09"
 },
 "uhrskov|https://www.uhrskov-vine.dk/langhe-nebbiolo-maggiur-2023-cascina-luisin": {
 "shop": "uhrskov",
@@ -19232,6 +19247,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-12-01"
+},
+"uhrskov|https://www.uhrskov-vine.dk/magnum-langhe-nebbiolo-2025-la-spinetta-doc-piemonte-150-cl": {
+"shop": "uhrskov",
+"src": "uhrskov_nebbiolo.json",
+"name": "La Spinetta MAGNUM Langhe Nebbiolo 2025 La Spinetta DOC, Piemonte 150cl ",
+"group": "nebbiolo",
+"url": "https://www.uhrskov-vine.dk/magnum-langhe-nebbiolo-2025-la-spinetta-doc-piemonte-150-cl",
+"ps": 499.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-09",
+"since": "2026-12-09"
 },
 "uhrskov|https://www.uhrskov-vine.dk/magnum-meur-grands-charrons-2022-bouzereau": {
 "shop": "uhrskov",
@@ -20274,16 +20303,16 @@
 "uhrskov|https://www.uhrskov-vine.dk/meursault-2024-domaine-sylvain-bzikot": {
 "shop": "uhrskov",
 "src": "uhrskov_hvid.json",
-"name": "Sylvain Bzikot Meursault 2024 Domaine Sylvain Bzikot ",
+"name": "Sylvain Bzikot Meursault 2024 Domaine Sylvain Bzikot Før: ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/meursault-2024-domaine-sylvain-bzikot",
-"ps": 699.0,
+"ps": 499.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 699.0,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-09"
 },
 "uhrskov|https://www.uhrskov-vine.dk/meursault-2024-joseph-drouhin": {
 "shop": "uhrskov",
@@ -21993,6 +22022,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/petit-chablis-2025-domaine-jean-marc-brocard": {
+"shop": "uhrskov",
+"src": "uhrskov_hvid.json",
+"name": "Domaine Jean-Marc Brocard Petit Chablis 2025 Domaine Jean-Marc Brocard ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/petit-chablis-2025-domaine-jean-marc-brocard",
+"ps": 219.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-09",
+"since": "2026-12-09"
+},
 "uhrskov|https://www.uhrskov-vine.dk/pinot-nero-2024-bel-colle-piemonte": {
 "shop": "uhrskov",
 "src": "uhrskov_nebbiolo.json",
@@ -22684,16 +22727,16 @@
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-2024-sylvain-bzikot": {
 "shop": "uhrskov",
 "src": "uhrskov_hvid.json",
-"name": "Sylvain Bzikot Puligny-Montrachet 2024 Domaine Sylvain Bzikot ",
+"name": "Sylvain Bzikot Puligny-Montrachet 2024 Domaine Sylvain Bzikot Før: ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/puligny-montrachet-2024-sylvain-bzikot",
-"ps": 699.0,
+"ps": 499.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 699.0,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-09"
 },
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-enseigneres-2022-olivier-leflaive-1": {
 "shop": "uhrskov",
@@ -23468,16 +23511,16 @@
 "uhrskov|https://www.uhrskov-vine.dk/saint-aubin-premier-cru-2024-sylvain-bzikot": {
 "shop": "uhrskov",
 "src": "uhrskov_hvid.json",
-"name": "Sylvain Bzikot Saint-Aubin Premier CRU 2024 Domaine Sylvain Bzikot ",
+"name": "Sylvain Bzikot Saint-Aubin Premier CRU 2024 Domaine Sylvain Bzikot Før: ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/saint-aubin-premier-cru-2024-sylvain-bzikot",
-"ps": 595.0,
+"ps": 399.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 595.0,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-09"
 },
 "uhrskov|https://www.uhrskov-vine.dk/saint-aubin-premier-cru-2025-murgers-des-dents-de-chien-gerard-thomas": {
 "shop": "uhrskov",
@@ -23575,7 +23618,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-09"
 },
 "uhrskov|https://www.uhrskov-vine.dk/santenay-2022-clos-de-mouches-muzard": {
 "shop": "uhrskov",
@@ -25129,7 +25173,22 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-12-05"
+"since": "2026-12-05",
+"gone": "2026-12-09"
+},
+"uhrskov|https://www.uhrskov-vine.dk/vosne-romanee-les-gaudichots-gramont-2025-1": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Machard de Gramont Vosne-Romanée 1er CRU Les Gaudichots 2025, Machard De Gramont ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/vosne-romanee-les-gaudichots-gramont-2025-1",
+"ps": 1300.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-09",
+"since": "2026-12-09"
 },
 "uhrskov|https://www.uhrskov-vine.dk/vosne-romanee-les-hautes-mazieres-2022-domaine-arnoux-lachaux": {
 "shop": "uhrskov",
