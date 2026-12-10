@@ -604,7 +604,7 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 22",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 21",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
@@ -985,7 +985,7 @@
 "jyskvin|https://www.jyskvin.dk/centenario-2018-2409336": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Centenario 2018 SCIARA, ITALIEN 560,00 DKK v/1 stk. 615,00 DKK Tilbud Denne pris udløber om: 8 dage 17 timer 41 min. 00 sek.",
+"name": "Centenario 2018 SCIARA, ITALIEN 560,00 DKK v/1 stk. 615,00 DKK Tilbud Denne pris udløber om: 7 dage 17 timer 41 min. 10 sek.",
 "group": "etna",
 "url": "https://www.jyskvin.dk/centenario-2018-2409336",
 "ps": 560.0,
@@ -1449,7 +1449,7 @@
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 22 dage 17 timer ",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 21 dage 17 timer ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
@@ -1659,7 +1659,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 22 dage",
+"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 21 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736",
 "ps": 425.0,
@@ -3010,16 +3010,30 @@
 "jyskvin|https://www.jyskvin.dk/riesling-j-r-feinherb-2024-4269036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Vin.connaisseur Riesling J.R. Feinherb 2024 WEINGUT JOSEF ROSCH, TYSKLAND 86,00 DKK v/12 stk. 154,00 DKK v/1 stk.",
+"name": "Vin.connaisseur Riesling J.R. Feinherb 2024 WEINGUT JOSEF ROSCH, TYSKLAND 85,00 DKK v/12 stk. 154,00 DKK v/1 stk.",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/riesling-j-r-feinherb-2024-4269036",
 "ps": 154.0,
 "p6": null,
-"p12": 86.0,
+"p12": 85.0,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-10"
+},
+"jyskvin|https://www.jyskvin.dk/riesling-j-r-feinherb-2025-4282736": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Riesling J.R. Feinherb 2025 WEINGUT JOSEF ROSCH, TYSKLAND 85,00 DKK v/12 stk. 154,00 DKK v/1 stk.",
+"group": "riesling_de",
+"url": "https://www.jyskvin.dk/riesling-j-r-feinherb-2025-4282736",
+"ps": 154.0,
+"p6": null,
+"p12": 85.0,
+"before": null,
+"exp": null,
+"first": "2026-12-10",
+"since": "2026-12-10"
 },
 "jyskvin|https://www.jyskvin.dk/riesling-j-r-trocken-gutswein-2024-4278036": {
 "shop": "jyskvin",
@@ -3034,6 +3048,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"jyskvin|https://www.jyskvin.dk/riesling-j-r-trocken-gutswein-2025-4282836": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Riesling J.R. Trocken Gutswein 2025 WEINGUT JOSEF ROSCH, TYSKLAND 85,00 DKK v/12 stk. 154,00 DKK v/1 stk.",
+"group": "riesling_de",
+"url": "https://www.jyskvin.dk/riesling-j-r-trocken-gutswein-2025-4282836",
+"ps": 154.0,
+"p6": null,
+"p12": 85.0,
+"before": null,
+"exp": null,
+"first": "2026-12-10",
+"since": "2026-12-10"
 },
 "jyskvin|https://www.jyskvin.dk/riesling-kabinett-2024-4273936": {
 "shop": "jyskvin",
@@ -4079,7 +4107,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 22 d",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 21 d",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
@@ -4135,7 +4163,7 @@
 "jyskvin|https://www.jyskvin.dk/sensazione-di-lava-2023-2409436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point James Suckling Sensazione di Lava 2023 SCIARA, ITALIEN 375,00 DKK v/1 stk. 415,00 DKK Tilbud Denne pris udløber om: 8 dage 17 timer",
+"name": "94 point James Suckling Sensazione di Lava 2023 SCIARA, ITALIEN 375,00 DKK v/1 stk. 415,00 DKK Tilbud Denne pris udløber om: 7 dage 17 timer",
 "group": "etna",
 "url": "https://www.jyskvin.dk/sensazione-di-lava-2023-2409436",
 "ps": 375.0,
@@ -10584,12 +10612,12 @@
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/aligote-2025-les-marechaux-domaine-chavy-chouet-2-1",
 "ps": 225.0,
-"p6": 179.0,
+"p6": 169.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-12-01"
+"since": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/aloxe-corton-1er-cru-2017-fournieres-domaine-lupe-cholet": {
 "shop": "uhrskov",
@@ -12617,11 +12645,11 @@
 "url": "https://www.uhrskov-vine.dk/bourgogne-aligote-2024-domaine-jean-collet",
 "ps": 199.0,
 "p6": null,
-"p12": null,
+"p12": 179.0,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-aligote-2025-sounit": {
 "shop": "uhrskov",
@@ -12640,7 +12668,7 @@
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-aligote-le-chapitre-2025-gramont": {
 "shop": "uhrskov",
 "src": "uhrskov_hvid.json",
-"name": "Machard de Gramont Bourgogne Aligoté le Chapitre 2025 Machard De Gramont ",
+"name": "Machard de Gramont Bourgogne Aligoté Le Chapitre 2025 Machard De Gramont ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/bourgogne-aligote-le-chapitre-2025-gramont",
 "ps": 190.0,
@@ -12671,13 +12699,14 @@
 "name": "Domaine Bruno Clavelier Bourgogne Aligote Vielles Vignes 2022 Domaine Bruno Clavelier ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/bourgogne-aligote-vielles-vignes-2022-bruno-clavelier",
-"ps": 399.0,
+"ps": 299.0,
 "p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-10",
+"flag": 299.0
 },
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-aligote-vielles-vignes-2023-bruno-clavelier": {
 "shop": "uhrskov",
@@ -13366,6 +13395,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/bourgogne-le-chapitre-2025-vierge-romaine-gramont-1": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Machard de Gramont Bourgogne Le Chapitre 2025 Vierge Romaine, Marchard De Gramont ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/bourgogne-le-chapitre-2025-vierge-romaine-gramont-1",
+"ps": 230.0,
+"p6": 175.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-10",
+"since": "2026-12-10"
+},
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-les-rouges-champs-2023-mugneret": {
 "shop": "uhrskov",
 "src": "uhrskov.json",
@@ -13756,7 +13799,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-rouge-2025-la-taupe-domaine-chavy-chouet": {
 "shop": "uhrskov",
@@ -13771,6 +13815,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-12-01"
+},
+"uhrskov|https://www.uhrskov-vine.dk/bourgogne-rouge-2025-vierge-romaine-gramont": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Machard de Gramont Bourgogne Rouge 2025 Vierge Romaine, Marchard De Gramont ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/bourgogne-rouge-2025-vierge-romaine-gramont",
+"ps": 220.0,
+"p6": 180.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-10",
+"since": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/bourgogne-rouge-cuvee-etienne-2022-meo-camuzet": {
 "shop": "uhrskov",
@@ -14906,6 +14964,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/chambolle-musigny-les-nazoires-gramont-2025-1-1": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Machard de Gramont Chambolle-Musigny Les Nazoires 2025, Machard De Gramont ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/chambolle-musigny-les-nazoires-gramont-2025-1-1",
+"ps": 599.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-10",
+"since": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/chambolle-musigny-les-veroilles-2022-bruno-clair": {
 "shop": "uhrskov",
@@ -17230,6 +17302,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/gevrey-chambertin-presonnier-gramont-2025-1": {
+"shop": "uhrskov",
+"src": "uhrskov.json",
+"name": "Machard de Gramont Gevrey-Chambertin Pressonier 2025, Machard De Gramont ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/gevrey-chambertin-presonnier-gramont-2025-1",
+"ps": 430.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-10",
+"since": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/gevrey-chambertin-vieilles-vignes-2021-domaine-pierre-labet": {
 "shop": "uhrskov",
@@ -21423,7 +21509,7 @@
 "uhrskov|https://www.uhrskov-vine.dk/nsg-creux-fraiche-2025-gramont": {
 "shop": "uhrskov",
 "src": "uhrskov_hvid.json",
-"name": "Machard de Gramont Nuits-Saint-Georges Blanc Creux Fraiche Eux 2025 Machard De Gramont ",
+"name": "Machard de Gramont Nuits-Saint-Georges BLANC Creux Fraiche Eux 2025 Machard De Gramont ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/nsg-creux-fraiche-2025-gramont",
 "ps": 430.0,
@@ -22536,11 +22622,11 @@
 "url": "https://www.uhrskov-vine.dk/puligny-montrachet-2022-francois-clarillon",
 "ps": 999.0,
 "p6": null,
-"p12": 729.0,
+"p12": 749.0,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-2022-la-rousselle-bzikot": {
 "shop": "uhrskov",
@@ -22568,7 +22654,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-2022-paul-pernot": {
 "shop": "uhrskov",
@@ -22611,6 +22698,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-2023-oliver-leflaive": {
+"shop": "uhrskov",
+"src": "uhrskov_hvid.json",
+"name": "Olivier Leflaive Puligny-Montrachet 2023 Olivier Leflaive ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/puligny-montrachet-2023-oliver-leflaive",
+"ps": 1150.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-10",
+"since": "2026-12-10"
 },
 "uhrskov|https://www.uhrskov-vine.dk/puligny-montrachet-2023-premier-cru-clavoillon-domaine-leflaive": {
 "shop": "uhrskov",
