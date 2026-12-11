@@ -34,8 +34,8 @@
  },
  "kilder": {
   "supervin.json": {
-   "ok": false,
-   "vine": 0,
+   "ok": true,
+   "vine": 326,
    "overvaaget_siden": "2026-11-24"
   },
   "jyskvin_tilbud.json": {
@@ -75,32 +75,32 @@
   },
   "theis_tilbud.json": {
    "ok": true,
-   "vine": 0,
+   "vine": 1,
    "overvaaget_siden": "2026-12-11"
   },
   "theis_bourgogne.json": {
    "ok": true,
-   "vine": 4,
+   "vine": 160,
    "overvaaget_siden": "2026-12-11"
   },
   "theis_piemonte.json": {
    "ok": true,
-   "vine": 5,
+   "vine": 36,
    "overvaaget_siden": "2026-12-11"
   },
   "theis_tysk_hvid.json": {
    "ok": true,
-   "vine": 3,
+   "vine": 31,
    "overvaaget_siden": "2026-12-11"
   },
   "theis_spansk.json": {
    "ok": true,
-   "vine": 1,
+   "vine": 15,
    "overvaaget_siden": "2026-12-11"
   },
   "philipson_tilbud.json": {
    "ok": true,
-   "vine": 0,
+   "vine": 1,
    "overvaaget_siden": "2026-12-11"
   },
   "philipson_bourgogne.json": {
@@ -124,7 +124,7 @@
    "overvaaget_siden": "2026-12-11"
   },
   "loegismose_bourgogne.json": {
-   "ok": true,
+   "ok": false,
    "vine": 0,
    "overvaaget_siden": "2026-12-11"
   }

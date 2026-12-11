@@ -1,7 +1,8 @@
 {
  "date": "2026-12-11",
- "started": "2026-12-11T07:51:09",
+ "started": "2026-12-11T09:00:40",
  "results": {
+  "supervin": 326,
   "jyskvin": 14946,
   "jyskvin_tilbud": 480,
   "uhrskov": 433,
@@ -15,7 +16,7 @@
   "theis_piemonte": 48,
   "theis_tysk_hvid": 39,
   "theis_spansk": 108,
-  "philipson_tilbud": 47,
+  "philipson_tilbud": 46,
   "philipson_bourgogne": 24,
   "philipson_piemonte": 48,
   "philipson_tyskland": 48,
@@ -27,7 +28,7 @@
   "forside_laudrup": 599
  },
  "errors": {
-  "supervin": "TypeError: normalize() argument 2 must be str, not list"
+  "loegismose_bourgogne": "TOM: 0 produkter fundet - siden er måske nede eller har ændret layout"
  },
  "browser": {
   "executable": "/usr/bin/chromium",
@@ -122,5 +123,5 @@
   "https://laudrup.dk/": true,
   "https://www.jyskvin.dk/vintilbud?products_per_page=90&sorts=p.price-ASC": true
  },
- "finished": "2026-12-11T08:00:39"
+ "finished": "2026-12-11T09:11:36"
 }
