@@ -35,6 +35,8 @@ DROP_SIX = 0.20         # fald i 6-flaskepris (kræver mere)
 NEW_CLAIM_SMALL = 0.30  # ny vin: butikken skal selv angive mindst 30 % rabat (1-3 fl.)
 NEW_CLAIM_SIX = 0.45    # ny vin kun med 6-pris: mindst 45 % i forhold til 1-flaskeprisen
 REFLAG_STEP = 0.05      # samme vin meldes igen, hvis prisen falder yderligere 5 %
+MARKET_GAP = 0.15       # billigst_dk: mindst 15 % under laveste pris for samme vin i en anden dansk butik
+MAX_MARKET = 8          # højst så mange billigst_dk-kandidater pr. dag
 MAX_CANDIDATES = 30
 
 
@@ -88,6 +90,8 @@ def classify_text(text, hint=None):
         return "bourgogne" if "frankrig" in t and _has(t, BURG_WORDS) else None
     if hint == "jysk_riesling":
         return "riesling_de" if "tyskland" in t else None
+    if hint == "tysk":             # kategori med kun tyske vine: Riesling er nok
+        return "riesling_de" if "riesling" in t else None
     if hint in GROUPS:
         return hint
     # uden hint (fx Laudrups samlede tilbudsliste)
@@ -109,15 +113,29 @@ def classify_text(text, hint=None):
     return None
 
 
+def supervin_name(h):
+    """Siden 2/12 2026 hedder feltet "title"; tidligere "field_product"."""
+    return h.get("field_product") or h.get("title") or (h.get("node_path") or "").replace("-", " ") or None
+
+
+def supervin_country(h):
+    c = h.get("country")
+    if c:
+        return c if isinstance(c, str) else " ".join(c)
+    return " ".join(t.get("altText") or "" for t in (h.get("tags") or [])
+                    if isinstance(t, dict) and t.get("type") == "country")
+
+
 def classify_supervin(h):
     grapes = [norm(g) for g in (h.get("field_grapes") or [])]
     area, district = norm(h.get("area")), norm(h.get("district"))
-    country = norm(h.get("country") if isinstance(h.get("country"), str) else " ".join(h.get("country") or []))
-    name = norm(h.get("field_product"))
+    country = norm(supervin_country(h))
+    name = norm(supervin_name(h))
     where = " ".join([area, district, country, name])
     if "cremant" in name:
         return None
-    if area == "bourgogne":
+    # Område mangler i de nye data: Bourgogne genkendes så på land + appellation i navnet.
+    if area == "bourgogne" or (not area and "frankrig" in country and _has(name, BURG_WORDS)):
         return "bourgogne" if set(grapes) & {"pinot noir", "chardonnay", "aligote"} else None
     if "riesling" in grapes and (_has(where, DE_REGIONS)):
         return "riesling_de"
@@ -125,7 +143,8 @@ def classify_supervin(h):
         return "nebbiolo"
     if _has(where, ["etna"]) or set(grapes) & {"nerello mascalese", "nerello cappuccio", "carricante"}:
         return "etna"
-    if _has(" ".join([area, district]), ["jura"]) or set(grapes) & {"savagnin", "poulsard", "ploussard", "trousseau"}:
+    if _has(" ".join([area, district]), ["jura"]) or set(grapes) & {"savagnin", "poulsard", "ploussard", "trousseau"} \
+            or (not area and "frankrig" in country and _has(name, JURA_WORDS)):
         return "jura"
     if _has(where, GAL_WORDS) or set(grapes) & {"mencia", "godello", "souson", "caino", "merenzao", "brancellao"}:
         return "galicien_bierzo"
@@ -156,7 +175,7 @@ def items_supervin(d):
             if disc.get("to"):
                 exp = str(disc["to"])[:10]
         key = h.get("node_path") or h.get("objectID")
-        out.append({"id": key, "name": h.get("field_product"), "group": g, "prices": prices,
+        out.append({"id": key, "name": supervin_name(h), "group": g, "prices": prices,
                     "before": before, "exp": exp if exp and not exp.startswith("2080") else None,
                     "url": f"https://www.supervin.dk/{h.get('node_path')}" if h.get("node_path") else None,
                     "sold_out": h.get("commerce_stock_bool") in (0, False)})
@@ -219,6 +238,59 @@ def items_laudrup(d):
     return out
 
 
+# Generisk prisudtræk fra kortets tekst (Theis, Philipson, Løgismose). Kendte mønstre:
+#   Theis:     "1 stk. 249,95 kr169,95 kr" (før, nu)  ·  "6 stk. 429,95 kr"
+#   Philipson: "KUN 379,95 DKK Pr. fl. v/6 stk."  ·  "FRA 172,00 DKK PR. FL. V/12"
+#   Løgismose: "111,60 pr. stk. v/6 Normalpris 279,-"  ·  "1.899,- pr. stk. v/1"
+NUMX = r"(\d{1,3}(?:\.\d{3})+(?:,\d{2}|,-)?|\d+(?:,\d{2}|,-))"
+
+
+def PX(s):
+    return P(s.replace(",-", ",00")) if "," in s else float(s.replace(".", ""))
+
+
+def parse_generic_prices(t):
+    prices, before = {}, None
+    for q, a, b in re.findall(r"(\d+)\s*stk\.?\s*" + NUMX + r"\s*kr\.?\s*(?:" + NUMX + r"\s*kr)?", t, re.I):
+        q = int(q)
+        if b:
+            prices[q] = PX(b)
+            if q == 1 and PX(a) > PX(b):
+                before = PX(a)
+        else:
+            prices[q] = PX(a)
+    for p, q in re.findall(NUMX + r"\s*(?:kr\.?|DKK)?\s*(?:pr\.?\s*(?:stk|fl)\.?\s*)?v/\s*(\d+)", t, re.I):
+        prices.setdefault(int(q), PX(p))
+    m = re.search(r"(?:Normalpris|Før|Vejl\.?\s*pris|Vejledende pris)[:\s]*" + NUMX, t, re.I)
+    if m and not before:
+        before = PX(m.group(1))
+    if not prices:
+        nums = [PX(x) for x in re.findall(NUMX + r"\s*(?:kr|DKK)", t, re.I)]
+        if nums:
+            prices[1] = nums[-1] if len(nums) == 2 and nums[1] < nums[0] else nums[0]
+            if len(nums) == 2 and nums[1] < nums[0]:
+                before = before or nums[0]
+    prices = {q: p for q, p in prices.items() if p and 20 <= p <= 20000 and 1 <= q <= 24}
+    return prices, before
+
+
+def items_generic(d, hint=None):
+    out = []
+    for c in d.get("items") or []:
+        t = re.sub(r"\s+", " ", c.get("text") or "")
+        g = classify_text(t, hint)
+        if not g:
+            continue
+        prices, before = parse_generic_prices(t)
+        if not prices:
+            continue
+        low = t.lower()
+        out.append({"id": c["href"], "name": t[:140], "group": g, "prices": prices, "before": before,
+                    "exp": None, "url": c["href"],
+                    "sold_out": "udsolgt" in low or "ikke på lager" in low or "ikke paa lager" in low})
+    return out
+
+
 SOURCES = {  # snapshot-fil -> (butik, parser)
     "supervin.json": ("supervin", items_supervin),
     "jyskvin_tilbud.json": ("jyskvin", items_jysk),
@@ -228,7 +300,71 @@ SOURCES = {  # snapshot-fil -> (butik, parser)
     "uhrskov_nebbiolo.json": ("uhrskov", lambda d: items_uhrskov(d, "nebbiolo")),
     "uhrskov_tysk_hvid.json": ("uhrskov", lambda d: items_uhrskov(d, "riesling_de")),
     "laudrup.json": ("laudrup", items_laudrup),
+    "theis_tilbud.json": ("theis", items_generic),
+    "theis_bourgogne.json": ("theis", items_generic),
+    "theis_piemonte.json": ("theis", items_generic),
+    "theis_tysk_hvid.json": ("theis", lambda d: items_generic(d, "tysk")),
+    "theis_spansk.json": ("theis", items_generic),
+    "philipson_tilbud.json": ("philipson", items_generic),
+    "philipson_bourgogne.json": ("philipson", items_generic),
+    "philipson_piemonte.json": ("philipson", items_generic),
+    "philipson_tyskland.json": ("philipson", lambda d: items_generic(d, "tysk")),
+    "philipson_jura.json": ("philipson", items_generic),
+    "loegismose_bourgogne.json": ("loegismose", items_generic),
 }
+
+# ---------- samme vin i flere danske butikker ----------
+STOP = set("""domaine dom chateau ch maison bodegas bodega weingut cantina tenuta azienda agricola de du des la le
+les di del della dello el the and et og vin wine vino rouge blanc rosso bianco tinto red white kr dkk stk fl pr v
+tilbud spar point points pris normalpris for fra kun ved nu inkl moms frankrig italien tyskland spanien
+bourgogne aoc doc docg igt cl l denne udl udlober jeb dunnuck james suckling robert parker advocate
+spectator enthusiast vinous antonio galloni decanter falstaff gambero jancis robinson burghound tim atkin
+stk spar procent magnum er nahe mosel saar ruwer rheingau rheinhessen pfalz franken baden sicilien sicilia
+sicily piemonte piemont galicien galicia france italy germany spain""".split())
+# Ord, der går igen på tværs af producenter; et match kræver, at de øvrige ("særlige") ord passer.
+GENERIC = set("""pinot noir chardonnay aligote gamay vieilles vielles vignes vv cuvee premier cru grand
+riesling trocken feinherb kabinett spatlese auslese gutswein ortswein gg grosses gewachs erste lage alte reben
+nebbiolo langhe barolo barbaresco roero alba etna nerello mascalese carricante jura savagnin chardonnay
+mencia godello bierzo ribeira sacra valdeorras sur lie reserve reserva riserva selection tradition
+cotes cote nuits beaune villages hautes""".split())
+
+
+def name_tokens(name):
+    t = norm(name)
+    t = re.sub(r"\d+[.,]\d+", " ", t)                    # priser
+    years = set(re.findall(r"\b(19[5-9]\d|20[0-4]\d)\b", t))
+    words = {w for w in re.findall(r"[a-z]{2,}", t) if w not in STOP}
+    return words, years
+
+
+def same_wine(a, b):
+    """Samme årgang, og hvert navns særlige ord (producent, mark, cuvée) findes i det andet navn."""
+    (wa, ya), (wb, yb) = a, b
+    if len(ya) != 1 or ya != yb:
+        return False
+    da, db = wa - GENERIC, wb - GENERIC
+    return bool(da) and bool(db) and da <= wb and db <= wa and len(wa & wb) >= 2
+
+
+def judge_market(it, me, pool):
+    """R3-kandidat: prisen ved 1-3 fl. er mindst 15 % under den laveste pris for samme vin og årgang
+    hos en anden dansk butik (nuværende priser). Navne matches forsigtigt; Claude tjekker bagefter.
+    pool = [(vin, tokens)] med samme gruppe og årgang."""
+    if not it["ps"] or it["ps"] > GROUPS[it["group"]]["loft"]:
+        return None
+    others = [v for v, tk in pool if v.get("shop") != it["shop"] and same_wine(me, tk)]
+    if not others:
+        return None
+    low = min(others, key=lambda v: v["ps"])
+    if it["ps"] <= low["ps"] * (1 - MARKET_GAP):
+        q = min(q for q, p in it["prices"].items() if p == it["ps"])
+        c = _base(it, "billigst_dk", it["ps"], q)
+        gap = 1 - it["ps"] / low["ps"]
+        c.update({"anden_butik": low["shop"], "anden_pris": low["ps"], "anden_url": low.get("url"),
+                  "anden_navn": low.get("name"), "under_anden": round(gap, 3),
+                  "styrke": round(c["styrke"] + gap * 2, 3)})
+        return c
+    return None
 
 
 def effective(prices):
@@ -380,6 +516,38 @@ def main(date=None):
             v["gone"] = today
             ev(k, "gone")
 
+    # Samme vin billigere end i alle andre overvågede danske butikker (R3). Vurderes dagligt for alle
+    # vine, der er på listen i dag; en kilde skal have været overvåget i NEW_AFTER_DAYS dage, så nye
+    # butikker ikke giver falske kup, før deres priser er tjekket.
+    buckets = {}
+    for k, v in current.items():
+        if v.get("gone") or not v.get("ps"):
+            continue
+        tk = name_tokens(v.get("name"))
+        if len(tk[1]) == 1:
+            buckets.setdefault((v.get("group"), next(iter(tk[1]))), []).append((v, tk))
+    market, cand_urls = [], {c["url"] for c in cands}
+    for k, it in seen.items():
+        v = current.get(k)
+        if not v or v.get("gone") or it["sold_out"] or not src_ok.get(it["src"]) or it["url"] in cand_urls:
+            continue
+        age = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(sources[it["src"]])).days
+        if age < NEW_AFTER_DAYS:
+            continue
+        me = name_tokens(it["name"])
+        if len(me[1]) != 1:
+            continue
+        c = judge_market(it, me, buckets.get((it["group"], next(iter(me[1]))), []))
+        if c:
+            if not v.get("flag_dk") or it["ps"] <= v["flag_dk"] * (1 - REFLAG_STEP):
+                market.append((c, v))
+        else:
+            v.pop("flag_dk", None)   # ikke længere billigst: må meldes igen senere
+    market = sorted(market, key=lambda cv: -cv[0]["styrke"])[:MAX_MARKET]
+    for c, v in market:
+        v["flag_dk"] = c["pris"]
+    market = [c for c, _ in market]
+
     # Fald i butikkens egen pris vejer tungest; nye vine (kun butikkens egen rabat) højst 8 om dagen.
     strong = sorted([c for c in cands if c["type"].startswith("fald")], key=lambda c: -c["styrke"])
     weak = sorted([c for c in cands if c["type"].startswith("ny")], key=lambda c: -c["styrke"])[:8]
@@ -389,14 +557,14 @@ def main(date=None):
             for v in current.values():
                 if v.get("url") == c["url"] and v.get("flag") == c["pris"]:
                     v.pop("flag", None)
-    cands = (strong + weak)[:MAX_CANDIDATES]
+    cands = (strong + market + weak)[:MAX_CANDIDATES]
     (STATE / "current.json").write_text(json.dumps(dict(sorted(current.items())), ensure_ascii=False, indent=0))
     (STATE / "sources.json").write_text(json.dumps(sources, ensure_ascii=False, indent=1))
     with open(STATE / "events.jsonl", "a") as fh:
         for e in new_events:
             fh.write(json.dumps(e, ensure_ascii=False) + "\n")
     out = {"date": today, "regler": {"grupper": GROUPS, "fald_1_3_fl": DROP_SMALL, "fald_6_fl": DROP_SIX,
-                                     "historik_dage": HIST_MIN_DAYS},
+                                     "historik_dage": HIST_MIN_DAYS, "billigst_dk": MARKET_GAP},
            "kilder": {f: {"ok": ok, "vine": sum(1 for v in seen.values() if v["src"] == f),
                           "overvaaget_siden": sources.get(f)} for f, ok in src_ok.items()},
            "candidates": cands}

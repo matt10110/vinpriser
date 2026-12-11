@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Dagligt snapshot af tilbud hos Supervin, Jysk Vin, Uhrskov og Laudrup.
+"""Dagligt snapshot af tilbud hos Supervin, Jysk Vin, Uhrskov, Laudrup, Theis Vin, Philipson Wine og Løgismose.
 
 Indlæser de offentlige lister i en headless Chromium (som en almindelig browser),
 gemmer produkternes tekst og priser som JSON i snapshots/<dato>/ og skriver en
 meta.json med antal og eventuelle fejl. Adresser, som butikkens robots.txt spærrer,
 hentes ikke. watch.py læser bagefter snapshottet og finder nye reelle kup.
-Én kørsel = ca. 90 sidevisninger fordelt på fire butikker.
+Én kørsel = ca. 150 sidevisninger fordelt på syv butikker.
 """
 import datetime
 import json
@@ -60,6 +60,32 @@ UHRSKOV_TYSK_HVID = "https://www.uhrskov-vine.dk/produkter/vin/hvidvin/tyskland-
 # Laudrup: den filtrerede Bourgogne-adresse (filter.p.m.custom.omrade=...) er spærret i
 # Laudrups robots.txt, så vi henter hele tilbudslisten (ca. 100 vine) og filtrerer selv.
 LAUDRUP = "https://laudrup.dk/collections/tilbud?page={p}"
+# ---------- flere butikker (dec. 2026) ----------
+# Theis Vin (Shopify): hele kategorier, så vi kender normalprisen og kan se reelle fald,
+# plus tilbudslisten. Shopifys robots.txt spærrer sortering og kombinerede filtre, ikke ?page=.
+THEIS = "https://www.theis-vine.dk/collections/{c}?page={{p}}"
+THEIS_COLLECTIONS = {                       # snapshot-navn -> kollektion
+    "theis_tilbud": "vintilbud",
+    "theis_bourgogne": "bourgogne-vin",
+    "theis_piemonte": "rodvin-fra-piemonte",
+    "theis_tysk_hvid": "tysk-hvidvin",
+    "theis_spansk": "spansk-vin",
+}
+# Philipson Wine: robots.txt spærrer PageNum (sidenummer), så vi tager kun den første side,
+# som siden selv viser, og ruller/klikker ikke videre.
+PHILIPSON = {
+    "philipson_tilbud": "https://philipsonwine.com/alle-tilbud",
+    "philipson_bourgogne": "https://philipsonwine.com/vin/alle-vine/omraader/bourgogne",
+    "philipson_piemonte": "https://philipsonwine.com/vin/roedvin/lande/italien/piemonte",
+    "philipson_tyskland": "https://philipsonwine.com/vin/alle-vine/lande/tyskland",
+    "philipson_jura": "https://philipsonwine.com/vin/hvidvin/omraader/jura",
+}
+# Løgismose: Bourgogne-kategorien (ca. 290 vine). Flere vine hentes med sidens egen "Vis flere"-knap.
+LOEGISMOSE = {
+    "loegismose_bourgogne": "https://loegismose.dk/vin/omraader/bourgogne",
+}
+MORE_BUTTONS = ("Vis flere", "Indlæs flere", "Se flere", "Hent flere")
+
 HOMEPAGES = {
     "supervin": "https://www.supervin.dk/",
     "jyskvin": "https://www.jyskvin.dk/",
@@ -92,7 +118,7 @@ JS_SUPERVIN_HITS = """() => {
     let nb = res.nbHits ?? null;
     const stats = parse(st['searchStats.state']);
     if (stats && stats.nbHits != null) nb = stats.nbHits;
-    const keep = ['field_product', 'field_producer', 'field_vintage', 'area', 'district', 'facet_types',
+    const keep = ['title', 'field_product', 'field_producer', 'field_vintage', 'area', 'district', 'facet_types',
       'field_grapes', 'country', 'default_price', 'price_table', 'wine_ratings', 'ratings', 'organic', 'tags',
       'discount_expiration_date', 'commerce_stock_bool', 'is_leftover', 'content_label', 'node_path'];
     return {nbHits: nb, key: resKey, hits: res.hits.map(h => {
@@ -224,7 +250,9 @@ def _scroll_step(page):
     page.wait_for_timeout(1400)
 
 
-SUPERVIN_KEEP = ("objectID", "field_product", "field_producer", "field_vintage", "country", "area", "district",
+# Siden 2/12 2026 henter Supervins side kun udvalgte felter: navnet ligger i "title", landet i "tags",
+# og område/distrikt mangler. Begge sæt felter gemmes, så klassificeringen virker med begge udgaver.
+SUPERVIN_KEEP = ("objectID", "title", "field_product", "field_producer", "field_vintage", "country", "area", "district",
                  "facet_types", "field_grapes", "default_price", "price_table", "wine_ratings", "ratings",
                  "organic", "tags", "discount_expiration_date", "commerce_stock_bool", "is_leftover",
                  "content_label", "node_path")
@@ -463,15 +491,16 @@ def robots_allowed(page, url):
 # ---------- Shopify (Laudrup) ----------
 # Finder hvert produktkort som den største boks omkring et produktlink, der ikke også
 # indeholder links til andre produkter. Uafhængigt af temaets klassenavne.
-JS_SHOPIFY_CARDS = """() => {
+JS_PRODUCT_CARDS = """(pat) => {
   const key = h => h.split('?')[0].split('#')[0];
+  const sel = 'a[href*="' + pat + '"]';
   const out = new Map();
-  for (const a of document.querySelectorAll('a[href*="/products/"]')) {
+  for (const a of document.querySelectorAll(sel)) {
     const href = key(a.href);
     if (out.has(href)) continue;
     let el = a;
     while (el.parentElement && el.parentElement !== document.body) {
-      const hrefs = new Set([...el.parentElement.querySelectorAll('a[href*="/products/"]')].map(x => key(x.href)));
+      const hrefs = new Set([...el.parentElement.querySelectorAll(sel)].map(x => key(x.href)));
       if (hrefs.size > 1) break;
       el = el.parentElement;
     }
@@ -479,6 +508,7 @@ JS_SHOPIFY_CARDS = """() => {
   }
   return [...out.values()];
 }"""
+JS_SHOPIFY_CARDS = "() => (" + JS_PRODUCT_CARDS + ")('/products/')"
 
 
 def scrape_shopify_listing(page, url_tpl, max_pages=10):
@@ -504,6 +534,41 @@ def scrape_shopify_listing(page, url_tpl, max_pages=10):
         items.extend(new)
     return {"url": url_tpl, "total_reported": total, "count": len(items), "items": items,
             "robots_skipped": skipped}
+
+
+def scrape_cards_page(page, url, link_pat, more_clicks=0):
+    """Én listeside (ingen URL-parametre): læs produktkortene omkring links, der indeholder link_pat.
+    more_clicks > 0: klik sidens egen "Vis flere"-knap op til så mange gange (kun hvor det er i orden)."""
+    goto(page, url)
+    page.wait_for_timeout(2500)
+    _decline_cookies(page)
+    clicks = 0
+    for _ in range(more_clicks):
+        before = len(page.evaluate(JS_PRODUCT_CARDS, link_pat))
+        btn = None
+        for label in MORE_BUTTONS:
+            loc = page.locator(f"button:has-text('{label}'), a:has-text('{label}')").first
+            try:
+                if loc.is_visible(timeout=800):
+                    btn = loc
+                    break
+            except Exception:
+                pass
+        if btn is None:
+            break
+        try:
+            btn.scroll_into_view_if_needed(timeout=3000)
+            btn.click(timeout=5000)
+        except Exception:
+            break
+        page.wait_for_timeout(2500)
+        clicks += 1
+        if len(page.evaluate(JS_PRODUCT_CARDS, link_pat)) <= before:
+            break
+    m = re.search(r"(\d[\d.]*)\s+(?:resultater|produkter|vine)\b", page.evaluate(JS_MAIN_TEXT), re.I)
+    items = page.evaluate(JS_PRODUCT_CARDS, link_pat)
+    return {"url": url, "total_reported": int(m.group(1).replace(".", "")) if m else None,
+            "count": len(items), "clicks": clicks, "items": items}
 
 
 def scrape_magento_listing(page, url_tpl, max_pages=60):
@@ -573,6 +638,12 @@ def main():
         "uhrskov_tysk_hvid": lambda pg: scrape_magento_listing(pg, UHRSKOV_TYSK_HVID),
         "laudrup": lambda pg: scrape_shopify_listing(pg, LAUDRUP),
     }
+    for name, coll in THEIS_COLLECTIONS.items():
+        jobs[name] = (lambda u: (lambda pg: scrape_shopify_listing(pg, u, max_pages=30)))(THEIS.format(c=coll))
+    for name, url in PHILIPSON.items():
+        jobs[name] = (lambda u: (lambda pg: scrape_cards_page(pg, u, "/produkter/")))(url)
+    for name, url in LOEGISMOSE.items():
+        jobs[name] = (lambda u: (lambda pg: scrape_cards_page(pg, u, "/produkter/", more_clicks=25)))(url)
     for name, url in HOMEPAGES.items():
         jobs[f"forside_{name}"] = (lambda u: (lambda pg: scrape_homepage(pg, u)))(url)
 

@@ -1,7 +1,7 @@
 # vinpriser
 
 Daglig tilbudsvagt for Matt. En Raspberry Pi henter kl. 06:15 tilbud hos Supervin, Jysk Vin,
-Uhrskov Vine og Laudrup Vin, fører prishistorik og skubber resultatet hertil. En planlagt
+Uhrskov Vine, Laudrup Vin, Theis Vin, Philipson Wine og Løgismose, fører prishistorik og skubber resultatet hertil. En planlagt
 Claude-opgave læser `candidates.json` hver morgen og skriver kun, når der er et reelt kup.
 
 ## Hvad overvåges
@@ -15,8 +15,12 @@ Claude-opgave læser `candidates.json` hver morgen og skriver kun, når der er e
 | Bierzo/Galicien (Mencía, Godello m.fl.) | 250 kr. |
 
 Kilder: Supervins vine på tilbud, Jysk Vins `/vintilbud` (druefiltre), Uhrskovs Bourgogne (rød/hvid),
-Nebbiolo, tysk hvidvin og outlet, Laudrups tilbudsliste. Adresser, som butikkens robots.txt spærrer,
-hentes ikke.
+Nebbiolo, tysk hvidvin og outlet, Laudrups tilbudsliste, Theis Vins tilbudsliste og kategorierne Bourgogne,
+Piemonte, tysk hvidvin og Spanien (alle sider), Philipson Wines tilbud, Bourgogne, Piemonte, Tyskland og Jura
+(kun første side: robots.txt spærrer sidenummeret) og Løgismoses Bourgogne (sidens egen "Vis flere"-knap).
+Adresser, som butikkens robots.txt spærrer, hentes ikke.
+
+Nye butikker giver først prisfald efter 14 dages historik og først `billigst_dk` efter 7 dage.
 
 ## Hvornår er noget en kandidat (`watch.py`)
 - **fald**: prisen ved 1–3 fl. er mindst 15 % under vinens egen tidsvægtede 60-dages pris i butikken
@@ -25,6 +29,9 @@ hentes ikke.
 - **ny**: ny vin på listen med mindst 30 % angivet rabat ved 1–3 fl., og mindst 10 point mere end
   butikkens sædvanlige rabat (butikkens ankre tæller ikke). Først efter 7 dages overvågning.
 - **ny_6**: ny vin kun med 6-pris: mindst 45 % og 15 point over butikkens sædvane. Højst 8 nye pr. dag.
+- **billigst_dk**: prisen ved 1–3 fl. er mindst 15 % under den laveste nuværende pris for samme vin og
+  årgang i en anden overvåget butik. Navnene matches forsigtigt (samme årgang, og producent/mark/cuvée skal
+  gå igen i begge navne); Claude tjekker hvert match. Højst 8 pr. dag.
 - Samme vin meldes kun igen, hvis prisen falder yderligere 5 %.
 - Fejler en kilde, eller giver den under halvt så mange vine som dagen før, røres dens historik ikke.
 
