@@ -494,6 +494,14 @@ def robots_allowed(page, url):
 JS_PRODUCT_CARDS = """(pat) => {
   const key = h => h.split('?')[0].split('#')[0];
   const sel = 'a[href*="' + pat + '"]';
+  const rawText = n => {   // tekstnoder med mellemrum imellem (textContent klistrer navn og pris sammen)
+    const w = document.createTreeWalker(n, NodeFilter.SHOW_TEXT), parts = [];
+    while (w.nextNode()) {
+      const t = w.currentNode.parentElement && w.currentNode.parentElement.tagName;
+      if (t !== 'SCRIPT' && t !== 'STYLE') parts.push(w.currentNode.nodeValue);
+    }
+    return parts.join(' ').replace(/\\s+/g, ' ').trim();
+  };
   const out = new Map();
   for (const a of document.querySelectorAll(sel)) {
     const href = key(a.href);
@@ -504,7 +512,8 @@ JS_PRODUCT_CARDS = """(pat) => {
       if (hrefs.size > 1) break;
       el = el.parentElement;
     }
-    out.set(href, {href, text: el.innerText});
+    // innerText er tom for kort, der ikke er tegnet endnu (lazy rendering, fx Theis): læs så tekstnoderne direkte
+    out.set(href, {href, text: (el.innerText || '').trim() || rawText(el)});
   }
   return [...out.values()];
 }"""
@@ -522,6 +531,9 @@ def scrape_shopify_listing(page, url_tpl, max_pages=10):
             break
         goto(page, url)
         page.wait_for_timeout(1500)
+        # rul siden igennem, så lazy-renderede produktkort bliver tegnet
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(1000)
         if total is None:
             m = re.search(r"(\d+)\s+produkter", page.evaluate(JS_MAIN_TEXT), re.I)
             total = int(m.group(1)) if m else None
@@ -657,7 +669,14 @@ def main():
                 data = job(page)
                 (OUT / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
                 meta["results"][name] = data.get("count", len(data.get("text", "")))
-                log(f"  ok: {meta['results'][name]}")
+                # 0 produkter er næsten altid en fejl (siden nede, blokeret eller nyt layout), ikke en tom butik.
+                # Supervin gemmer kun de overvågede grupper, så dér tæller det samlede antal (count_all).
+                n_all = data.get("count_all", data.get("count"))
+                if not name.startswith("forside_") and n_all == 0:
+                    meta["errors"][name] = "TOM: 0 produkter fundet - siden er måske nede eller har ændret layout"
+                    log(f"  FEJL i {name}: {meta['errors'][name]}")
+                else:
+                    log(f"  ok: {meta['results'][name]}")
             except Exception as e:
                 meta["errors"][name] = f"{type(e).__name__}: {str(e).splitlines()[0][:300]}"
                 log(f"  FEJL i {name}: {e}")
@@ -679,6 +698,10 @@ def main():
     meta["finished"] = datetime.datetime.now().isoformat(timespec="seconds")
     (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     log(f"Færdig: {meta['results']} fejl: {list(meta['errors'])}")
+    if meta["errors"]:
+        log(f"ADVARSEL: {len(meta['errors'])} kilde(r) gav ingen brugbare data i dag:")
+        for name, err in meta["errors"].items():
+            log(f"  - {name}: {err}")
     return 0 if meta["results"] else 1
 
 

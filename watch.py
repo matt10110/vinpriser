@@ -41,7 +41,9 @@ MAX_CANDIDATES = 30
 
 
 def norm(s):
-    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    if isinstance(s, (list, tuple)):   # Supervin leverer nu fx område/distrikt som liste
+        s = " ".join(str(x) for x in s if x)
+    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode()
     return re.sub(r"\s+", " ", s.lower())
 
 
@@ -571,6 +573,9 @@ def main(date=None):
     snap.mkdir(parents=True, exist_ok=True)
     (snap / "candidates.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print(f"watch: {len(seen)} vine, {len(new_events)} hændelser, {len(cands)} kandidater")
+    bad = [f[:-5] for f, ok in src_ok.items() if not ok]
+    if bad:   # fejlede i scrape.py, eller under halvdelen af gårsdagens antal vine (delvis fejl)
+        print(f"watch: ADVARSEL – ingen brugbare data fra: {', '.join(bad)}")
     return out
 
 
