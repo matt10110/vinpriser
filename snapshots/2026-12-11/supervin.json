@@ -1,7 +1,7 @@
 {
  "url": "https://www.supervin.dk/vin?Products_dk%5Btoggle%5D%5Bon_discount%5D=true",
  "variant": "netvaerk",
- "total_reported": 1606,
+ "total_reported": 1607,
  "count": 326,
  "truncated": false,
  "hits": [
@@ -9427,6 +9427,13 @@
     ]
    },
    "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
     {
      "reviewer": "Rolf Madsen, Vinexpressen",
      "max_rating": "",
@@ -22405,18 +22412,18 @@
   {
    "variant": "netvaerk",
    "url": "https://www.supervin.dk/vin?Products_dk%5Btoggle%5D%5Bon_discount%5D=true",
-   "count": 1606,
-   "total": 1606,
+   "count": 1607,
+   "total": 1607,
    "responses": 34,
    "params": "attributesToHighlight=%5B%5D&attributesToRetrieve=%5B%22objectID%22%2C%22title%22%2C%22node_path%22%2C%22product_image_large%22%2C%22body_short%22%2C%22tags%22%2C%22badge_html%22%2C%22product_image_badge%22%2C%22price_table%22%2C%22hide_price_table%22%2C%22field_cta_hide_price%22%2C%22suggested_retail_price%22%2C%22saving_potential%22%2C%22show_discount%22%2C%22top_cta%22%2C%22commerce_stock_bool%22%2C%22field_cta_link%3Aurl%22%2C%22field_cta_link%3Atitle%22%2C%22field_is_b2b%22%2C%22field_type%22%2C%22product_sku%22%2C%22visma_id%22%2C%22wine_ratings%22%2C%22energy_label%22%2C%22energy_label_",
    "groups": [
     {
      "params": "attributesToHighlight=%5B%5D&attributesToRetrieve=%5B%22objectID%22%2C%22title%22%2C%22node_path%22%2C%22product_image_large%22%2C%22body_short%22%2C%22tags%22%2C%22badge_html%22%2C%22product_image_badge%22%2C%22price_table%22%2C%22hide_price_table%22%2C%22field_cta_hide_price%22%2C%22suggested_reta",
-     "nbHits": 1606,
-     "count": 1606
+     "nbHits": 1607,
+     "count": 1607
     }
    ]
   }
  ],
- "count_all": 1606
+ "count_all": 1607
 }

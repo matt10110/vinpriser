@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "started": "2026-12-11T09:00:40",
+ "started": "2026-12-11T10:02:12",
  "results": {
   "supervin": 326,
   "jyskvin": 14946,
@@ -123,5 +123,5 @@
   "https://laudrup.dk/": true,
   "https://www.jyskvin.dk/vintilbud?products_per_page=90&sorts=p.price-ASC": true
  },
- "finished": "2026-12-11T09:11:36"
+ "finished": "2026-12-11T10:12:17"
 }
