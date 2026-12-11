@@ -29,12 +29,13 @@
   },
   "fald_1_3_fl": 0.15,
   "fald_6_fl": 0.2,
-  "historik_dage": 14
+  "historik_dage": 14,
+  "billigst_dk": 0.15
  },
  "kilder": {
   "supervin.json": {
    "ok": false,
-   "vine": 73,
+   "vine": 0,
    "overvaaget_siden": "2026-11-24"
   },
   "jyskvin_tilbud.json": {
@@ -71,6 +72,61 @@
    "ok": true,
    "vine": 17,
    "overvaaget_siden": "2026-11-24"
+  },
+  "theis_tilbud.json": {
+   "ok": true,
+   "vine": 0,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "theis_bourgogne.json": {
+   "ok": true,
+   "vine": 4,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "theis_piemonte.json": {
+   "ok": true,
+   "vine": 5,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "theis_tysk_hvid.json": {
+   "ok": true,
+   "vine": 3,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "theis_spansk.json": {
+   "ok": true,
+   "vine": 1,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "philipson_tilbud.json": {
+   "ok": true,
+   "vine": 0,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "philipson_bourgogne.json": {
+   "ok": true,
+   "vine": 20,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "philipson_piemonte.json": {
+   "ok": true,
+   "vine": 40,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "philipson_tyskland.json": {
+   "ok": true,
+   "vine": 28,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "philipson_jura.json": {
+   "ok": true,
+   "vine": 35,
+   "overvaaget_siden": "2026-12-11"
+  },
+  "loegismose_bourgogne.json": {
+   "ok": true,
+   "vine": 0,
+   "overvaaget_siden": "2026-12-11"
   }
  },
  "candidates": []

@@ -1,8 +1,7 @@
 {
  "date": "2026-12-11",
- "started": "2026-12-11T06:15:01",
+ "started": "2026-12-11T07:51:09",
  "results": {
-  "supervin": 73,
   "jyskvin": 14946,
   "jyskvin_tilbud": 480,
   "uhrskov": 433,
@@ -11,12 +10,25 @@
   "uhrskov_nebbiolo": 219,
   "uhrskov_tysk_hvid": 157,
   "laudrup": 74,
+  "theis_tilbud": 45,
+  "theis_bourgogne": 163,
+  "theis_piemonte": 48,
+  "theis_tysk_hvid": 39,
+  "theis_spansk": 108,
+  "philipson_tilbud": 47,
+  "philipson_bourgogne": 24,
+  "philipson_piemonte": 48,
+  "philipson_tyskland": 48,
+  "philipson_jura": 35,
+  "loegismose_bourgogne": 0,
   "forside_supervin": 6000,
   "forside_jyskvin": 6000,
   "forside_uhrskov": 6000,
   "forside_laudrup": 599
  },
- "errors": {},
+ "errors": {
+  "supervin": "TypeError: normalize() argument 2 must be str, not list"
+ },
  "browser": {
   "executable": "/usr/bin/chromium",
   "sandbox": true
@@ -88,11 +100,27 @@
   "https://laudrup.dk/collections/tilbud?page=1": true,
   "https://laudrup.dk/collections/tilbud?page=2": true,
   "https://laudrup.dk/collections/tilbud?page=3": true,
+  "https://www.theis-vine.dk/collections/vintilbud?page=1": true,
+  "https://www.theis-vine.dk/collections/vintilbud?page=2": true,
+  "https://www.theis-vine.dk/collections/bourgogne-vin?page=1": true,
+  "https://www.theis-vine.dk/collections/bourgogne-vin?page=2": true,
+  "https://www.theis-vine.dk/collections/rodvin-fra-piemonte?page=1": true,
+  "https://www.theis-vine.dk/collections/rodvin-fra-piemonte?page=2": true,
+  "https://www.theis-vine.dk/collections/tysk-hvidvin?page=1": true,
+  "https://www.theis-vine.dk/collections/tysk-hvidvin?page=2": true,
+  "https://www.theis-vine.dk/collections/spansk-vin?page=1": true,
+  "https://www.theis-vine.dk/collections/spansk-vin?page=2": true,
+  "https://philipsonwine.com/alle-tilbud": true,
+  "https://philipsonwine.com/vin/alle-vine/omraader/bourgogne": true,
+  "https://philipsonwine.com/vin/roedvin/lande/italien/piemonte": true,
+  "https://philipsonwine.com/vin/alle-vine/lande/tyskland": true,
+  "https://philipsonwine.com/vin/hvidvin/omraader/jura": true,
+  "https://loegismose.dk/vin/omraader/bourgogne": true,
   "https://www.supervin.dk/": true,
   "https://www.jyskvin.dk/": true,
   "https://www.uhrskov-vine.dk/": true,
   "https://laudrup.dk/": true,
   "https://www.jyskvin.dk/vintilbud?products_per_page=90&sorts=p.price-ASC": true
  },
- "finished": "2026-12-11T06:23:01"
+ "finished": "2026-12-11T08:00:39"
 }

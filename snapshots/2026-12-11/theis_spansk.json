@@ -1,0 +1,548 @@
+{
+ "url": "https://www.theis-vine.dk/collections/spansk-vin?page={p}",
+ "total_reported": null,
+ "count": 108,
+ "items": [
+  {
+   "href": "https://www.theis-vine.dk/products/aalto-ribera-del-duero-bodegas-aalto",
+   "text": "SPAR 36%\nAalto Ribera del Duero 2024\nBodegas Aalto\n95 p.\nAporVino\n95 p.\nTim Atkin\nPris v.\n1 stk.\n529,95 kr\n339,95 kr\nTilbud\nSpar 190,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/serps-costers-del-segre-terra-de-falanis",
+   "text": "Serps Costers del Segre 2015\nTerra de Falanis\n★★★★★\nWineManual\nPris v.\n1 stk.\n184,95 kr\n6 stk.\n169,95 kr\nSpar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/rose-metode-tradicional-penedes-reserva-at-roca",
+   "text": "ØKOLOGISK\nRosé Mètode Tradicional Penedès Reserva 2021\nAT Roca\n\nFantastisk mousserende årgangsrosé fra AT Roca.\n\nPris v.\n1 stk.\n239,95 kr\n6 stk.\n219,95 kr\nSpar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ps-ribera-del-duero-bodegas-aalto",
+   "text": "SPAR 35%\nPS Ribera del Duero 2022\nBodegas Aalto\n96 p.\nJames Suckling\n98 p.\nJeb Dunnuck\nPris v.\n1 stk.\n1.159,95 kr\n749,95 kr\nTilbud\nSpar 410,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/o-pequeno-blanco-ribeiro-vina-mein",
+   "text": "O Pequeño Blanco Ribeiro 2021\nViña Meín\n\nFyldig, lækker og aromatisk hvidvin.\n\nPris v.\n1 stk.\n209,95 kr\n6 stk.\n189,95 kr\nSpar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/serps-blanc-costers-del-segre-terra-de-falanis",
+   "text": "Serps Blanc Costers del Segre 2016\nTerra de Falanis\n★★★★★★\nDen Korte Avis\nPris v.\n1 stk.\n154,95 kr\n6 stk.\n139,95 kr\nSpar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/brut-nature-penedes-reserva-at-roca",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/san-roman-toro-san-roman-bodegas-y-vinedos",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/an2-mallorca-bodegas-an-negra",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/blanco-ribeiro-vina-mein",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/les-terrasses-priorat-doq-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mauro-castilla-y-leon-bodegas-mauro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mauro-baynos-rioja-bodegas-mauro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vinyarets-blanco-penedes-familia-torres",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/llenca-plana-montsant-terra-de-falanis",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ribera-del-duero-bodega-pago-de-carraovejas",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/clos-ancestral-penedes-familia-torres",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/tinto-ribera-del-duero-milsetentayseis",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mas-doix-costers-de-vinyes-velles-celler-mas-doix",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/pie-franco-jumilla-bodegas-casa-castillo",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ausas-interpretacion-ribera-del-duero-ausas-bodegas-y-vinedos",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/prima-toro-san-roman-bodegas-y-vinedos",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/las-gravas-jumilla-bodegas-casa-castillo",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malvasia-san-roman-bodegas-y-vinedos",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/castell-de-santueri-mallorca-blanc-terra-de-falanis",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/sherry-moscatel-pasa-esnobista-jerez-xeres-sherry-bodegas-dios-baco",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/dacan-ribera-del-duero-vega-clara",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ps-ribera-del-duero-magnum-bodegas-aalto",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/garmon-ribera-del-duero-bodegas-garmon",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/baynos-blanco-rioja-bodegas-mauro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/emilio-rojo-blanco-ribeiro-vina-mein",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/landua-rioja-bodega-aiurri",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/aalto-ribera-del-duero-5-liter-bodegas-aalto",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malleolus-ribera-del-duero-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/villa-de-corullon-bierzo-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/o-gran-mein-blanco-ribeiro-vina-mein",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/garnacha-san-roman-bodegas-y-vinedos",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/sauvignon-blanc-rueda-bodegas-jose-pariente",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mein-tinto-ribeiro-vina-mein",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/verdejo-rueda-bodegas-jose-pariente",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vinyarets-tinto-penedes-familia-torres",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/purgatori-costers-del-segre-familia-torres",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/valeyo-bierzo-bodegas-mauro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/son-negre-owc-mallorca-bodegas-an-negra",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/pena-cruzada-vinos-de-madrid-bodega-maranones",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/picarana-blanco-vinos-de-madrid-bodegas-maranones",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-vendimia-rioja-doca-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/pena-caballera-bodegas-maranones",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/emilio-rojo-ribeiro-vina-mein",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/tutumba-brut-nature-cava-terra-de-falanis",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/muac-mallorca-terra-de-falanis",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ribera-del-duero-18-liter-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/verdejo-cuvee-especial-rueda-bodegas-jose-pariente",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ausas-interpretacion-ribera-del-duero-3-liter-ausas-bodegas-y-vinedos",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/finca-las-comas-verdejo-rueda-bodegas-jose-pariente",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/hito-ribera-del-duero-bodegas-cepa-21",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/el-zarzal-godello-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/corullon-bierzo-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/las-lamas-bierzo-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-baixada-priorat-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/aiurri-tinto-bodega-aiurri",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-felisa-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/quibia-mallorca-bodegas-an-negra",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/petit-verdot-abadia-retuerta-abadia-retuerta",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/sei-solo-ribera-del-duero-5-liter-sei-solo",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/preludio-ribera-del-duero-3-liter-sei-solo",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/sei-solo-ribera-del-duero-3-liter-sei-solo",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/orujo-de-galicia-barrica-albarino-40-50-cl-bodegas-fillaboa",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malleolus-ribera-del-duero-magnum-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-montesa-rioja-doq-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/brut-nature-pedregar-at-roca",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/clon-de-familia-ribera-del-duero-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vino-de-pasto-macharnudo-san-cayetano-de-la-riva",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/lermita-priorat-doca-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/propiedad-h-remondo-rioja-doq-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malleolus-de-sanchomartin-ribera-del-duero-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/el-anejon-ribera-del-duero-bodega-pago-de-carraovejas",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/cuesta-de-las-liebres-ribera-del-duero-bodega-pago-de-carraovejas",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malleolus-de-valderramiro-ribera-del-duero-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/pago-de-carraovejas-ribera-del-duero-magnum-bodega-pago-de-carraovejas",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ps-ribera-del-duero-3-liter-bodegas-aalto",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ps-ribera-del-duero-5-liter-bodegas-aalto",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/rioja-bodega-aiurri",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/single-estate-demi-sec-cava-cava-can-petit",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/costers-de-vinyes-velles-priorat-celler-mas-doix",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/single-estate-rose-brut-cava-cava-can-petit",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ribera-del-duero-9-liter-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/xx-aniversario-ribera-del-duero-reserva-3-liter-bodegas-aalto",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mas-la-plana-penedes-6-liter-familia-torres",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/forcada-penedes-familia-torres",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/1903-garnacha-priorat-celler-mas-doix",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/salix-priorat-celler-mas-doix",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/brut-barrica-penedes-reserva-vinya-esparter-at-roca",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/single-estate-brut-cava-reserva-cava-can-petit",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/bla-bla-bla-premsal-mallorca-terra-de-falanis",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/quinon-de-valmira-rioja-doca-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/moncerbal-bierzo-alvaro-palacios",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/polvorete-godello-bierzo-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ossian-castilla-y-leon-ossian-vides-y-vinos",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/an-negra-mallorca-bodegas-an-negra",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vendimia-selccionada-ribera-del-duero-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/aalto-ribera-del-duero-blanco-fuente-de-las-hontanillas-bodegas-aalto",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/aalto-ribera-del-duero-3-liter-bodegas-aalto",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-revelia-godello-bierzo-bodegas-emilio-moro",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/maranones-vinos-de-madrid-bodegas-maranones",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/somera-macabeochardonnay-carinena-marques-de-somera",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/salas-rioja-bodega-aiurri",
+   "text": "",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/castell-de-santueri-mallorca-tinto-terra-de-falanis",
+   "text": "",
+   "page": 1
+  }
+ ],
+ "robots_skipped": []
+}
