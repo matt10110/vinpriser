@@ -40,10 +40,17 @@ MAX_MARKET = 8          # højst så mange billigst_dk-kandidater pr. dag
 MAX_CANDIDATES = 30
 
 
+def txt(x):
+    """Tekst ud af Supervins felter, der nu kan være lister af {"value": ...} i stedet for strenge."""
+    if isinstance(x, (list, tuple)):
+        return " ".join(t for t in (txt(i) for i in x) if t)
+    if isinstance(x, dict):
+        return str(x.get("value") or x.get("altText") or x.get("text") or "")
+    return str(x or "")
+
+
 def norm(s):
-    if isinstance(s, (list, tuple)):   # Supervin leverer nu fx område/distrikt som liste
-        s = " ".join(str(x) for x in s if x)
-    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode()
+    s = unicodedata.normalize("NFKD", txt(s)).encode("ascii", "ignore").decode()
     return re.sub(r"\s+", " ", s.lower())
 
 
@@ -117,13 +124,13 @@ def classify_text(text, hint=None):
 
 def supervin_name(h):
     """Siden 2/12 2026 hedder feltet "title"; tidligere "field_product"."""
-    return h.get("field_product") or h.get("title") or (h.get("node_path") or "").replace("-", " ") or None
+    return txt(h.get("field_product")) or txt(h.get("title")) or (h.get("node_path") or "").replace("-", " ") or None
 
 
 def supervin_country(h):
     c = h.get("country")
     if c:
-        return c if isinstance(c, str) else " ".join(c)
+        return txt(c)
     return " ".join(t.get("altText") or "" for t in (h.get("tags") or [])
                     if isinstance(t, dict) and t.get("type") == "country")
 
