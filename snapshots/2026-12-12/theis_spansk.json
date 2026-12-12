@@ -1,0 +1,548 @@
+{
+ "url": "https://www.theis-vine.dk/collections/spansk-vin?page={p}",
+ "total_reported": null,
+ "count": 108,
+ "items": [
+  {
+   "href": "https://www.theis-vine.dk/products/aalto-ribera-del-duero-bodegas-aalto",
+   "text": "SPAR 36% Rødvin Aalto Ribera del Duero 2024 Bodegas Aalto 95 p. AporVino 95 p. Tim Atkin Pris v. 1 stk. 529,95 kr 339,95 kr Tilbud Spar 190,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/serps-costers-del-segre-terra-de-falanis",
+   "text": "Rødvin Serps Costers del Segre 2015 Terra de Falanis ★★★★★ WineManual Pris v. 1 stk. 184,95 kr 6 stk. 169,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/rose-metode-tradicional-penedes-reserva-at-roca",
+   "text": "ØKOLOGISK Mousserende Rosé Mètode Tradicional Penedès Reserva 2021 AT Roca Fantastisk mousserende årgangsrosé fra AT Roca. Pris v. 1 stk. 239,95 kr 6 stk. 219,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ps-ribera-del-duero-bodegas-aalto",
+   "text": "SPAR 35% Rødvin PS Ribera del Duero 2022 Bodegas Aalto 96 p. James Suckling 98 p. Jeb Dunnuck Pris v. 1 stk. 1.159,95 kr 749,95 kr Tilbud Spar 410,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/o-pequeno-blanco-ribeiro-vina-mein",
+   "text": "Hvidvin O Pequeño Blanco Ribeiro 2021 Viña Meín Fyldig, lækker og aromatisk hvidvin. Pris v. 1 stk. 209,95 kr 6 stk. 189,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/serps-blanc-costers-del-segre-terra-de-falanis",
+   "text": "Hvidvin Serps Blanc Costers del Segre 2016 Terra de Falanis ★★★★★★ Den Korte Avis Pris v. 1 stk. 154,95 kr 6 stk. 139,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/brut-nature-penedes-reserva-at-roca",
+   "text": "ØKOLOGISK Mousserende Brut Nature Penedès Reserva 2022 AT Roca 91 p. La Guia Penin Pris v. 1 stk. 239,95 kr",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/san-roman-toro-san-roman-bodegas-y-vinedos",
+   "text": "ØKOLOGISK Rødvin San Román Toro 2020 San Román Bodegas y Viñedos 93+ p. Robert Parker Pris v. 1 stk. 459,95 kr 6 stk. 419,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/an2-mallorca-bodegas-an-negra",
+   "text": "Rødvin AN/2 Mallorca 2022 Bodegas An Negra 91 p. Falstaff Magazin Pris v. 1 stk. 299,95 kr 6 stk. 199,95 kr Spar 600,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/blanco-ribeiro-vina-mein",
+   "text": "Hvidvin Blanco Ribeiro 2022 Viña Meín Perle fra Galicien – Spansk hvidvin i topklasse Pris v. 1 stk. 239,95 kr 6 stk. 219,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/les-terrasses-priorat-doq-alvaro-palacios",
+   "text": "SPAR 31% Rødvin Les Terrasses Priorat D.O.Q. 2021 Alvaro Palacios 92 p. Decanter 93 p. James Suckling Pris v. 1 stk. 419,95 kr 289,95 kr Tilbud Spar 130,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mauro-castilla-y-leon-bodegas-mauro",
+   "text": "SPAR 31% Rødvin Mauro Castilla y León 2022 Bodegas Mauro 95 p. Guía Gourmets 93 p. Guía Peñín Pris v. 1 stk. 519,95 kr 359,95 kr Tilbud Spar 160,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mauro-baynos-rioja-bodegas-mauro",
+   "text": "Rødvin Mauro Baynos Rioja 2020 Bodegas Mauro 94-96 p. Robert Parker Pris v. 1 stk. 919,95 kr 3 stk. 829,95 kr Spar 270,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vinyarets-blanco-penedes-familia-torres",
+   "text": "ØKOLOGISK Hvidvin Vinyarets Blanco Penedès 2019 Familia Torres 90 p. James Suckling Pris v. 1 stk. 144,95 kr 6 stk. 129,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/llenca-plana-montsant-terra-de-falanis",
+   "text": "Rødvin Llenca Plana Montsant 2023 Terra de Falanis Spændende catalonsk rødvin prydet med flot og kunstnerisk etiket. Yderst charmerende! Pris v. 1 stk. 169,95 kr 6 stk. 159,95 kr Spar 60,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ribera-del-duero-bodega-pago-de-carraovejas",
+   "text": "SPAR 31% Rødvin Ribera del Duero 2022 Bodega Pago de Carraovejas 93 p. DinVinGuide 92 p. Guía Peñín Pris v. 1 stk. 489,95 kr 339,95 kr Tilbud Spar 150,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/clos-ancestral-penedes-familia-torres",
+   "text": "ØKOLOGISK Rødvin Clos Ancestral Penedès 2020 Familia Torres Pris v. 1 stk. 174,95 kr 6 stk. 159,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/tinto-ribera-del-duero-milsetentayseis",
+   "text": "ØKOLOGISK Få flasker tilbage Rødvin Tinto Ribera del Duero 2019 Milsetentayseis 94 p. James Suckling 93 p. Robert Parker Pris v. 1 stk. 759,95 kr 6 stk. 689,95 kr Spar 420,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mas-doix-costers-de-vinyes-velles-celler-mas-doix",
+   "text": "Få flasker tilbage Rødvin Mas Doix Costers de Vinyes Velles 2018 Celler Mas Doix 95 p. Falstaff Magazin 95 p. La Guia Penin Pris v. 1 stk. 1.119,95 kr 3 stk. 1.009,95 kr Spar 330,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/pie-franco-jumilla-bodegas-casa-castillo",
+   "text": "ØKOLOGISK Rødvin Pie Franco Jumilla 2021 Bodegas Casa Castillo 99 p. Robert Parker Pris v. 1 stk. 1.569,95 kr 3 stk. 1.409,95 kr Spar 480,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ausas-interpretacion-ribera-del-duero-ausas-bodegas-y-vinedos",
+   "text": "SPAR 33% Rødvin Ausàs Interpretación Ribera del Duero 2022 Ausas Bodegas y Vinedos 95 p. Guía Peñín 94 p. James Suckling Pris v. 1 stk. 559,95 kr 375,00 kr Tilbud Spar 184,95 kr",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/prima-toro-san-roman-bodegas-y-vinedos",
+   "text": "ØKOLOGISK Rødvin Prima Toro 2022 San Román Bodegas y Viñedos 92 p. Robert Parker Pris v. 1 stk. 219,95 kr 6 stk. 199,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/las-gravas-jumilla-bodegas-casa-castillo",
+   "text": "ØKOLOGISK Rødvin Las Gravas Jumilla 2021 Bodegas Casa Castillo 95 p. DinVinGuide 95+ p. Jyllands-Posten Pris v. 1 stk. 699,95 kr 6 stk. 629,95 kr Spar 420,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malvasia-san-roman-bodegas-y-vinedos",
+   "text": "Hvidvin Malvasia 2021 San Román Bodegas y Viñedos Kæmpe stor hvidvin - Beviset på at spansk hvidvin for alvor bør tages seriøst. Pris v. 1 stk. 559,95 kr 3 stk. 509,95 kr Spar 150,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/castell-de-santueri-mallorca-blanc-terra-de-falanis",
+   "text": "Hvidvin Castell de Santueri Mallorca Blanc 2024 Terra de Falanis 90 p. DinVinGuide Pris v. 1 stk. 159,95 kr 6 stk. 149,95 kr Spar 60,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/sherry-moscatel-pasa-esnobista-jerez-xeres-sherry-bodegas-dios-baco",
+   "text": "Sherry Sherry Moscatel Pasa Esnobista Jerez-Xérès-Sherry Bodegas Dios Baco 91 p. Wine Enthusiast Pris v. 1 stk. 194,95 kr",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/dacan-ribera-del-duero-vega-clara",
+   "text": "Rødvin D'ACAN Ribera del Duero 2016 Vega Clara 92 p. DinVinGuide 93 p. Wine Enthusiast Pris v. 1 stk. 759,95 kr 6 stk. 689,95 kr Spar 420,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ps-ribera-del-duero-magnum-bodegas-aalto",
+   "text": "Rødvin PS Ribera del Duero Magnum 2023 Bodegas Aalto 98 p. Jeb Dunnuck 95 p. Robert Parker Pris v. 1 stk. 2.719,95 kr 3 stk. 2.439,95 kr Spar 840,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/garmon-ribera-del-duero-bodegas-garmon",
+   "text": "Rødvin Garmón Ribera del Duero 2022 Bodegas Garmon 94 p. DinVinGuide 93 p. Robert Parker Pris v. 1 stk. 519,95 kr",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/baynos-blanco-rioja-bodegas-mauro",
+   "text": "Hvidvin Baynos Blanco Rioja 2020 Bodegas Mauro 93 p. Robert Parker 92 p. Tim Atkin Pris v. 1 stk. 919,95 kr 3 stk. 829,95 kr Spar 270,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/emilio-rojo-blanco-ribeiro-vina-mein",
+   "text": "Hvidvin Emilio Rojo Blanco Ribeiro 2020 Viña Meín 93 p. Vinous Pris v. 1 stk. 889,95 kr 3 stk. 799,95 kr Spar 270,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/landua-rioja-bodega-aiurri",
+   "text": "Rødvin Landua Rioja 2023 Bodega Aiurri 91-93 p. Vinous Pris v. 1 stk. 309,95 kr 6 stk. 269,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/aalto-ribera-del-duero-5-liter-bodegas-aalto",
+   "text": "Rødvin Aalto Ribera del Duero 5 liter 2023 Bodegas Aalto 95 p. Jeb Dunnuck 94 p. Robert Parker Pris v. 1 stk. 4.299,95 kr 3 stk. 3.859,95 kr Spar 1.320,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malleolus-ribera-del-duero-bodegas-emilio-moro",
+   "text": "Rødvin Malleolus Ribera del Duero 2023 Bodegas Emilio Moro 92 p. DinVinGuide 93 p. James Suckling Pris v. 1 stk. 459,95 kr 6 stk. 419,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/villa-de-corullon-bierzo-alvaro-palacios",
+   "text": "Rødvin Villa de Corullón Bierzo 2020 Alvaro Palacios 95 p. James Suckling 94 p. La Guia Penin Pris v. 1 stk. 439,95 kr 6 stk. 399,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/o-gran-mein-blanco-ribeiro-vina-mein",
+   "text": "Hvidvin O Gran Mein Blanco Ribeiro 2020 Viña Meín Topvinen fra Vina Meín. En skøn, forførende og kompleks hvidvin, der hele tiden åbenbarer nye og dybere lag. Pris v. 1 stk. 409,95 kr 3 stk. 369,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/garnacha-san-roman-bodegas-y-vinedos",
+   "text": "Rødvin Garnacha 2020 San Román Bodegas y Viñedos 93 p. La Guia Penin Pris v. 1 stk. 619,95 kr 3 stk. 559,95 kr Spar 180,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/sauvignon-blanc-rueda-bodegas-jose-pariente",
+   "text": "Hvidvin Sauvignon Blanc Rueda 2025 Bodegas Jose Pariente Fantastisk spansk Sauvignon Blanc fra José Pariente. Frisk og fortryllende god hvidvin. Pris v. 1 stk. 174,95 kr 6 stk. 159,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mein-tinto-ribeiro-vina-mein",
+   "text": "Rødvin Mein Tinto Ribeiro 2021 Viña Meín 92 p. Robert Parker 91 p. Vinous Pris v. 1 stk. 409,95 kr 6 stk. 369,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/verdejo-rueda-bodegas-jose-pariente",
+   "text": "Hvidvin Verdejo Rueda 2025 Bodegas Jose Pariente 91 p. Jeb Dunnuck Pris v. 1 stk. 179,95 kr 6 stk. 169,95 kr Spar 60,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vinyarets-tinto-penedes-familia-torres",
+   "text": "ØKOLOGISK Rødvin Vinyarets Tinto Penedès 2019 Familia Torres 90 p. La Guia Penin Pris v. 1 stk. 154,95 kr 6 stk. 139,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/purgatori-costers-del-segre-familia-torres",
+   "text": "Rødvin Purgatori Costers del Segre 2020 Familia Torres 91 p. James Suckling 92 p. Robert Parker Pris v. 1 stk. 379,95 kr 6 stk. 349,95 kr Spar 180,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/valeyo-bierzo-bodegas-mauro",
+   "text": "Rødvin Valeyo Bierzo 2022 Bodegas Mauro 93 p. Robert Parker 93 p. Vinous Pris v. 1 stk. 479,95 kr 6 stk. 439,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/son-negre-owc-mallorca-bodegas-an-negra",
+   "text": "Rødvin Son Negre OWC Mallorca 2022 Bodegas An Negra Den legendariske og yderst sjældne topvin fra Anima Negra. Pris v. 1 stk. 3.399,95 kr",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/pena-cruzada-vinos-de-madrid-bodega-maranones",
+   "text": "ØKOLOGISK Hvidvin Peña Cruzada Vinos de Madrid 2022 Bodega Marañones 94 p. James Suckling 95 p. Robert Parker Pris v. 1 stk. 1.419,95 kr 3 stk. 1.279,95 kr Spar 420,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/picarana-blanco-vinos-de-madrid-bodegas-maranones",
+   "text": "Hvidvin Picarana Blanco Vinos de Madrid 2022 Bodegas Marañones 93 p. James Suckling 93 p. Robert Parker Pris v. 1 stk. 439,95 kr 6 stk. 399,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-vendimia-rioja-doca-alvaro-palacios",
+   "text": "Rødvin 2020 La Vendimia D.O.C 2023 Alvaro Palacios Rioja med saft og solskin Pris v. 1 stk. 164,95 kr 6 stk. 149,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/pena-caballera-bodegas-maranones",
+   "text": "ØKOLOGISK Rødvin Peña Caballera 2022 Bodegas Marañones 95 p. James Suckling 94 p. Robert Parker Pris v. 1 stk. 519,95 kr 6 stk. 449,95 kr Spar 420,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/emilio-rojo-ribeiro-vina-mein",
+   "text": "Hvidvin Emilio Rojo Ribeiro 2021 Viña Meín 95 p. Vinous Pris v. 1 stk. 1.379,95 kr 3 stk. 1.239,95 kr Spar 420,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/tutumba-brut-nature-cava-terra-de-falanis",
+   "text": "Mousserende TuTumba Brut Nature Cava 2022 Terra de Falanis Sprudlende lækker og knastør Cava. Pris v. 1 stk. 209,95 kr 6 stk. 189,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/muac-mallorca-terra-de-falanis",
+   "text": "Rødvin MUAC! Mallorca 2022 Terra de Falanis 91 p. DinVinGuide Pris v. 1 stk. 194,95 kr 6 stk. 179,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ribera-del-duero-18-liter-bodegas-emilio-moro",
+   "text": "Rødvin Ribera del Duero 18 liter 2021 Bodegas Emilio Moro Forrygende flot Ribera del Duero i vild 18 liters flaske! Pris v. 1 stk. 9.249,95 kr 3 stk. 8.299,95 kr Spar 2.850,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/verdejo-cuvee-especial-rueda-bodegas-jose-pariente",
+   "text": "ØKOLOGISK Hvidvin Verdejo Cuvee Especial Rueda 2021 Bodegas Jose Pariente 92 p. James Suckling 93 p. Vinous Pris v. 1 stk. 379,95 kr 6 stk. 349,95 kr Spar 180,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ausas-interpretacion-ribera-del-duero-3-liter-ausas-bodegas-y-vinedos",
+   "text": "SPAR 30% Rødvin Ausàs Interpretación Ribera del Duero 3 liter 2021 Ausas Bodegas y Vinedos 95 p. Decanter 96 p. Madogmonopolet Pris v. 1 stk. 2.639,95 kr 1.845,00 kr Tilbud Spar 794,95 kr",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/finca-las-comas-verdejo-rueda-bodegas-jose-pariente",
+   "text": "ØKOLOGISK Hvidvin Finca las Comas Verdejo Rueda 2021 Bodegas Jose Pariente 95 p. Vinous Pris v. 1 stk. 529,95 kr 6 stk. 479,95 kr Spar 300,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/hito-ribera-del-duero-bodegas-cepa-21",
+   "text": "Rødvin Hito Ribera del Duero 2022 Bodegas Cepa 21 Elegant og charmerende rødvin fra Ribera del Duero med masser af friskhed. Pris v. 1 stk. 179,95 kr 6 stk. 169,95 kr 159,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/el-zarzal-godello-bodegas-emilio-moro",
+   "text": "Hvidvin El Zarzal Godello 2024 Bodegas Emilio Moro Fremragende fadlagret hvidvin lavet på den spanske drue Godello. Pris v. 1 stk. 239,95 kr 6 stk. 219,95 kr 209,95 kr Spar 180,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/corullon-bierzo-alvaro-palacios",
+   "text": "Rødvin Corullón Bierzo 2022 Alvaro Palacios 94 p. Guía Peñín 94 p. James Suckling Pris v. 1 stk. 489,95 kr 6 stk. 439,95 kr Spar 300,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/las-lamas-bierzo-alvaro-palacios",
+   "text": "Rødvin Las Lamas Bierzo 2022 Alvaro Palacios 96 p. Decanter 97 p. James Suckling Pris v. 1 stk. 1.339,95 kr 3 stk. 1.209,95 kr Spar 390,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-baixada-priorat-alvaro-palacios",
+   "text": "Rødvin La Baixada Priorat 2022 Alvaro Palacios 96 p. Decanter 96 p. James Suckling Pris v. 1 stk. 2.629,95 kr 3 stk. 2.359,95 kr Spar 810,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/aiurri-tinto-bodega-aiurri",
+   "text": "Rødvin Aiurri Tinto 2022 Bodega Aiurri 94 p. James Suckling 93 p. Vinous Pris v. 1 stk. 539,95 kr 3 stk. 469,95 kr Spar 210,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-felisa-bodegas-emilio-moro",
+   "text": "ØKOLOGISK Rødvin La Felisa 2022 Bodegas Emilio Moro 90 p. James Suckling Pris v. 1 stk. 389,95 kr 6 stk. 349,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/quibia-mallorca-bodegas-an-negra",
+   "text": "Hvidvin Quíbia Mallorca 2022 Bodegas An Negra 91 p. Robert Parker Pris v. 1 stk. 229,95 kr 6 stk. 209,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/petit-verdot-abadia-retuerta-abadia-retuerta",
+   "text": "Rødvin Petit Verdot Abadía Retuerta 2017 Abadia Retuerta 93 p. James Suckling 94 p. Robert Parker Pris v. 1 stk. 1.819,95 kr 3 stk. 1.639,95 kr Spar 540,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/sei-solo-ribera-del-duero-5-liter-sei-solo",
+   "text": "Rødvin Sei Solo Ribera del Duero 5 liter 2019 Sei Solo Sublime Sei Solo i stor og flot 5-liters flaske! Pris v. 1 stk. 5.019,95 kr 3 stk. 4.509,95 kr Spar 1.530,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/preludio-ribera-del-duero-3-liter-sei-solo",
+   "text": "Rødvin Preludio Ribera del Duero 3 liter 2019 Sei Solo Spansk topvin fra manden bag Aalto og Aalto PS - I flot og eksklusiv dobbelt magnumflaske. Pris v. 1 stk. 1.819,95 kr 3 stk. 1.639,95 kr Spar 540,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/sei-solo-ribera-del-duero-3-liter-sei-solo",
+   "text": "Rødvin Sei Solo Ribera del Duero 3 liter 2019 Sei Solo Prestigevin i eksklusiv og flot 3-liters flaske! Pris v. 1 stk. 3.419,95 kr 3 stk. 3.069,95 kr Spar 1.050,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/orujo-de-galicia-barrica-albarino-40-50-cl-bodegas-fillaboa",
+   "text": "Brandy Orujo de Galicia Barrica Albarino 40% 50 cl Bodegas Fillaboa 95 p. Guía Peñín Pris v. 1 stk. 599,95 kr",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malleolus-ribera-del-duero-magnum-bodegas-emilio-moro",
+   "text": "Rødvin Malleolus Ribera del Duero Magnum 2022 Bodegas Emilio Moro Perfekt enkeltmarksvin fra Bodegas Emilio Moro. Elegance og raffinement kombineret med balanceret power! Pris v. 1 stk. 929,95 kr",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-montesa-rioja-doq-alvaro-palacios",
+   "text": "ØKOLOGISK Rødvin La Montesa Rioja D.O.Q. 2021 Alvaro Palacios 94 p. Robert Parker Pris v. 1 stk. 249,95 kr 6 stk. 229,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/brut-nature-pedregar-at-roca",
+   "text": "ØKOLOGISK Mousserende Brut Nature Pedregar 2016 AT Roca 91 p. Robert Parker Pris v. 1 stk. 309,95 kr 6 stk. 279,95 kr Spar 180,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/clon-de-familia-ribera-del-duero-bodegas-emilio-moro",
+   "text": "Rødvin Clon De Familia Ribera del Duero 2018 Bodegas Emilio Moro 92 p. DinVinGuide 95 p. Wine Spectator Pris v. 1 stk. 3.429,95 kr 3 stk. 3.079,95 kr Spar 1.050,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vino-de-pasto-macharnudo-san-cayetano-de-la-riva",
+   "text": "Sherry Vino de Pasto Macharnudo San Cayetano 2022 De la Riva 98 p. Decanter 96 p. Robert Parker Pris v. 1 stk. 939,95 kr 3 stk. 849,95 kr Spar 270,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/lermita-priorat-doca-alvaro-palacios",
+   "text": "Rødvin L'Ermita Priorat D.O.Ca. 2021 Alvaro Palacios 100 p. James Suckling 99-100 p. Robert Parker Pris v. 1 stk. 12.349,95 kr 2 stk. 11.079,95 kr Spar 2.540,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/propiedad-h-remondo-rioja-doq-alvaro-palacios",
+   "text": "Rødvin Propiedad H. Remondo Rioja D.O.Q. 2021 Alvaro Palacios 95 p. James Suckling 95+ p. Robert Parker Pris v. 1 stk. 399,95 kr 6 stk. 359,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malleolus-de-sanchomartin-ribera-del-duero-bodegas-emilio-moro",
+   "text": "Rødvin Malleolus de Sanchomartín Ribera del Duero 2021 Bodegas Emilio Moro 96 p. DinVinGuide Pris v. 1 stk. 1.679,95 kr 3 stk. 1.509,95 kr Spar 510,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/el-anejon-ribera-del-duero-bodega-pago-de-carraovejas",
+   "text": "Rødvin El Anejón Ribera del Duero 2020 Bodega Pago de Carraovejas 93 p. James Suckling 93 p. Robert Parker Pris v. 1 stk. 1.099,95 kr 3 stk. 989,95 kr Spar 330,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/cuesta-de-las-liebres-ribera-del-duero-bodega-pago-de-carraovejas",
+   "text": "Rødvin Cuesta de las Liebres Ribera del Duero 2020 Bodega Pago de Carraovejas 95 p. Decanter 95 p. James Suckling Pris v. 1 stk. 2.019,95 kr 3 stk. 1.819,95 kr Spar 600,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/malleolus-de-valderramiro-ribera-del-duero-bodegas-emilio-moro",
+   "text": "Rødvin Malleolus de Valderramiro Ribera del Duero 2021 Bodegas Emilio Moro 94 p. DinVinGuide 93 p. James Suckling Pris v. 1 stk. 1.239,95 kr 3 stk. 1.119,95 kr Spar 360,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/pago-de-carraovejas-ribera-del-duero-magnum-bodega-pago-de-carraovejas",
+   "text": "Rødvin Pago de Carraovejas Ribera del Duero Magnum 2022 Bodega Pago de Carraovejas 93 p. James Suckling 92 p. Robert Parker Pris v. 1 stk. 1.039,95 kr 3 stk. 939,95 kr Spar 300,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ps-ribera-del-duero-3-liter-bodegas-aalto",
+   "text": "Rødvin PS Ribera del Duero 3 liter 2023 Bodegas Aalto 98 p. Jeb Dunnuck 95 p. Robert Parker Pris v. 1 stk. 6.689,95 kr 3 stk. 5.999,95 kr Spar 2.070,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ps-ribera-del-duero-5-liter-bodegas-aalto",
+   "text": "Rødvin PS Ribera del Duero 5 liter 2023 Bodegas Aalto 95 p. Robert Parker 95 p. Tim Atkin Pris v. 1 stk. 12.029,95 kr 3 stk. 10.789,95 kr Spar 3.720,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/rioja-bodega-aiurri",
+   "text": "Rødvin Rioja 2021 Bodega Aiurri 92 p. James Suckling 94 p. Tim Atkin Pris v. 1 stk. 519,95 kr 3 stk. 469,95 kr Spar 150,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/single-estate-demi-sec-cava-cava-can-petit",
+   "text": "Mousserende Single Estate Demi Sec Cava Cava Can Petit ★★★★★ BT ★★★★★ Den Korte Avis Pris v. 1 stk. 139,95 kr 6 stk. 129,95 kr Spar 60,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/costers-de-vinyes-velles-priorat-celler-mas-doix",
+   "text": "Rødvin Costers de Vinyes Velles Priorat 2009 Celler Mas Doix 93 p. Vinous 90 p. Wine Advocate Pris v. 1 stk. 1.519,95 kr 3 stk. 1.369,95 kr Spar 450,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/single-estate-rose-brut-cava-cava-can-petit",
+   "text": "Mousserende Single Estate Rosé Brut Cava Cava Can Petit ★★★★★ Den Korte Avis Pris v. 1 stk. 139,95 kr 6 stk. 129,95 kr Spar 60,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ribera-del-duero-9-liter-bodegas-emilio-moro",
+   "text": "Rødvin Ribera del Duero 9 liter 2015 Bodegas Emilio Moro 90 p. Wine Spectator Pris v. 1 stk. 3.919,95 kr 3 stk. 3.519,95 kr Spar 1.200,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/xx-aniversario-ribera-del-duero-reserva-3-liter-bodegas-aalto",
+   "text": "Rødvin XX Aniversario Ribera del Duero Reserva 3 liter Bodegas Aalto 93 p. Robert Parker Pris v. 1 stk. 26.999,95 kr 3 stk. 24.209,95 kr Spar 8.370,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/mas-la-plana-penedes-6-liter-familia-torres",
+   "text": "Rødvin Mas La Plana Penedès 6 liter 2004 Familia Torres Flagskibsvinen fra Torres. Pris v. 1 stk. 8.019,95 kr 3 stk. 7.199,95 kr Spar 2.460,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/forcada-penedes-familia-torres",
+   "text": "Hvidvin Forcada Penedès 2017 Familia Torres Flot og aromatisk hvidvin på Forcada-druen. Pris v. 1 stk. 469,95 kr 6 stk. 429,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/1903-garnacha-priorat-celler-mas-doix",
+   "text": "Rødvin 1903 Garnacha Priorat 2017 Celler Mas Doix 96 p. DinVinGuide 96 p. Guía Peñín Pris v. 1 stk. 3.419,95 kr 3 stk. 3.069,95 kr Spar 1.050,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/salix-priorat-celler-mas-doix",
+   "text": "Hvidvin Salix Priorat 2021 Celler Mas Doix 93 p. La Guia Penin 93 p. Miquel Hudin Pris v. 1 stk. 559,95 kr 6 stk. 509,95 kr Spar 300,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/brut-barrica-penedes-reserva-vinya-esparter-at-roca",
+   "text": "ØKOLOGISK Mousserende Brut Barrica Penedès Reserva Vinya Esparter 2016 AT Roca ★★★★★ DinVinGuide 92 p. Vinous Pris v. 1 stk. 309,95 kr 6 stk. 279,95 kr Spar 180,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/single-estate-brut-cava-reserva-cava-can-petit",
+   "text": "Mousserende Single Estate Brut Cava Reserva Cava Can Petit ★★★★★ Winelab Pris v. 1 stk. 129,95 kr 6 stk. 119,95 kr Spar 60,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/bla-bla-bla-premsal-mallorca-terra-de-falanis",
+   "text": "Hvidvin Bla Bla Bla Premsal Mallorca 2024 Terra de Falanis Herlig hvidvin fra Mallorca, der tager dig med på en tur ned under sydens sol. Pris v. 1 stk. 159,95 kr 6 stk. 149,95 kr Spar 60,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/quinon-de-valmira-rioja-doca-alvaro-palacios",
+   "text": "ØKOLOGISK Rødvin Quinon de Valmira D.O.C 2022 Alvaro Palacios 97 p. Decanter 97 p. James Suckling Pris v. 1 stk. 4.319,95 kr 3 stk. 3.879,95 kr Spar 1.320,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/moncerbal-bierzo-alvaro-palacios",
+   "text": "Rødvin Moncerbal Bierzo 2022 Alvaro Palacios 95 p. Decanter 95 p. James Suckling Pris v. 1 stk. 1.339,95 kr 3 stk. 1.209,95 kr Spar 390,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/polvorete-godello-bierzo-bodegas-emilio-moro",
+   "text": "Hvidvin Polvorete Godello Bierzo 2025 Bodegas Emilio Moro Guddommelig tørstslukker lavet på Godello-druen. Pris v. 1 stk. 179,95 kr 6 stk. 169,95 kr 159,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/ossian-castilla-y-leon-ossian-vides-y-vinos",
+   "text": "ØKOLOGISK Hvidvin Ossian Castilla y León 2022 Ossian Vides y Vinos 94 p. James Suckling 94 p. Robert Parker Pris v. 1 stk. 439,95 kr 6 stk. 399,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/an-negra-mallorca-bodegas-an-negra",
+   "text": "Rødvin An Negra Mallorca 2023 Bodegas An Negra AN/2's forrygende storebror er mallorcansk topvin for alle pengene! Pris v. 1 stk. 629,95 kr 6 stk. 569,95 kr Spar 360,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vendimia-selccionada-ribera-del-duero-bodegas-emilio-moro",
+   "text": "Rødvin Vendimia Selccionada Ribera del Duero 2023 Bodegas Emilio Moro 92 p. Jeb Dunnuck Pris v. 1 stk. 409,95 kr 6 stk. 369,95 kr Spar 240,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/aalto-ribera-del-duero-blanco-fuente-de-las-hontanillas-bodegas-aalto",
+   "text": "Hvidvin Aalto Ribera del Duero Blanco Fuente de las Hontanillas 2023 Bodegas Aalto 94 p. James Suckling 94 p. Jeb Dunnuck Pris v. 1 stk. 589,95 kr 6 stk. 529,95 kr Spar 360,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/aalto-ribera-del-duero-3-liter-bodegas-aalto",
+   "text": "Rødvin Aalto Ribera del Duero 3 liter 2023 Bodegas Aalto 95 p. Jeb Dunnuck 94 p. Robert Parker Pris v. 1 stk. 2.409,95 kr 3 stk. 2.169,95 kr Spar 720,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/la-revelia-godello-bierzo-bodegas-emilio-moro",
+   "text": "Hvidvin La Revelia Godello Bierzo 2022 Bodegas Emilio Moro 92 p. Vinous Pris v. 1 stk. 349,95 kr 6 stk. 319,95 kr Spar 180,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/maranones-vinos-de-madrid-bodegas-maranones",
+   "text": "Rødvin Marañones Vinos de Madrid 2022 Bodegas Marañones 94 p. James Suckling 93+ p. Robert Parker Pris v. 1 stk. 389,95 kr 6 stk. 339,95 kr Spar 300,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/somera-macabeochardonnay-carinena-marques-de-somera",
+   "text": "Hvidvin Somera Macabeo/Chardonnay Cariñena 2024 Marques de Somera Pris v. 1 stk. 94,95 kr 6 stk. 89,95 kr Spar 30,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/salas-rioja-bodega-aiurri",
+   "text": "Rødvin Salas Rioja 2021 Bodega Aiurri 94 p. James Suckling 93 p. Vinous Pris v. 1 stk. 1.049,95 kr 3 stk. 949,95 kr Spar 300,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/castell-de-santueri-mallorca-tinto-terra-de-falanis",
+   "text": "Rødvin Castell de Santueri Mallorca Tinto 2022 Terra de Falanis 91 p. DinVinGuide Pris v. 1 stk. 189,95 kr 6 stk. 179,95 kr Spar 60,-",
+   "page": 1
+  }
+ ],
+ "robots_skipped": []
+}

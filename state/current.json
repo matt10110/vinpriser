@@ -604,7 +604,7 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 20",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 19",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
@@ -985,7 +985,7 @@
 "jyskvin|https://www.jyskvin.dk/centenario-2018-2409336": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Centenario 2018 SCIARA, ITALIEN 560,00 DKK v/1 stk. 615,00 DKK Tilbud Denne pris udløber om: 6 dage 13 timer 54 min. 01 sek.",
+"name": "Centenario 2018 SCIARA, ITALIEN 560,00 DKK v/1 stk. 615,00 DKK Tilbud Denne pris udløber om: 5 dage 17 timer 40 min. 56 sek.",
 "group": "etna",
 "url": "https://www.jyskvin.dk/centenario-2018-2409336",
 "ps": 560.0,
@@ -1191,7 +1191,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-05",
-"since": "2026-12-05"
+"since": "2026-12-05",
+"gone": "2026-12-12"
 },
 "jyskvin|https://www.jyskvin.dk/chambolle-musigny-derriere-le-four-2025-1645336": {
 "shop": "jyskvin",
@@ -1449,7 +1450,7 @@
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 20 dage 13 timer ",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 19 dage 17 timer ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
@@ -1528,7 +1529,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-05",
-"since": "2026-12-05"
+"since": "2026-12-05",
+"gone": "2026-12-12"
 },
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-lavaux-st-jacques-2025-1645236": {
 "shop": "jyskvin",
@@ -1659,7 +1661,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 20 dage",
+"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 19 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736",
 "ps": 425.0,
@@ -1743,16 +1745,16 @@
 "jyskvin|https://www.jyskvin.dk/godello-2025-3199336": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "91 point Decanter World Wine Awards Godello 2025 JOAQUIN REBOLLEDO, SPANIEN 149,95 DKK v/3 stk. 169,95 DKK v/1 stk.",
+"name": "91 point Decanter World Wine Awards Godello 2025 JOAQUIN REBOLLEDO, SPANIEN 149,00 DKK v/3 stk. 169,00 DKK v/1 stk.",
 "group": "galicien_bierzo",
 "url": "https://www.jyskvin.dk/godello-2025-3199336",
-"ps": 149.95,
+"ps": 149.0,
 "p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-12"
 },
 "jyskvin|https://www.jyskvin.dk/godello-pasal-de-esile-2024-3130936": {
 "shop": "jyskvin",
@@ -2576,16 +2578,17 @@
 "jyskvin|https://www.jyskvin.dk/niederhauser-klamm-kabinett-2025-4279836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "93 point Stuart Pigott 93 point Robert Parker’s Wine Advocate Niederhäuser Klamm Kabinett 2025 WEINGUT JAKOB SCHNEIDER, TYSKLAND 155,00 DKK ",
+"name": "93 point Stuart Pigott 93 point Robert Parker’s Wine Advocate Niederhäuser Klamm Kabinett 2025 WEINGUT JAKOB SCHNEIDER, TYSKLAND 125,00 DKK ",
 "group": "riesling_de",
 "url": "https://www.jyskvin.dk/niederhauser-klamm-kabinett-2025-4279836",
-"ps": 155.0,
+"ps": 125.0,
 "p6": null,
 "p12": null,
 "before": null,
-"exp": null,
+"exp": "2026-12-31",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-12",
+"flag": 125.0
 },
 "jyskvin|https://www.jyskvin.dk/niederhauser-klamm-riesling-trocken-2023-4270036": {
 "shop": "jyskvin",
@@ -4107,7 +4110,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 20 d",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 19 d",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
@@ -4163,7 +4166,7 @@
 "jyskvin|https://www.jyskvin.dk/sensazione-di-lava-2023-2409436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point James Suckling Sensazione di Lava 2023 SCIARA, ITALIEN 375,00 DKK v/1 stk. 415,00 DKK Tilbud Denne pris udløber om: 6 dage 13 timer",
+"name": "94 point James Suckling Sensazione di Lava 2023 SCIARA, ITALIEN 375,00 DKK v/1 stk. 415,00 DKK Tilbud Denne pris udløber om: 5 dage 17 timer",
 "group": "etna",
 "url": "https://www.jyskvin.dk/sensazione-di-lava-2023-2409436",
 "ps": 375.0,
@@ -5287,6 +5290,20 @@
 "since": "2026-11-25",
 "gone": "2026-12-05"
 },
+"laudrup|https://laudrup.dk/products/salvo-foti-radica-vino-rosso-grenache": {
+"shop": "laudrup",
+"src": "laudrup.json",
+"name": "SPAR 33% SPAR 33% Italien | Etna DOC | Grenache 2025 Salvo Foti Radica Vino Rosso Grenache 299,00 kr. 445,00 kr.",
+"group": "etna",
+"url": "https://laudrup.dk/products/salvo-foti-radica-vino-rosso-grenache",
+"ps": 299.0,
+"p6": null,
+"p12": null,
+"before": 445.0,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
 "laudrup|https://laudrup.dk/products/simonnet-febvre-petit-chablis-bio": {
 "shop": "laudrup",
 "src": "laudrup.json",
@@ -5402,6 +5419,216 @@
 "first": "2026-11-24",
 "since": "2026-11-24",
 "gone": "2026-12-05"
+},
+"loegismose|https://www.loegismose.dk/produkter/2025-bourgogne-chardonnay-les-chapitres/88692/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. Maison Jaffelin - 0.75l 2025 Bourgogne Chardonnay Les Chapitres 199,- 265,33 pr. l. Medlemspris 169,15 pr. st",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/2025-bourgogne-chardonnay-les-chapitres/88692/",
+"ps": null,
+"p6": 169.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/2025-chablis-vaucoupin-1-cru--oko/88779/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Famille Grossot - 0.75l 2025 Chablis Vaucoupin 1. Cru - ØKO 499,- 665,33 pr. l. Medlemspris 424,15 pr",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/2025-chablis-vaucoupin-1-cru--oko/88779/",
+"ps": null,
+"p6": 424.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/2025-chablis-viellles-vignes/88568/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0.75l 2025 Chablis Viellles Vignes 329,- 438,67 pr. l. Medlemspris 279,6",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/2025-chablis-viellles-vignes/88568/",
+"ps": null,
+"p6": 279.65,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/bourgogne-aligote/87854/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Domaine de la Belouse - 0.75l Bourgogne Aligoté 199,- 265,33 pr. l. Medlemspris 169,15 pr. stk. v/6 Læ",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/bourgogne-aligote/87854/",
+"ps": null,
+"p6": 169.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/bourgogne-chardonnay-les-perrieres/85683/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0.75l Bourgogne Chardonnay Les Perrières 90 point Jasper Morris Inside Burgundy 39",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/bourgogne-chardonnay-les-perrieres/85683/",
+"ps": null,
+"p6": 339.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/bourgogne-hautes-cotes-de-nuit-rouge-oko/87188/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Bertrand de Monceny - 0.75l Bourgogne Hautes Côtes de Nuit Rouge ØKO 319,- 425,33 pr. l. Medlemspris 2",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/bourgogne-hautes-cotes-de-nuit-rouge-oko/87188/",
+"ps": null,
+"p6": 271.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/bourgogne-pinot-noir/84882/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Cellier du Château de Chaume - 0.75l Bourgogne Pinot Noir 91 point Flaskehalsen 199,- 265,33 pr. l. Me",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/bourgogne-pinot-noir/84882/",
+"ps": null,
+"p6": 169.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/chablis-cuvee-la-part-des-anges--oko/85694/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Famille Grossot - 0.75l Chablis Cuvée La Part des Anges - ØKO 90 point Jasper Morris Inside Bu",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/chablis-cuvee-la-part-des-anges--oko/85694/",
+"ps": null,
+"p6": 339.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/creme-de-cassis-de-bourgogne-15/85179/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/1 stk. Maison Trenel Fils - 0.7l Crème de Cassis de Bourgogne 15% 199,- 284,29 pr. l. Medlemspris 169,15 pr. stk. v/",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/creme-de-cassis-de-bourgogne-15/85179/",
+"ps": 169.15,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/macon-villages-selection-blanc/87543/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Les Vins Georges Duboeuf - 0.75l Mâcon-Villages Sélection Blanc 199,- 265,33 pr. l. Medlemspris 169,15",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/macon-villages-selection-blanc/87543/",
+"ps": null,
+"p6": 169.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/marsannay-rouges-oko/87738/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0.75l Marsannay Rouges ØKO 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. v/",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/marsannay-rouges-oko/87738/",
+"ps": null,
+"p6": 424.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/meursault--magnum-150cl-oko/87410/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2024 - Domaine Michelot - 1.5l Meursault - Magnum 150cl ØKO 90 point Jasper Morris Inside Burgundy 1.899,- 1.2",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/meursault--magnum-150cl-oko/87410/",
+"ps": 1804.05,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/meursault-charmes-1-cru-oko/87415/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Michelot - 0.75l Meursault Charmes 1. Cru ØKO 92 point Jasper Morris Inside Burgundy 1.399,- 1.",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/meursault-charmes-1-cru-oko/87415/",
+"ps": null,
+"p6": 1329.05,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/meursault-genevrieres-1-cru-oko/87416/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Michelot - 0.75l Meursault Genevrières 1. Cru ØKO 93 point Jasper Morris Inside Burgundy 1.599,",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/meursault-genevrieres-1-cru-oko/87416/",
+"ps": null,
+"p6": 1519.05,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
+},
+"loegismose|https://www.loegismose.dk/produkter/monthelie-les-duresses-cuvee-lebelin/74413/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2019 - Domaine de Hospice de Beaune - 0.75l Monthélie Les Duresses Cuvée Lebelin 1.099,- 1.465,33 pr. l. Medl",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/monthelie-les-duresses-cuvee-lebelin/74413/",
+"ps": null,
+"p6": 934.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
 },
 "philipson|https://philipsonwine.com/produkter/2017-barolo-castello-arnaldo-rivera": {
 "shop": "philipson",
@@ -6199,7 +6426,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-12"
 },
 "philipson|https://philipsonwine.com/produkter/2023-grand-curoulet-chardonnay-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
@@ -6410,6 +6638,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/2024-deidesheimer-riesling-pfalz-dr-burklin-wolf": {
+"shop": "philipson",
+"src": "philipson_tyskland.json",
+"name": "VEGANSK ØKOLOGISK BÆREDYGTIG BIODYNAMISK DR. BÜRKLIN-WOLF 2024 Deidesheimer Riesling Pfalz Dr. Bürklin-Wolf Tyskland Pfalz Hvidvin Eksklusiv",
+"group": "riesling_de",
+"url": "https://philipsonwine.com/produkter/2024-deidesheimer-riesling-pfalz-dr-burklin-wolf",
+"ps": null,
+"p6": 199.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-12",
+"since": "2026-12-12"
 },
 "philipson|https://philipsonwine.com/produkter/2024-en-barbi-chardonnay-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
@@ -9428,7 +9670,8 @@
 "before": 1499.95,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-12"
 },
 "supervin|domaine-tremeaux-mercurey-2024": {
 "shop": "supervin",
@@ -13463,7 +13706,7 @@
 "theis|https://www.theis-vine.dk/products/corullon-bierzo-alvaro-palacios": {
 "shop": "theis",
 "src": "theis_spansk.json",
-"name": "Rødvin Corullón Bierzo 2022 Alvaro Palacios 94 p. James Suckling 96 p. Robert Parker Pris v. 1 stk. 489,95 kr 6 stk. 439,95 kr Spar 300,-",
+"name": "Rødvin Corullón Bierzo 2022 Alvaro Palacios 94 p. Guía Peñín 94 p. James Suckling Pris v. 1 stk. 489,95 kr 6 stk. 439,95 kr Spar 300,-",
 "group": "galicien_bierzo",
 "url": "https://www.theis-vine.dk/products/corullon-bierzo-alvaro-palacios",
 "ps": 489.95,
