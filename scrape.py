@@ -84,7 +84,7 @@ PHILIPSON = {
 LOEGISMOSE = {
     "loegismose_bourgogne": "https://loegismose.dk/vin/omraader/bourgogne",
 }
-MORE_BUTTONS = ("Vis flere", "Indlæs flere", "Se flere", "Hent flere")
+MORE_BUTTONS = ("Vis mere", "Vis flere", "Indlæs flere", "Se flere", "Hent flere")   # Løgismose: "Vis mere"
 
 HOMEPAGES = {
     "supervin": "https://www.supervin.dk/",

@@ -75,7 +75,7 @@ JURA_WORDS = ["jura", "arbois", "l'etoile", "chateau-chalon", "savagnin", "pouls
 GAL_WORDS = ["bierzo", "ribeira sacra", "valdeorras", "galicia", "galicien", "rias baixas", "monterrei",
              "ribeiro", "mencia", "godello", "souson", "caino", "merenzao", "brancellao"]
 NOT_WINE = ["gavekort", "cremant", "gin ", "whisky", "rom ", "glas ", "kasse med", "smagekasse", "vinpakke",
-            "-tema", "luksus-"]
+            "-tema", "luksus-", "creme de", "likor", "marc de", "eau de vie"]
 # Jysk Vins kort viser "PRODUCENT, LAND"; druefiltret alene giver også fx australsk Mencía
 JYSK_COUNTRY = {"nebbiolo": "italien", "etna": "italien", "jura": "frankrig", "galicien_bierzo": "spanien"}
 
@@ -260,6 +260,7 @@ def PX(s):
 
 def parse_generic_prices(t):
     prices, before = {}, None
+    # Løgismose: "Medlemspris 169,15 pr. stk. v/6" tæller som rigtig pris (medlemsklubben er gratis).
     for q, a, b in re.findall(r"(\d+)\s*stk\.?\s*" + NUMX + r"\s*kr\.?\s*(?:" + NUMX + r"\s*kr)?", t, re.I):
         q = int(q)
         if b:
@@ -273,6 +274,14 @@ def parse_generic_prices(t):
     m = re.search(r"(?:Normalpris|Før|Vejl\.?\s*pris|Vejledende pris)[:\s]*" + NUMX, t, re.I)
     if m and not before:
         before = PX(m.group(1))
+    # Løgismose: enkeltflaskeprisen står uden etiket lige før literprisen ("199,- 265,33 pr. l."),
+    # eller som "Normalpris 129,-" ved siden af 6-prisen. Begge er butikkens almindelige pris pr. flaske.
+    if 1 not in prices:
+        m1 = re.search(NUMX + r"\s+" + NUMX + r"\s*pr\.?\s*l\.", t, re.I)
+        if m1:
+            prices[1] = PX(m1.group(1))
+        elif m and re.match(r"Normalpris", m.group(0), re.I):
+            prices[1] = PX(m.group(1))
     if not prices:
         nums = [PX(x) for x in re.findall(NUMX + r"\s*(?:kr|DKK)", t, re.I)]
         if nums:
