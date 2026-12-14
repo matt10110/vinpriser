@@ -191,10 +191,22 @@ def items_supervin(d):
     return out
 
 
+JYSK_LANDE = ["FRANKRIG", "ITALIEN", "TYSKLAND", "SPANIEN", "PORTUGAL", "ØSTRIG", "UNGARN",
+              "GRÆKENLAND", "SCHWEIZ", "SLOVENIEN", "USA", "AUSTRALIEN", "NEW ZEALAND",
+              "SYDAFRIKA", "CHILE", "ARGENTINA"]
+
+
+def _jysk_land(m):
+    # Lange producentnavne afkortes på kortet ("…, FRA…"); udfyld landet, hvis forkortelsen er entydig
+    hits = [x for x in JYSK_LANDE if x.startswith(m.group(1))]
+    return ", " + hits[0] if len(hits) == 1 else m.group(0)
+
+
 def items_jysk(d):
     out = []
     for c in d.get("items") or []:
         t = re.sub(r"\s+", " ", c.get("text") or "")
+        t = re.sub(r", ([A-ZÆØÅ ]{1,20})…", _jysk_land, t)
         g = classify_text(t, c.get("hint"))
         if not g or (c.get("hint") in JYSK_COUNTRY and JYSK_COUNTRY[c["hint"]] not in norm(t)):
             continue
