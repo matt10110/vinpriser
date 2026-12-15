@@ -604,7 +604,7 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 17",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 16",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
@@ -812,6 +812,34 @@
 "first": "2026-11-24",
 "since": "2026-12-05"
 },
+"jyskvin|https://www.jyskvin.dk/bourgogne-cote-d-or-chardonnay-2023-1585836": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Bourgogne Côte d'Or Chardonnay 2023 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 275,00 DKK v/3 stk. 305,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/bourgogne-cote-d-or-chardonnay-2023-1585836",
+"ps": 275.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/bourgogne-cote-d-or-pinot-noir-2023-1585636": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "92 point Vin.connaisseur Bourgogne Côte d'Or Pinot Noir 2023 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 275,00 DKK v/3 stk. 309,00 DKK v",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/bourgogne-cote-d-or-pinot-noir-2023-1585636",
+"ps": 275.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
 "jyskvin|https://www.jyskvin.dk/bourgogne-cuvee-gerard-2025-1645936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
@@ -985,7 +1013,7 @@
 "jyskvin|https://www.jyskvin.dk/centenario-2018-2409336": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Centenario 2018 SCIARA, ITALIEN 560,00 DKK v/1 stk. 615,00 DKK Tilbud Denne pris udløber om: 3 dage 17 timer 41 min. 25 sek.",
+"name": "Centenario 2018 SCIARA, ITALIEN 560,00 DKK v/1 stk. 615,00 DKK Tilbud Denne pris udløber om: 2 dage 17 timer 41 min. 17 sek.",
 "group": "etna",
 "url": "https://www.jyskvin.dk/centenario-2018-2409336",
 "ps": 560.0,
@@ -1069,7 +1097,7 @@
 "jyskvin|https://www.jyskvin.dk/chablis-1er-cru-vaillons-vieilles-vignes-2023-1634536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Chablis 1er Cru, Vaillons Vieilles Vign… DOMAINE JULES BILLAUD, FRANKRIG 539,00 DKK v/1 stk. 665,00 DKK Tilbud Denne pris udløber om: 17 dag",
+"name": "Chablis 1er Cru, Vaillons Vieilles Vign… DOMAINE JULES BILLAUD, FRANKRIG 539,00 DKK v/1 stk. 665,00 DKK Tilbud Denne pris udløber om: 16 dag",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/chablis-1er-cru-vaillons-vieilles-vignes-2023-1634536",
 "ps": 539.0,
@@ -1349,6 +1377,132 @@
 "since": "2026-11-24",
 "gone": "2026-12-01"
 },
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-meursault-sous-la-velle-2021-1532136": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Meursault, Sous La Velle 2021 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 540,00 DKK v/3 stk. 600,00 DKK v/1 stk. Udsolgt",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-meursault-sous-la-velle-2021-1532136",
+"ps": 540.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-nuits-st-georges-1er-cru-d-2018-1532436": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Nuits St. Georges 1er Cru Les Damodes 2018 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 870,00 DKK v/3 stk. 965,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-nuits-st-georges-1er-cru-d-2018-1532436",
+"ps": 870.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-pommard-1-cru-epenots-2020-1526136": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Pommard, 1er Cru Les Epenots 2020 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 985,00 DKK v/2 stk. 1.095,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-pommard-1-cru-epenots-2020-1526136",
+"ps": 985.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-pommard-clos-derriere-2021-1532336": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Pommard, Clos Derriere 2021 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 610,00 DKK v/3 stk. 680,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-pommard-clos-derriere-2021-1532336",
+"ps": 610.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-pommard-la-vache-2020-1525936": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "94 point Rasmus Christensen - Winewherever 93+ point Liebhaverboligen Pommard, La Vache 2020 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG ",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-pommard-la-vache-2020-1525936",
+"ps": 395.0,
+"p6": null,
+"p12": null,
+"before": 615.0,
+"exp": "2026-12-31",
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-pommard-la-vache-2021-1532236": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Anbefalet Berlingske Tidende Pommard, La Vache 2021 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 554,00 DKK v/3 stk. 614,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-pommard-la-vache-2021-1532236",
+"ps": 554.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-saint-romanine-clos-des-ducs-2021-1532036": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "96 point Flaskehalsen 95 point Houlbergs Vinblog Saint-Romain, Clos des Ducs 2021 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 354,00 DKK ",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-saint-romanine-clos-des-ducs-2021-1532036",
+"ps": 354.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-volnay-1-cru-les-fremiets-2019-1526036": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Volnay 1er Cru, Les Fremiets 2019 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 730,00 DKK v/3 stk. 810,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-volnay-1-cru-les-fremiets-2019-1526036",
+"ps": 730.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-vosne-romanee-1-cru-les-s-2018-1526236": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "97 point Houlbergs Vinblog Ugens Vin Houlbergs Vinblog Vosne-Romanée 1er Cru Les Suchots 2018 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/christophe-violot-guillemard-vosne-romanee-1-cru-les-s-2018-1526236",
+"ps": 1265.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
 "jyskvin|https://www.jyskvin.dk/cobrana-2022-3177736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
@@ -1450,7 +1604,7 @@
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 17 dage 17 timer ",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 16 dage 17 timer ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
@@ -1577,14 +1731,14 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin 1er Cru Les Champeaux… DOMAINE TORTOCHOT, FRANKRIG 775,00 DKK v/1 stk. 1.055,00 DKK",
+"name": "Gevrey Chambertin 1er Cru Les Champeaux… DOMAINE TORTOCHOT, FRANKRIG 775,00 DKK v/1 stk. 1.055,00 DKK Tilbud Denne pris udløber om: 16 dage ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936",
 "ps": 775.0,
 "p6": null,
 "p12": null,
-"before": null,
-"exp": null,
+"before": 1055.0,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-12-14"
 },
@@ -1661,7 +1815,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 17 dage",
+"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 16 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736",
 "ps": 425.0,
@@ -2280,6 +2434,20 @@
 "first": "2026-12-05",
 "since": "2026-12-05"
 },
+"jyskvin|https://www.jyskvin.dk/meursault-sous-la-velle-2023-1586036": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Meursault, Sous La Velle 2023 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 595,00 DKK v/3 stk. 655,00 DKK v/1 stk. Udsolgt",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/meursault-sous-la-velle-2023-1586036",
+"ps": 595.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
 "jyskvin|https://www.jyskvin.dk/meursault-vieilles-vignes-2024-1643736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
@@ -2692,14 +2860,14 @@
 "jyskvin|https://www.jyskvin.dk/nuits-saint-georges-les-charmois-cuvee-du-fils-2023-1596736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Nuits Saint Georges, Les Charmois Cuvée… LUDOVIC MARTIN, FRANKRIG 450,00 DKK v/1 stk. 630,00 DKK",
+"name": "Nuits Saint Georges, Les Charmois Cuvée… LUDOVIC MARTIN, FRANKRIG 450,00 DKK v/1 stk. 630,00 DKK Tilbud Denne pris udløber om: 16 dage 17 ti",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/nuits-saint-georges-les-charmois-cuvee-du-fils-2023-1596736",
 "ps": 450.0,
 "p6": null,
 "p12": null,
-"before": null,
-"exp": null,
+"before": 630.0,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-12-14"
 },
@@ -2730,6 +2898,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"jyskvin|https://www.jyskvin.dk/pernand-vergelesses-les-quartiers-2023-1585736": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Pernand-Vergelesses, Les Quartiers 2023 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 420,00 DKK v/3 stk. 485,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/pernand-vergelesses-les-quartiers-2023-1585736",
+"ps": 420.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
 },
 "jyskvin|https://www.jyskvin.dk/pommard-1er-cru-grands-epenots-clos-de-citeaux-2018-1363636": {
 "shop": "jyskvin",
@@ -2801,6 +2983,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"jyskvin|https://www.jyskvin.dk/pommard-1er-cru-les-epenots-2022-1547736": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Pommard, 1er Cru Les Epenots 2022 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 1.010,00 DKK v/2 stk. 1.165,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/pommard-1er-cru-les-epenots-2022-1547736",
+"ps": 1010.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
 "jyskvin|https://www.jyskvin.dk/pommard-2024-1623736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
@@ -2842,6 +3038,48 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"jyskvin|https://www.jyskvin.dk/pommard-en-mareau-2023-1586236": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Pommard, En Mareau 2023 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 580,00 DKK v/3 stk. 645,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/pommard-en-mareau-2023-1586236",
+"ps": 580.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/pommard-la-vache-2022-1548036": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Pommard, La Vache 2022 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 570,00 DKK v/3 stk. 635,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/pommard-la-vache-2022-1548036",
+"ps": 570.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/pommard-la-vache-2023-1586136": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Pommard, La Vache 2023 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 580,00 DKK v/3 stk. 644,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/pommard-la-vache-2023-1586136",
+"ps": 580.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
 },
 "jyskvin|https://www.jyskvin.dk/pommard-les-noizons-2024-1644336": {
 "shop": "jyskvin",
@@ -2930,7 +3168,7 @@
 "jyskvin|https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Pouilly-Fuissé Vieilles Vignes 2023 DOMAINE SEBASTIEN GIROUX, FRANKRIG 229,00 DKK v/1 stk. 299,00 DKK Tilbud Denne pris udløber om: 17 dage ",
+"name": "Pouilly-Fuissé Vieilles Vignes 2023 DOMAINE SEBASTIEN GIROUX, FRANKRIG 229,00 DKK v/1 stk. 299,00 DKK Tilbud Denne pris udløber om: 16 dage ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436",
 "ps": 229.0,
@@ -3968,6 +4206,20 @@
 "first": "2026-12-05",
 "since": "2026-12-05"
 },
+"jyskvin|https://www.jyskvin.dk/saint-romain-clos-des-ducs-2023-1585936": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "94 point Rasmus Christensen - Winewherever Saint-Romain, Clos des Ducs 2023 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 309,00 DKK v/1 st",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/saint-romain-clos-des-ducs-2023-1585936",
+"ps": 309.0,
+"p6": null,
+"p12": null,
+"before": 425.0,
+"exp": "2026-12-31",
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
 "jyskvin|https://www.jyskvin.dk/saint-romain-le-jarron-2024-1643936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
@@ -4041,7 +4293,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay 1er Cru Beaurepaire 2022 DOMAINE SORINE, FRANKRIG 295,00 DKK v/1 stk. 410,00 DKK Tilbud Denne pris udløber om: 17 dage 17 timer 41 ",
+"name": "Santenay 1er Cru Beaurepaire 2022 DOMAINE SORINE, FRANKRIG 295,00 DKK v/1 stk. 410,00 DKK Tilbud Denne pris udløber om: 16 dage 17 timer 41 ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536",
 "ps": 295.0,
@@ -4112,7 +4364,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 17 d",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 16 d",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
@@ -4126,14 +4378,14 @@
 "jyskvin|https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1623036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Savigny-Les-Beaune, Vieilles Vignes 2024 BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/1 stk. 329,00 DKK",
+"name": "Savigny-Les-Beaune, Vieilles Vignes 2024 BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/1 stk. 329,00 DKK Tilbud Denne pris udløber om: 16 dage 17 t",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1623036",
 "ps": 259.0,
 "p6": null,
 "p12": null,
-"before": null,
-"exp": null,
+"before": 329.0,
+"exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-12-14"
 },
@@ -4168,7 +4420,7 @@
 "jyskvin|https://www.jyskvin.dk/sensazione-di-lava-2023-2409436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point James Suckling Sensazione di Lava 2023 SCIARA, ITALIEN 375,00 DKK v/1 stk. 415,00 DKK Tilbud Denne pris udløber om: 3 dage 17 timer",
+"name": "94 point James Suckling Sensazione di Lava 2023 SCIARA, ITALIEN 375,00 DKK v/1 stk. 415,00 DKK Tilbud Denne pris udløber om: 2 dage 17 timer",
 "group": "etna",
 "url": "https://www.jyskvin.dk/sensazione-di-lava-2023-2409436",
 "ps": 375.0,
@@ -4584,6 +4836,34 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"jyskvin|https://www.jyskvin.dk/volnay-1er-cru-santenots-2022-1547436": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "Volnay 1er Cru Les Santenots 2022 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 990,00 DKK v/2 stk. 1.090,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/volnay-1er-cru-santenots-2022-1547436",
+"ps": 990.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"jyskvin|https://www.jyskvin.dk/volnay-2022-1547336": {
+"shop": "jyskvin",
+"src": "jyskvin_tilbud.json",
+"name": "96 point Flaskehalsen Volnay, Vieilles Vignes 2022 DOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRANKRIG 550,00 DKK v/3 stk. 610,00 DKK v/1 stk.",
+"group": "bourgogne",
+"url": "https://www.jyskvin.dk/volnay-2022-1547336",
+"ps": 550.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
 },
 "jyskvin|https://www.jyskvin.dk/volnay-rouge-2019-1409436": {
 "shop": "jyskvin",
@@ -5425,7 +5705,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2015-chambolle-musigny-la-combe-dorveau-1-cru-ultra/64870/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2015 - Domaine Perrot-Minot - 0.75l 2015 Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 93 point Allen Meado",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2015 - Domaine Perrot-Minot - 0,75l 2015 Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 93 point Allen Meado",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2015-chambolle-musigny-la-combe-dorveau-1-cru-ultra/64870/",
 "ps": 3999.0,
@@ -5439,7 +5719,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2017-vosne-romanee-les-champs-perdrix/70743/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l 2017 Vosne-Romanée Les Champs Perdrix 91 point Jasper Morris Inside Burgun",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l 2017 Vosne-Romanée Les Champs Perdrix 91 point Jasper Morris Inside Burgun",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2017-vosne-romanee-les-champs-perdrix/70743/",
 "ps": 1699.0,
@@ -5453,7 +5733,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2020-gevrey-chambertin-justice-des-seuvrees/80289/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l 2020 Gevrey-Chambertin Justice des Seuvrées 94 point Jasper Morris Inside ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l 2020 Gevrey-Chambertin Justice des Seuvrées 94 point Jasper Morris Inside ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2020-gevrey-chambertin-justice-des-seuvrees/80289/",
 "ps": 1999.0,
@@ -5467,7 +5747,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2022-clos-de-vougeot-grand-cru/85032/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2022 - Domaine Denis Mortet - 0.75l 2022 Clos de Vougeot Grand Cru 94 point Jasper Morris Inside Burgundy 4.99",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2022 - Domaine Denis Mortet - 0,75l 2022 Clos de Vougeot Grand Cru 94 point Jasper Morris Inside Burgundy 4.99",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2022-clos-de-vougeot-grand-cru/85032/",
 "ps": 4999.0,
@@ -5481,7 +5761,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-bourgogne-aligote-les-vignes-charrieres-numero-9/88629/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Demontmerot - 0.75l 2025 Bourgogne Aligoté Les Vignes Charrières Numéro 9 239,- 318,67 pr. l. Medlems",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Demontmerot - 0,75l 2025 Bourgogne Aligoté Les Vignes Charrières Numéro 9 239,- 318,67 pr. l. Medlems",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-bourgogne-aligote-les-vignes-charrieres-numero-9/88629/",
 "ps": 239.0,
@@ -5495,7 +5775,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-bourgogne-chardonnay-les-chapitres/88692/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Maison Jaffelin - 0.75l 2025 Bourgogne Chardonnay Les Chapitres 199,- 265,33 pr. l. Medlemspris 169,15 pr. st",
+"name": "Medlemsrabat Spar 15% v/6 stk. Maison Jaffelin - 0,75l 2025 Bourgogne Chardonnay Les Chapitres 199,- 265,33 pr. l. Medlemspris 169,15 pr. st",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-bourgogne-chardonnay-les-chapitres/88692/",
 "ps": 199.0,
@@ -5509,7 +5789,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-chablis-vau-de-vey-1-cru/88566/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0.75l 2025 Chablis Vau de Vey 1. Cru 379,- 505,33 pr. l. Medlemspris 322",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0,75l 2025 Chablis Vau de Vey 1. Cru 379,- 505,33 pr. l. Medlemspris 322",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-chablis-vau-de-vey-1-cru/88566/",
 "ps": 379.0,
@@ -5523,7 +5803,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-chablis-vaucoupin-1-cru--oko/88779/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Famille Grossot - 0.75l 2025 Chablis Vaucoupin 1. Cru - ØKO 499,- 665,33 pr. l. Medlemspris 424,15 pr",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Famille Grossot - 0,75l 2025 Chablis Vaucoupin 1. Cru - ØKO 499,- 665,33 pr. l. Medlemspris 424,15 pr",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-chablis-vaucoupin-1-cru--oko/88779/",
 "ps": 499.0,
@@ -5537,7 +5817,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-chablis-vaucoupin-1-cru/88567/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0.75l 2025 Chablis Vaucoupin 1. Cru 399,- 532,- pr. l. Medlemspris 339,1",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0,75l 2025 Chablis Vaucoupin 1. Cru 399,- 532,- pr. l. Medlemspris 339,1",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-chablis-vaucoupin-1-cru/88567/",
 "ps": 399.0,
@@ -5551,7 +5831,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-chablis-viellles-vignes/88568/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0.75l 2025 Chablis Viellles Vignes 329,- 438,67 pr. l. Medlemspris 279,6",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0,75l 2025 Chablis Viellles Vignes 329,- 438,67 pr. l. Medlemspris 279,6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-chablis-viellles-vignes/88568/",
 "ps": 329.0,
@@ -5565,7 +5845,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-chablis/88565/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0.75l 2025 Chablis 269,- 358,67 pr. l. Medlemspris 228,65 pr. stk. v/6 L",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0,75l 2025 Chablis 269,- 358,67 pr. l. Medlemspris 228,65 pr. stk. v/6 L",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-chablis/88565/",
 "ps": 269.0,
@@ -5579,7 +5859,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-hautes-cotes-de-beaune-blanc/88740/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Nicolas - 0.75l 2025 Hautes-Cotes de Beaune Blanc 329,- 438,67 pr. l. Medlemspris 279,65 pr. stk. v/6",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Nicolas - 0,75l 2025 Hautes-Cotes de Beaune Blanc 329,- 438,67 pr. l. Medlemspris 279,65 pr. stk. v/6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-hautes-cotes-de-beaune-blanc/88740/",
 "ps": 329.0,
@@ -5593,7 +5873,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-hautes-cotes-de-beaune-vieilles-vignes-rouge/88741/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Nicolas - 0.75l 2025 Hautes-Côtes de Beaune Vieilles Vignes rouge 299,- 398,67 pr. l. Medlemspris 254",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Nicolas - 0,75l 2025 Hautes-Côtes de Beaune Vieilles Vignes rouge 299,- 398,67 pr. l. Medlemspris 254",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-hautes-cotes-de-beaune-vieilles-vignes-rouge/88741/",
 "ps": 299.0,
@@ -5607,7 +5887,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-maranges-blanc-sur-la-rue-des-pierres/88630/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Demontmerot - 0.75l 2025 Maranges Blanc Sur la Rue des Pierres 299,- 398,67 pr. l. Medlemspris 254,15",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Demontmerot - 0,75l 2025 Maranges Blanc Sur la Rue des Pierres 299,- 398,67 pr. l. Medlemspris 254,15",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-maranges-blanc-sur-la-rue-des-pierres/88630/",
 "ps": 299.0,
@@ -5621,7 +5901,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-petit-chablis/88564/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0.75l 2025 Petit Chablis 249,- 332,- pr. l. Medlemspris 211,65 pr. stk. ",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Camille & Laurent Schaller - 0,75l 2025 Petit Chablis 249,- 332,- pr. l. Medlemspris 211,65 pr. stk. ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-petit-chablis/88564/",
 "ps": 249.0,
@@ -5635,7 +5915,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-pouilly-fuisse-eldorado-en-paradis/88706/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Clos Sauvage - 0.75l 2025 Pouilly-Fuissé Eldorado en Paradis 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. ",
+"name": "Medlemsrabat Spar 15% v/6 stk. Clos Sauvage - 0,75l 2025 Pouilly-Fuissé Eldorado en Paradis 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-pouilly-fuisse-eldorado-en-paradis/88706/",
 "ps": 499.0,
@@ -5649,7 +5929,7 @@
 "loegismose|https://www.loegismose.dk/produkter/2025-saint-romain-sous-roche-blanc/88777/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Nicolas - 0.75l 2025 Saint-Romain Sous Roche Blanc 469,- 625,33 pr. l. Medlemspris 398,65 pr. stk. v/",
+"name": "Medlemsrabat Spar 15% v/6 stk. Domaine Nicolas - 0,75l 2025 Saint-Romain Sous Roche Blanc 469,- 625,33 pr. l. Medlemspris 398,65 pr. stk. v/",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/2025-saint-romain-sous-roche-blanc/88777/",
 "ps": 469.0,
@@ -5663,7 +5943,7 @@
 "loegismose|https://www.loegismose.dk/produkter/aloxe-corton-les-fournieres-1-cru/79583/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Arnoux Père et Fils - 0.75l Aloxe-Corton Les Fournières 1. Cru 899,- 1.198,67 pr. l. Medlemspri",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Arnoux Père et Fils - 0,75l Aloxe-Corton Les Fournières 1. Cru 899,- 1.198,67 pr. l. Medlemspri",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/aloxe-corton-les-fournieres-1-cru/79583/",
 "ps": 899.0,
@@ -5677,7 +5957,7 @@
 "loegismose|https://www.loegismose.dk/produkter/auxey-duresses-blanc-les-fosses/85403/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dujardin - 0.75l Auxey-Duresses Blanc Les Fosses 89 point Jasper Morris Inside Burgundy 599,- ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dujardin - 0,75l Auxey-Duresses Blanc Les Fosses 89 point Jasper Morris Inside Burgundy 599,- ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/auxey-duresses-blanc-les-fosses/85403/",
 "ps": 599.0,
@@ -5691,7 +5971,7 @@
 "loegismose|https://www.loegismose.dk/produkter/batard-montrachet-grand-cru/62946/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Domaine Leflaive - 0.75l Bâtard-Montrachet Grand Cru 95 point Allen Meadows - Burghound 15.500,- 20.666",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Domaine Leflaive - 0,75l Bâtard-Montrachet Grand Cru 95 point Allen Meadows - Burghound 15.500,- 20.666",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/batard-montrachet-grand-cru/62946/",
 "ps": 15500.0,
@@ -5705,7 +5985,7 @@
 "loegismose|https://www.loegismose.dk/produkter/batard-montrachet-grand-cru/74125/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Leflaive - 0.75l Bâtard-Montrachet Grand Cru 96 point Allen Meadows - Burghound 16.500,- 22.000",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Leflaive - 0,75l Bâtard-Montrachet Grand Cru 96 point Allen Meadows - Burghound 16.500,- 22.000",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/batard-montrachet-grand-cru/74125/",
 "ps": 16500.0,
@@ -5719,7 +5999,7 @@
 "loegismose|https://www.loegismose.dk/produkter/batard-montrachet-grand-cru/78497/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Pierre-Yves Colin-Morey - 0.75l Batard Montrachet Grand Cru 97 point Jasper Morris Inside Burgu",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Pierre-Yves Colin-Morey - 0,75l Batard Montrachet Grand Cru 97 point Jasper Morris Inside Burgu",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/batard-montrachet-grand-cru/78497/",
 "ps": 11500.0,
@@ -5733,7 +6013,7 @@
 "loegismose|https://www.loegismose.dk/produkter/beaune-les-cents-vignes-1-cru-rouge-oko/85162/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Jessiaume - 0.75l Beaune Les Cents Vignes 1. Cru Rouge ØKO 94 point Decanter Magazine 679,- 90",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Jessiaume - 0,75l Beaune Les Cents Vignes 1. Cru Rouge ØKO 94 point Decanter Magazine 679,- 90",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/beaune-les-cents-vignes-1-cru-rouge-oko/85162/",
 "ps": 679.0,
@@ -5747,7 +6027,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bienvenues-barard-montrachet-grand-cru/70987/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Leflaive - 0.75l Bienvenues-Bârard-Montrachet Grand Cru 94 point Jasper Morris Inside Burgundy ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Leflaive - 0,75l Bienvenues-Bârard-Montrachet Grand Cru 94 point Jasper Morris Inside Burgundy ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bienvenues-barard-montrachet-grand-cru/70987/",
 "ps": 15500.0,
@@ -5761,7 +6041,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bonnes-mares-grand-cru/77728/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Drouhin-Laroze - 0.75l Bonnes Mares Grand Cru 94 point Jasper Morris Inside Burgundy 1.999,- 2.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Drouhin-Laroze - 0,75l Bonnes Mares Grand Cru 94 point Jasper Morris Inside Burgundy 1.999,- 2.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bonnes-mares-grand-cru/77728/",
 "ps": 1999.0,
@@ -5775,7 +6055,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-aligote-oko/87353/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Jessiaume - 0.75l Bourgogne Aligoté ØKO 86 point Jasper Morris Inside Burgundy 299,- 398,67 pr",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Jessiaume - 0,75l Bourgogne Aligoté ØKO 86 point Jasper Morris Inside Burgundy 299,- 398,67 pr",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-aligote-oko/87353/",
 "ps": 299.0,
@@ -5789,7 +6069,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-aligote/87854/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Domaine de la Belouse - 0.75l Bourgogne Aligoté 199,- 265,33 pr. l. Medlemspris 169,15 pr. stk. v/6 Læ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Domaine de la Belouse - 0,75l Bourgogne Aligoté 199,- 265,33 pr. l. Medlemspris 169,15 pr. stk. v/6 Læ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-aligote/87854/",
 "ps": 199.0,
@@ -5803,7 +6083,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-blanc-cuvee-les-terroirs-de-daix-oko/87735/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0.75l Bourgogne Blanc Cuvée Les Terroirs de Daix ØKO 369,- 492,- pr. l. Medle",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0,75l Bourgogne Blanc Cuvée Les Terroirs de Daix ØKO 369,- 492,- pr. l. Medle",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-blanc-cuvee-les-terroirs-de-daix-oko/87735/",
 "ps": 369.0,
@@ -5817,7 +6097,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-blanc-vertige--oko/87452/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Clos Sauvage - 0.75l Bourgogne Blanc Vertige - ØKO 349,- 465,33 pr. l. Medlemspris 296,65 pr. stk. v/6",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Clos Sauvage - 0,75l Bourgogne Blanc Vertige - ØKO 349,- 465,33 pr. l. Medlemspris 296,65 pr. stk. v/6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-blanc-vertige--oko/87452/",
 "ps": 349.0,
@@ -5840,12 +6120,13 @@
 "before": null,
 "exp": null,
 "first": "2026-12-12",
-"since": "2026-12-13"
+"since": "2026-12-13",
+"gone": "2026-12-15"
 },
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-chardonnay-les-vignes-charrieres-cuvee-des-as/86973/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Demontmerot - 0.75l Bourgogne Chardonnay Les Vignes Charrières Cuvée des As 279,- 372,- pr. l.",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Demontmerot - 0,75l Bourgogne Chardonnay Les Vignes Charrières Cuvée des As 279,- 372,- pr. l.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-chardonnay-les-vignes-charrieres-cuvee-des-as/86973/",
 "ps": 279.0,
@@ -5859,7 +6140,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-chardonnay-oko/87106/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "6 stk. 954.00 2024 - Château de Javernand - 0.75l Bourgogne Chardonnay ØKO 159,- pr. stk. v/6 Normalpris 269,- 358,67 pr. l. Læg i kurven",
+"name": "6 stk. 954,00 2024 - Château de Javernand - 0,75l Bourgogne Chardonnay ØKO 159,- pr. stk. v/6 Normalpris 269,- 358,67 pr. l. Læg i kurven",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-chardonnay-oko/87106/",
 "ps": 269.0,
@@ -5873,7 +6154,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-chardonnay/87434/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Les Vins Georges Duboeuf - 0.75l Bourgogne Chardonnay 199,- 265,33 pr. l. Medlemspris 169,15 pr. stk. ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Les Vins Georges Duboeuf - 0,75l Bourgogne Chardonnay 199,- 265,33 pr. l. Medlemspris 169,15 pr. stk. ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-chardonnay/87434/",
 "ps": 199.0,
@@ -5887,7 +6168,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-cote-dor-chardonnay-oko/87407/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0.75l Bourgogne Côte d'Or Chardonnay ØKO 349,- 465,33 pr. l. Medlemspris 296,65 pr.",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0,75l Bourgogne Côte d'Or Chardonnay ØKO 349,- 465,33 pr. l. Medlemspris 296,65 pr.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-cote-dor-chardonnay-oko/87407/",
 "ps": 349.0,
@@ -5901,7 +6182,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-cote-dor-les-grandes-coutures-rouges-oko/85561/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Michelot - 0.75l Bourgogne Côte d'Or Les Grandes Coutures Rouges ØKO 349,- 465,33 pr. l. Medle",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Michelot - 0,75l Bourgogne Côte d'Or Les Grandes Coutures Rouges ØKO 349,- 465,33 pr. l. Medle",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-cote-dor-les-grandes-coutures-rouges-oko/85561/",
 "ps": 349.0,
@@ -5915,7 +6196,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-cote-dor-les-grandes-coutures-rouges-oko/87417/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0.75l Bourgogne Côte d'Or Les Grandes Coutures Rouges ØKO 379,- 505,33 pr. l. Medle",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0,75l Bourgogne Côte d'Or Les Grandes Coutures Rouges ØKO 379,- 505,33 pr. l. Medle",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-cote-dor-les-grandes-coutures-rouges-oko/87417/",
 "ps": 379.0,
@@ -5929,7 +6210,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-cotes-du-couchois-en-fougere/85641/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Demontmerot - 0.75l Bourgogne Côtes du Couchois En Fougère 249,- 332,- pr. l. Medlemspris 211,",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Demontmerot - 0,75l Bourgogne Côtes du Couchois En Fougère 249,- 332,- pr. l. Medlemspris 211,",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-cotes-du-couchois-en-fougere/85641/",
 "ps": 249.0,
@@ -5943,7 +6224,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-epineuil-cote-de-grisey-rouge-oko/87521/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Dominique Gruhier - 0.75l Bourgogne Epineuil Côte de Grisey Rouge ØKO 91 point Spritnyt 299,- ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Dominique Gruhier - 0,75l Bourgogne Epineuil Côte de Grisey Rouge ØKO 91 point Spritnyt 299,- ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-epineuil-cote-de-grisey-rouge-oko/87521/",
 "ps": 299.0,
@@ -5957,7 +6238,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-epineuil-cote-de-grisey-rouge-oko/87887/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2020 - Domaine Dominique Gruhier - 0.75l Bourgogne Epineuil Côte de Grisey Rouge ØKO 299,- 398,67 pr. l. Medl",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2020 - Domaine Dominique Gruhier - 0,75l Bourgogne Epineuil Côte de Grisey Rouge ØKO 299,- 398,67 pr. l. Medl",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-epineuil-cote-de-grisey-rouge-oko/87887/",
 "ps": 299.0,
@@ -5971,7 +6252,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-epineuil-cote-de-grisey-rouge-oko/87888/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2021 - Domaine Dominique Gruhier - 0.75l Bourgogne Epineuil Côte de Grisey Rouge ØKO 299,- 398,67 pr. l. Medl",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2021 - Domaine Dominique Gruhier - 0,75l Bourgogne Epineuil Côte de Grisey Rouge ØKO 299,- 398,67 pr. l. Medl",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-epineuil-cote-de-grisey-rouge-oko/87888/",
 "ps": 299.0,
@@ -5985,7 +6266,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-epineuil-cote-de-grisey-rouge-oko/87890/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0.75l Bourgogne Epineuil Côte de Grisey Rouge ØKO 299,- 398,67 pr. l. Medl",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0,75l Bourgogne Epineuil Côte de Grisey Rouge ØKO 299,- 398,67 pr. l. Medl",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-epineuil-cote-de-grisey-rouge-oko/87890/",
 "ps": 299.0,
@@ -5999,7 +6280,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-epineuil-cuvee-juliette-oko/87891/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2021 - Domaine Dominique Gruhier - 0.75l Bourgogne Epineuil Cuvée Juliette ØKO 349,- 465,33 pr. l. Medlemspri",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2021 - Domaine Dominique Gruhier - 0,75l Bourgogne Epineuil Cuvée Juliette ØKO 349,- 465,33 pr. l. Medlemspri",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-epineuil-cuvee-juliette-oko/87891/",
 "ps": 349.0,
@@ -6013,7 +6294,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-epineuil-lame-des-dannots/87892/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0.75l Bourgogne Épineuil L’Âme Des Dannots 349,- 465,33 pr. l. Medlemspris",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0,75l Bourgogne Épineuil L’Âme Des Dannots 349,- 465,33 pr. l. Medlemspris",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-epineuil-lame-des-dannots/87892/",
 "ps": 349.0,
@@ -6027,7 +6308,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-epineuil-rouge-oko/87378/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0.75l Bourgogne Epineuil Rouge ØKO 259,- 345,33 pr. l. Medlemspris 220,15 ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0,75l Bourgogne Epineuil Rouge ØKO 259,- 345,33 pr. l. Medlemspris 220,15 ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-epineuil-rouge-oko/87378/",
 "ps": 259.0,
@@ -6041,7 +6322,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-hautes-cotes-de-nuit-rouge-oko/87188/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Bertrand de Monceny - 0.75l Bourgogne Hautes Côtes de Nuit Rouge ØKO 319,- 425,33 pr. l. Medlemspris 2",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Bertrand de Monceny - 0,75l Bourgogne Hautes Côtes de Nuit Rouge ØKO 319,- 425,33 pr. l. Medlemspris 2",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-hautes-cotes-de-nuit-rouge-oko/87188/",
 "ps": 319.0,
@@ -6055,7 +6336,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-pinot-noir-les-chapitres/88691/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Maison Jaffelin - 0.75l Bourgogne Pinot Noir Les Chapitres 239,- 318,67 pr. l. Medlemspris 203,15 pr. ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Maison Jaffelin - 0,75l Bourgogne Pinot Noir Les Chapitres 239,- 318,67 pr. l. Medlemspris 203,15 pr. ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-pinot-noir-les-chapitres/88691/",
 "ps": 239.0,
@@ -6069,7 +6350,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-pinot-noir-les-perrieres-magnum-150cl/86428/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/1 stk. 2024 - Domaine Jessiaume - 1.5l Bourgogne Pinot Noir Les Perrières Magnum 150cl. 849,- 566,- pr. l. Medlemspr",
+"name": "Medlemsrabat Spar 15% v/1 stk. 2024 - Domaine Jessiaume - 1,5l Bourgogne Pinot Noir Les Perrières Magnum 150cl. 849,- 566,- pr. l. Medlemspr",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-pinot-noir-les-perrieres-magnum-150cl/86428/",
 "ps": 721.65,
@@ -6083,7 +6364,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-pinot-noir-les-perrieres/85159/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Jessiaume - 0.75l Bourgogne Pinot Noir Les Perrières 88 point Jasper Morris Inside Burgundy 39",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Jessiaume - 0,75l Bourgogne Pinot Noir Les Perrières 88 point Jasper Morris Inside Burgundy 39",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-pinot-noir-les-perrieres/85159/",
 "ps": 399.0,
@@ -6097,7 +6378,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-pinot-noir/84882/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Cellier du Château de Chaume - 0.75l Bourgogne Pinot Noir 91 point Flaskehalsen 199,- 265,33 pr. l. Me",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Cellier du Château de Chaume - 0,75l Bourgogne Pinot Noir 91 point Flaskehalsen 199,- 265,33 pr. l. Me",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-pinot-noir/84882/",
 "ps": 199.0,
@@ -6111,7 +6392,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-pinot-noir/87355/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Maison Jessiaume - 0.75l Bourgogne Pinot Noir 359,- 478,67 pr. l. Medlemspris 305,15 pr. stk. v/6 Læg ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Maison Jessiaume - 0,75l Bourgogne Pinot Noir 359,- 478,67 pr. l. Medlemspris 305,15 pr. stk. v/6 Læg ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-pinot-noir/87355/",
 "ps": 359.0,
@@ -6139,7 +6420,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-rouge-chasne/88267/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "6 stk. 1554.00 2024 - Domaine Dujardin - 0.75l Bourgogne Rouge Chasne 259,- pr. stk. v/6 Normalpris 399,- 532,- pr. l. Læg i kurven",
+"name": "6 stk. 1554,00 2024 - Domaine Dujardin - 0,75l Bourgogne Rouge Chasne 259,- pr. stk. v/6 Normalpris 399,- 532,- pr. l. Læg i kurven",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-rouge-chasne/88267/",
 "ps": 399.0,
@@ -6153,7 +6434,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-rouge-cote-dor-oko/87737/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0.75l Bourgogne Rouge Côte d'Or ØKO 379,- 505,33 pr. l. Medlemspris 322,15 pr",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0,75l Bourgogne Rouge Côte d'Or ØKO 379,- 505,33 pr. l. Medlemspris 322,15 pr",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-rouge-cote-dor-oko/87737/",
 "ps": 379.0,
@@ -6167,7 +6448,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-rouge/76737/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 1999 - Maison Leroy - 0.75l Bourgogne Rouge 2.499,- 3.332,- pr. l. Medlemspris 2.374,05 pr. stk. v/6 Læg i kur",
+"name": "Medlemsrabat Spar 5% v/6 stk. 1999 - Maison Leroy - 0,75l Bourgogne Rouge 2.499,- 3.332,- pr. l. Medlemspris 2.374,05 pr. stk. v/6 Læg i kur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-rouge/76737/",
 "ps": 2499.0,
@@ -6181,7 +6462,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-tonnerre-blanc-oko/87375/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0.75l Bourgogne Tonnerre Blanc ØKO 91 point Vinstyrke2 269,- 358,67 pr. l.",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0,75l Bourgogne Tonnerre Blanc ØKO 91 point Vinstyrke2 269,- 358,67 pr. l.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-tonnerre-blanc-oko/87375/",
 "ps": 269.0,
@@ -6195,7 +6476,7 @@
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-tonnerre-blanc-oko/88586/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Domaine Dominique Gruhier - 0.75l Bourgogne Tonnerre Blanc ØKO 269,- 358,67 pr. l. Medlemspris 228,65 ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Domaine Dominique Gruhier - 0,75l Bourgogne Tonnerre Blanc ØKO 269,- 358,67 pr. l. Medlemspris 228,65 ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/bourgogne-tonnerre-blanc-oko/88586/",
 "ps": 269.0,
@@ -6209,7 +6490,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis--oko/85692/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Famille Grossot - 0.75l Chablis - ØKO 89 point Jasper Morris Inside Burgundy 369,- 492,- pr. l",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Famille Grossot - 0,75l Chablis - ØKO 89 point Jasper Morris Inside Burgundy 369,- 492,- pr. l",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis--oko/85692/",
 "ps": 369.0,
@@ -6223,7 +6504,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis-cuvee-la-part-des-anges--oko/85694/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Famille Grossot - 0.75l Chablis Cuvée La Part des Anges - ØKO 90 point Jasper Morris Inside Bu",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Famille Grossot - 0,75l Chablis Cuvée La Part des Anges - ØKO 90 point Jasper Morris Inside Bu",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis-cuvee-la-part-des-anges--oko/85694/",
 "ps": 399.0,
@@ -6237,7 +6518,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis-la-forest-1-cru/63098/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Vincent Dauvissat - 0.75l Chablis La Forest 1. Cru 93 point Allen Meadows - Burghound 1.799,- 2",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Vincent Dauvissat - 0,75l Chablis La Forest 1. Cru 93 point Allen Meadows - Burghound 1.799,- 2",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis-la-forest-1-cru/63098/",
 "ps": 1799.0,
@@ -6251,7 +6532,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis-la-forest-1-cru/79364/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Vincent Dauvissat - 0.75l Chablis La Forest 1. Cru 93 point Allen Meadows - Burghound 1.999,- 2",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Vincent Dauvissat - 0,75l Chablis La Forest 1. Cru 93 point Allen Meadows - Burghound 1.999,- 2",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis-la-forest-1-cru/79364/",
 "ps": 1999.0,
@@ -6265,7 +6546,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis-la-forest-1-cru/80581/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Vincent Dauvissat - 0.75l Chablis La Forest 1. Cru 93 point Allen Meadows - Burghound 1.999,- 2",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Vincent Dauvissat - 0,75l Chablis La Forest 1. Cru 93 point Allen Meadows - Burghound 1.999,- 2",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis-la-forest-1-cru/80581/",
 "ps": 1999.0,
@@ -6279,7 +6560,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis-mont-de-milieu-1cru--oko/88780/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Famille Grossot - 0.75l Chablis Mont de Milieu 1.Cru - ØKO 569,- 758,67 pr. l. Medlemspris 483",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Famille Grossot - 0,75l Chablis Mont de Milieu 1.Cru - ØKO 569,- 758,67 pr. l. Medlemspris 483",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis-mont-de-milieu-1cru--oko/88780/",
 "ps": 569.0,
@@ -6293,7 +6574,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis-oko/87893/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0.75l Chablis ØKO 299,- 398,67 pr. l. Medlemspris 254,15 pr. stk. v/6 Læg ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dominique Gruhier - 0,75l Chablis ØKO 299,- 398,67 pr. l. Medlemspris 254,15 pr. stk. v/6 Læg ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis-oko/87893/",
 "ps": 299.0,
@@ -6307,7 +6588,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis-sechet-1-cru/79365/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Vincent Dauvissat - 0.75l Chablis Séchet 1. Cru 92 point Allen Meadows - Burghound 1.999,- 2.66",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Vincent Dauvissat - 0,75l Chablis Séchet 1. Cru 92 point Allen Meadows - Burghound 1.999,- 2.66",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis-sechet-1-cru/79365/",
 "ps": 1999.0,
@@ -6321,7 +6602,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chablis/86665/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Camille & Laurent Schaller - 0.75l Chablis 279,- 372,- pr. l. Medlemspris 237,15 pr. stk. v/6 ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Camille & Laurent Schaller - 0,75l Chablis 279,- 372,- pr. l. Medlemspris 237,15 pr. stk. v/6 ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chablis/86665/",
 "ps": 279.0,
@@ -6335,7 +6616,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/62294/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2008 - Domaine Perrot-Minot - 0.75l Chambertin Clos-de-Bèze Grand Cru 94 point Allen Meadows - Burghound 4.999",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2008 - Domaine Perrot-Minot - 0,75l Chambertin Clos-de-Bèze Grand Cru 94 point Allen Meadows - Burghound 4.999",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/62294/",
 "ps": 4999.0,
@@ -6349,7 +6630,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/64876/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2013 - Domaine Perrot-Minot - 0.75l Chambertin Clos-de-Bèze Grand Cru 95 point Allen Meadows - Burghound 4.999",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2013 - Domaine Perrot-Minot - 0,75l Chambertin Clos-de-Bèze Grand Cru 95 point Allen Meadows - Burghound 4.999",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/64876/",
 "ps": 4999.0,
@@ -6363,7 +6644,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/73440/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Chambertin Clos-de-Bèze Grand Cru 97 point Jasper Morris Inside Burgundy 1",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Chambertin Clos-de-Bèze Grand Cru 97 point Jasper Morris Inside Burgundy 1",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/73440/",
 "ps": 10500.0,
@@ -6377,7 +6658,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/73555/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Domaine Perrot-Minot - 0.75l Chambertin Clos-de-Bèze Grand Cru 95 point Allen Meadows - Burghound 4.999",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Domaine Perrot-Minot - 0,75l Chambertin Clos-de-Bèze Grand Cru 95 point Allen Meadows - Burghound 4.999",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/73555/",
 "ps": 4999.0,
@@ -6391,7 +6672,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/73556/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2010 - Domaine Perrot-Minot - 0.75l Chambertin Clos-de-Bèze Grand Cru 94 point Allen Meadows - Burghound 5.999",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2010 - Domaine Perrot-Minot - 0,75l Chambertin Clos-de-Bèze Grand Cru 94 point Allen Meadows - Burghound 5.999",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/73556/",
 "ps": 5999.0,
@@ -6405,7 +6686,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/80306/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2014 - Domaine Perrot-Minot - 0.75l Chambertin Clos-de-Bèze Grand Cru 99 point La Revue du Vin de France 7.999",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2014 - Domaine Perrot-Minot - 0,75l Chambertin Clos-de-Bèze Grand Cru 99 point La Revue du Vin de France 7.999",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/80306/",
 "ps": 7999.0,
@@ -6419,7 +6700,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/85170/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2022 - Domaine Drouhin-Laroze - 0.75l Chambertin Clos-de-Bèze Grand Cru 94 point Allen Meadows - Burghound 2.9",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2022 - Domaine Drouhin-Laroze - 0,75l Chambertin Clos-de-Bèze Grand Cru 94 point Allen Meadows - Burghound 2.9",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-clos-de-beze-grand-cru/85170/",
 "ps": 2999.0,
@@ -6433,7 +6714,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-grand-cru/62293/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Domaine Perrot-Minot - 0.75l Chambertin Grand Cru 94 point Allen Meadows - Burghound 6.999,- 9.332,- pr",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Domaine Perrot-Minot - 0,75l Chambertin Grand Cru 94 point Allen Meadows - Burghound 6.999,- 9.332,- pr",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-grand-cru/62293/",
 "ps": 6999.0,
@@ -6447,7 +6728,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambertin-grand-cru/73439/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Chambertin Grand Cru 98 point Jasper Morris Inside Burgundy 10.500,- 14.00",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Chambertin Grand Cru 98 point Jasper Morris Inside Burgundy 10.500,- 14.00",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambertin-grand-cru/73439/",
 "ps": 10500.0,
@@ -6461,7 +6742,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny--375-cl-bio/88008/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine de la Pousse d'Or - 37.5cl Chambolle-Musigny - 37,5 cl. BIO 399,- 10,64 pr. cl. Medlemspris 379",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine de la Pousse d'Or - 37,5cl Chambolle-Musigny - 37,5 cl. BIO 399,- 10,64 pr. cl. Medlemspris 379",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny--375-cl-bio/88008/",
 "ps": null,
@@ -6475,7 +6756,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-bio/79852/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine de la Pousse d'Or - 0.75l Chambolle-Musigny BIO 91 point Jeb Dunnuck 799,- 1.065,33 pr. l. Medl",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine de la Pousse d'Or - 0,75l Chambolle-Musigny BIO 91 point Jeb Dunnuck 799,- 1.065,33 pr. l. Medl",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-bio/79852/",
 "ps": 799.0,
@@ -6489,7 +6770,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-la-combe-dorveau-1-cru-ultra/62308/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2010 - Domaine Perrot-Minot - 0.75l Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 93 point Allen Meadows - ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2010 - Domaine Perrot-Minot - 0,75l Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 93 point Allen Meadows - ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-la-combe-dorveau-1-cru-ultra/62308/",
 "ps": 3999.0,
@@ -6503,7 +6784,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-la-combe-dorveau-1-cru-ultra/70747/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 93 point Allen Meadows - ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 93 point Allen Meadows - ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-la-combe-dorveau-1-cru-ultra/70747/",
 "ps": 3799.0,
@@ -6517,7 +6798,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-la-combe-dorveau-1-cru-ultra/73433/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 97 point Jasper Morris In",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 97 point Jasper Morris In",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-la-combe-dorveau-1-cru-ultra/73433/",
 "ps": 3999.0,
@@ -6531,7 +6812,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-la-combe-dorveau-1-cru-ultra/77457/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 94 point Allen Meadows - ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Chambolle-Musigny La Combe d'Orveau 1. Cru Ultra 94 point Allen Meadows - ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-la-combe-dorveau-1-cru-ultra/77457/",
 "ps": 3999.0,
@@ -6545,7 +6826,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-les-amoureuses-1-cru-bio/79850/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0.75l Chambolle-Musigny Les Amoureuses 1. Cru BIO 91 point Allen Meadows - ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0,75l Chambolle-Musigny Les Amoureuses 1. Cru BIO 91 point Allen Meadows - ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-les-amoureuses-1-cru-bio/79850/",
 "ps": 2999.0,
@@ -6559,7 +6840,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-les-fuees-1-cru/70739/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l Chambolle-Musigny Les Fuées 1. Cru 2.799,- 3.732,- pr. l. Medlemspris 2.3",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l Chambolle-Musigny Les Fuées 1. Cru 2.799,- 3.732,- pr. l. Medlemspris 2.3",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-les-fuees-1-cru/70739/",
 "ps": 2799.0,
@@ -6573,7 +6854,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-les-fuees-1-cru/73443/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Chambolle-Musigny Les Fuées 1. Cru 92 point Allen Meadows - Burghound 2.49",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Chambolle-Musigny Les Fuées 1. Cru 92 point Allen Meadows - Burghound 2.49",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-les-fuees-1-cru/73443/",
 "ps": 2499.0,
@@ -6587,7 +6868,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-les-groseilles-1-cru-bio/85784/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine de la Pousse d'Or - 0.75l Chambolle-Musigny Les Groseilles 1. Cru BIO 95 point Jeb Dunnuck 1.49",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine de la Pousse d'Or - 0,75l Chambolle-Musigny Les Groseilles 1. Cru BIO 95 point Jeb Dunnuck 1.49",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-les-groseilles-1-cru-bio/85784/",
 "ps": 1499.0,
@@ -6601,7 +6882,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-les-lavrottes-1-cru--magnum-150cl/79986/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2020 - Maison Laroze de Drouhin - 1.5l Chambolle-Musigny Les Lavrottes 1. Cru - magnum 150cl 92 point Vinous b",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2020 - Maison Laroze de Drouhin - 1,5l Chambolle-Musigny Les Lavrottes 1. Cru - magnum 150cl 92 point Vinous b",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-les-lavrottes-1-cru--magnum-150cl/79986/",
 "ps": 2659.05,
@@ -6615,7 +6896,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-orveaux-des-bussieres/77459/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Chambolle-Musigny Orveaux des Bussières 91 point Allen Meadows - Burghound",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Chambolle-Musigny Orveaux des Bussières 91 point Allen Meadows - Burghound",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-orveaux-des-bussieres/77459/",
 "ps": 1699.0,
@@ -6629,7 +6910,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chambolle-musigny-orveaux-des-bussieres/80292/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Chambolle-Musigny Orveaux des Bussières 93 point Jasper Morris Inside Burg",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Chambolle-Musigny Orveaux des Bussières 93 point Jasper Morris Inside Burg",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chambolle-musigny-orveaux-des-bussieres/80292/",
 "ps": 2199.0,
@@ -6643,7 +6924,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chapelle-chambertin-grand-cru/77450/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Chapelle-Chambertin Grand Cru 93 point Allen Meadows - Burghound 4.999,- 6",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Chapelle-Chambertin Grand Cru 93 point Allen Meadows - Burghound 4.999,- 6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chapelle-chambertin-grand-cru/77450/",
 "ps": 4999.0,
@@ -6657,7 +6938,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chapelle-chambertin-grand-cru/80296/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Chapelle-Chambertin Grand Cru 96 point Jasper Morris Inside Burgundy 6.999",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Chapelle-Chambertin Grand Cru 96 point Jasper Morris Inside Burgundy 6.999",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chapelle-chambertin-grand-cru/80296/",
 "ps": 6999.0,
@@ -6671,7 +6952,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chapelle-chambertin-grand-cru/80308/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2014 - Domaine Perrot-Minot - 0.75l Chapelle-Chambertin Grand Cru 4.499,- 5.998,67 pr. l. Medlemspris 4.274,05",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2014 - Domaine Perrot-Minot - 0,75l Chapelle-Chambertin Grand Cru 4.499,- 5.998,67 pr. l. Medlemspris 4.274,05",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chapelle-chambertin-grand-cru/80308/",
 "ps": 4499.0,
@@ -6685,7 +6966,7 @@
 "loegismose|https://www.loegismose.dk/produkter/charmes-chambertin-grand-cru-vieilles-vignes/70746/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l Charmes-Chambertin Grand Cru Vieilles Vignes 93 point Allen Meadows - Burg",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l Charmes-Chambertin Grand Cru Vieilles Vignes 93 point Allen Meadows - Burg",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/charmes-chambertin-grand-cru-vieilles-vignes/70746/",
 "ps": 4499.0,
@@ -6699,7 +6980,7 @@
 "loegismose|https://www.loegismose.dk/produkter/charmes-chambertin-grand-cru/61680/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2014 - Domaine Perrot-Minot - 0.75l Charmes-Chambertin Grand Cru 93 point Robert Parker - The Wine Advocate 4.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2014 - Domaine Perrot-Minot - 0,75l Charmes-Chambertin Grand Cru 93 point Robert Parker - The Wine Advocate 4.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/charmes-chambertin-grand-cru/61680/",
 "ps": 4799.0,
@@ -6713,7 +6994,7 @@
 "loegismose|https://www.loegismose.dk/produkter/charmes-chambertin-grand-cru/77453/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Charmes-Chambertin Grand Cru 94 point Allen Meadows - Burghound 5.995,- 7.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Charmes-Chambertin Grand Cru 94 point Allen Meadows - Burghound 5.995,- 7.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/charmes-chambertin-grand-cru/77453/",
 "ps": 5995.0,
@@ -6727,7 +7008,7 @@
 "loegismose|https://www.loegismose.dk/produkter/charmes-chambertin-grand-cru/80266/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Charmes-Chambertin Grand Cru 94 point Jasper Morris Inside Burgundy 6.999,",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Charmes-Chambertin Grand Cru 94 point Jasper Morris Inside Burgundy 6.999,",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/charmes-chambertin-grand-cru/80266/",
 "ps": 6999.0,
@@ -6741,7 +7022,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chassagne-montrachet-boudriotte-1cru/80012/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Jean-Claude Ramonet - 0.75l Chassagne-Montrachet Boudriotte 1.Cru 91 point Allen Meadows - Burg",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Jean-Claude Ramonet - 0,75l Chassagne-Montrachet Boudriotte 1.Cru 91 point Allen Meadows - Burg",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chassagne-montrachet-boudriotte-1cru/80012/",
 "ps": 2999.0,
@@ -6755,7 +7036,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chassagne-montrachet-dent-de-chien-1-cru/76942/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Château de la Maltroye - 0.75l Chassagne-Montrachet Dent de Chien 1. Cru 94 point Allen Meadows - Burgh",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Château de la Maltroye - 0,75l Chassagne-Montrachet Dent de Chien 1. Cru 94 point Allen Meadows - Burgh",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chassagne-montrachet-dent-de-chien-1-cru/76942/",
 "ps": 2399.0,
@@ -6769,7 +7050,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chassagne-montrachet-dent-de-chien-1-cru/79547/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Château de la Maltroye - 0.75l Chassagne-Montrachet Dent de Chien 1. Cru 95 point Allen Meadows - Burgh",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Château de la Maltroye - 0,75l Chassagne-Montrachet Dent de Chien 1. Cru 95 point Allen Meadows - Burgh",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chassagne-montrachet-dent-de-chien-1-cru/79547/",
 "ps": 2999.0,
@@ -6783,7 +7064,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chassagne-montrachet-les-baudines-1-cru/76531/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0.75l Chassagne-Montrachet Les Baudines 1. Cru 8.999,- 11.998,67 pr. l. Medlemspris 8.54",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0,75l Chassagne-Montrachet Les Baudines 1. Cru 8.999,- 11.998,67 pr. l. Medlemspris 8.54",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chassagne-montrachet-les-baudines-1-cru/76531/",
 "ps": 8999.0,
@@ -6797,7 +7078,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chevalier-montrachet-grand-cru-bio/70862/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine de la Pousse d'Or - 0.75l Chevalier-Montrachet Grand Cru BIO 91 point Vinous by Antonio Galloni",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine de la Pousse d'Or - 0,75l Chevalier-Montrachet Grand Cru BIO 91 point Vinous by Antonio Galloni",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chevalier-montrachet-grand-cru-bio/70862/",
 "ps": 5499.0,
@@ -6811,7 +7092,7 @@
 "loegismose|https://www.loegismose.dk/produkter/chevalier-montrachet-grand-cru-bio/75399/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine de la Pousse d'Or - 0.75l Chevalier-Montrachet Grand Cru BIO 95 point Allen Meadows - Burghound",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine de la Pousse d'Or - 0,75l Chevalier-Montrachet Grand Cru BIO 95 point Allen Meadows - Burghound",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/chevalier-montrachet-grand-cru-bio/75399/",
 "ps": 5299.0,
@@ -6825,7 +7106,7 @@
 "loegismose|https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/75367/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Denis Mortet - 0.75l Clos de Vougeot Grand Cru 93 point Allen Meadows - Burghound 3.199,- 4.265",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Denis Mortet - 0,75l Clos de Vougeot Grand Cru 93 point Allen Meadows - Burghound 3.199,- 4.265",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/75367/",
 "ps": 3199.0,
@@ -6839,7 +7120,7 @@
 "loegismose|https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/79977/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Drouhin-Laroze - 0.75l Clos de Vougeot Grand Cru 94 point Vinous by Antonio Galloni 1.999,- 2.6",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Drouhin-Laroze - 0,75l Clos de Vougeot Grand Cru 94 point Vinous by Antonio Galloni 1.999,- 2.6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/79977/",
 "ps": 1999.0,
@@ -6853,7 +7134,7 @@
 "loegismose|https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/80390/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Denis Mortet - 0.75l Clos de Vougeot Grand Cru 97 point Jasper Morris Inside Burgundy 3.999,- 5",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Denis Mortet - 0,75l Clos de Vougeot Grand Cru 97 point Jasper Morris Inside Burgundy 3.999,- 5",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/80390/",
 "ps": 3999.0,
@@ -6867,7 +7148,7 @@
 "loegismose|https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/83332/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2021 - Domaine Drouhin-Laroze - 0.75l Clos de Vougeot Grand Cru 94 point Jasper Morris Inside Burgundy 1.999,-",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2021 - Domaine Drouhin-Laroze - 0,75l Clos de Vougeot Grand Cru 94 point Jasper Morris Inside Burgundy 1.999,-",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/83332/",
 "ps": 1999.0,
@@ -6881,7 +7162,7 @@
 "loegismose|https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/85491/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine Denis Mortet - 0.75l Clos de Vougeot Grand Cru 95 point Jasper Morris Inside Burgundy 4.999,- 6",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine Denis Mortet - 0,75l Clos de Vougeot Grand Cru 95 point Jasper Morris Inside Burgundy 4.999,- 6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/85491/",
 "ps": 4999.0,
@@ -6895,7 +7176,7 @@
 "loegismose|https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/87732/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Denis Mortet - 0.75l Clos de Vougeot Grand Cru 6.499,- 8.665,33 pr. l. Medlemspris 6.174,05 pr.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Denis Mortet - 0,75l Clos de Vougeot Grand Cru 6.499,- 8.665,33 pr. l. Medlemspris 6.174,05 pr.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/clos-de-vougeot-grand-cru/87732/",
 "ps": 6499.0,
@@ -6924,7 +7205,7 @@
 "loegismose|https://www.loegismose.dk/produkter/fixin/76539/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0.75l Fixin 4.999,- 6.665,33 pr. l. Medlemspris 4.749,05 pr. stk. v/6 Læg i kurven",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0,75l Fixin 4.999,- 6.665,33 pr. l. Medlemspris 4.749,05 pr. stk. v/6 Læg i kurven",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/fixin/76539/",
 "ps": 4999.0,
@@ -6938,7 +7219,7 @@
 "loegismose|https://www.loegismose.dk/produkter/gevrey-chambertin-craipillot-1-cru/85176/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2022 - Domaine Drouhin-Laroze - 0.75l Gevrey-Chambertin Craipillot 1. Cru 90 point Allen Meadows - Burghound 1",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2022 - Domaine Drouhin-Laroze - 0,75l Gevrey-Chambertin Craipillot 1. Cru 90 point Allen Meadows - Burghound 1",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/gevrey-chambertin-craipillot-1-cru/85176/",
 "ps": 1199.0,
@@ -6952,7 +7233,7 @@
 "loegismose|https://www.loegismose.dk/produkter/gevrey-chambertin-justice-des-seuvrees/73435/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Gevrey-Chambertin Justice des Seuvrées 92 point Jasper Morris Inside Burgu",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Gevrey-Chambertin Justice des Seuvrées 92 point Jasper Morris Inside Burgu",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/gevrey-chambertin-justice-des-seuvrees/73435/",
 "ps": 1399.0,
@@ -6966,7 +7247,7 @@
 "loegismose|https://www.loegismose.dk/produkter/gevrey-chambertin-lavaut-saint-jacques-1-cru/79981/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2020 - Domaine Drouhin-Laroze - 0.75l Gevrey-Chambertin Lavaut Saint-Jacques 1. Cru 93 point Vinous by Antoni",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2020 - Domaine Drouhin-Laroze - 0,75l Gevrey-Chambertin Lavaut Saint-Jacques 1. Cru 93 point Vinous by Antoni",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/gevrey-chambertin-lavaut-saint-jacques-1-cru/79981/",
 "ps": 1199.0,
@@ -6989,12 +7270,13 @@
 "before": null,
 "exp": null,
 "first": "2026-12-13",
-"since": "2026-12-13"
+"since": "2026-12-13",
+"gone": "2026-12-15"
 },
 "loegismose|https://www.loegismose.dk/produkter/gevrey-chambertin-mes-cinq-terroirs/85486/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine Denis Mortet - 0.75l Gevrey-Chambertin Mes Cinq Terroirs 93 point Jasper Morris Inside Burgundy",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine Denis Mortet - 0,75l Gevrey-Chambertin Mes Cinq Terroirs 93 point Jasper Morris Inside Burgundy",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/gevrey-chambertin-mes-cinq-terroirs/85486/",
 "ps": 999.0,
@@ -7008,7 +7290,7 @@
 "loegismose|https://www.loegismose.dk/produkter/gevrey-chambertin-mes-cinq-terroirs/87729/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Denis Mortet - 0.75l Gevrey-Chambertin Mes Cinq Terroirs 999,- 1.332,- pr. l. Medlemspris 949,0",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Denis Mortet - 0,75l Gevrey-Chambertin Mes Cinq Terroirs 999,- 1.332,- pr. l. Medlemspris 949,0",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/gevrey-chambertin-mes-cinq-terroirs/87729/",
 "ps": 999.0,
@@ -7022,7 +7304,7 @@
 "loegismose|https://www.loegismose.dk/produkter/gevrey-chambertin-oko/87739/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0.75l Gevrey-Chambertin ØKO 699,- 932,- pr. l. Medlemspris 594,15 pr. stk. v/",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0,75l Gevrey-Chambertin ØKO 699,- 932,- pr. l. Medlemspris 594,15 pr. stk. v/",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/gevrey-chambertin-oko/87739/",
 "ps": 699.0,
@@ -7036,7 +7318,7 @@
 "loegismose|https://www.loegismose.dk/produkter/gevrey-chambertin-vignes-belles-oko/87740/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0.75l Gevrey-Chambertin Vignes Belles ØKO 879,- 1.172,- pr. l. Medlemspris 74",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0,75l Gevrey-Chambertin Vignes Belles ØKO 879,- 1.172,- pr. l. Medlemspris 74",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/gevrey-chambertin-vignes-belles-oko/87740/",
 "ps": 879.0,
@@ -7050,7 +7332,7 @@
 "loegismose|https://www.loegismose.dk/produkter/griotte-chambertin-grand-cru--magnum-150cl/73442/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2018 - Domaine Perrot-Minot - 1.5l Griotte-Chambertin Grand Cru - magnum 150cl 94 point Allen Meadows - Burgho",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2018 - Domaine Perrot-Minot - 1,5l Griotte-Chambertin Grand Cru - magnum 150cl 94 point Allen Meadows - Burgho",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/griotte-chambertin-grand-cru--magnum-150cl/73442/",
 "ps": 9975.0,
@@ -7064,7 +7346,7 @@
 "loegismose|https://www.loegismose.dk/produkter/griotte-chambertin-grand-cru--magnum-150cl/77451/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Griotte-Chambertin Grand Cru - magnum 150cl 93 point Allen Meadows - Burgh",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Griotte-Chambertin Grand Cru - magnum 150cl 93 point Allen Meadows - Burgh",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/griotte-chambertin-grand-cru--magnum-150cl/77451/",
 "ps": 12500.0,
@@ -7078,7 +7360,7 @@
 "loegismose|https://www.loegismose.dk/produkter/griotte-chambertin-grand-cru--magnum-150cl/80297/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2020 - Domaine Perrot-Minot - 1.5l Griotte-Chambertin Grand Cru - magnum 150cl 95 point Jasper Morris Inside B",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2020 - Domaine Perrot-Minot - 1,5l Griotte-Chambertin Grand Cru - magnum 150cl 95 point Jasper Morris Inside B",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/griotte-chambertin-grand-cru--magnum-150cl/80297/",
 "ps": 16625.0,
@@ -7092,7 +7374,7 @@
 "loegismose|https://www.loegismose.dk/produkter/griotte-chambertin-grand-cru--magnum-150cl/80309/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2016 - Domaine Perrot-Minot - 1.5l Griotte-Chambertin Grand Cru - magnum 150cl 12.500,- 8.333,33 pr. l. Medlem",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2016 - Domaine Perrot-Minot - 1,5l Griotte-Chambertin Grand Cru - magnum 150cl 12.500,- 8.333,33 pr. l. Medlem",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/griotte-chambertin-grand-cru--magnum-150cl/80309/",
 "ps": 11875.0,
@@ -7106,7 +7388,7 @@
 "loegismose|https://www.loegismose.dk/produkter/hautes-cotes-de-beaune-blanc--oko/87283/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0.75l Hautes-Côtes-de-Beaune Blanc - ØKO 91 point Rene Langdahl - din vinv",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0,75l Hautes-Côtes-de-Beaune Blanc - ØKO 91 point Rene Langdahl - din vinv",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/hautes-cotes-de-beaune-blanc--oko/87283/",
 "ps": 499.0,
@@ -7120,7 +7402,7 @@
 "loegismose|https://www.loegismose.dk/produkter/hautes-cotes-de-beaune-rouge--oko/87277/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0.75l Hautes-Côtes-de-Beaune Rouge - ØKO 92 point Spritnyt 499,- 665,33 pr",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0,75l Hautes-Côtes-de-Beaune Rouge - ØKO 92 point Spritnyt 499,- 665,33 pr",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/hautes-cotes-de-beaune-rouge--oko/87277/",
 "ps": 499.0,
@@ -7134,7 +7416,7 @@
 "loegismose|https://www.loegismose.dk/produkter/latricieres-chambertin-grand-cru/79979/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Drouhin-Laroze - 0.75l Latricières-Chambertin Grand Cru 95 point Vinous by Antonio Galloni 1.89",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Drouhin-Laroze - 0,75l Latricières-Chambertin Grand Cru 95 point Vinous by Antonio Galloni 1.89",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/latricieres-chambertin-grand-cru/79979/",
 "ps": 1899.0,
@@ -7148,7 +7430,7 @@
 "loegismose|https://www.loegismose.dk/produkter/latricieres-chambertin-grand-cru/85172/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2022 - Domaine Drouhin-Laroze - 0.75l Latricières-Chambertin Grand Cru 93 point Allen Meadows - Burghound 2.19",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2022 - Domaine Drouhin-Laroze - 0,75l Latricières-Chambertin Grand Cru 93 point Allen Meadows - Burghound 2.19",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/latricieres-chambertin-grand-cru/85172/",
 "ps": 2199.0,
@@ -7162,7 +7444,7 @@
 "loegismose|https://www.loegismose.dk/produkter/les-musigny-grand-cru/75371/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Drouhin-Laroze - 0.75l Les Musigny Grand Cru 95 point Jasper Morris Inside Burgundy 4.999,- 6.6",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Drouhin-Laroze - 0,75l Les Musigny Grand Cru 95 point Jasper Morris Inside Burgundy 4.999,- 6.6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/les-musigny-grand-cru/75371/",
 "ps": 4999.0,
@@ -7176,7 +7458,7 @@
 "loegismose|https://www.loegismose.dk/produkter/macon-blanc-chaintre/88371/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Vignoble les Arbillons - 0.75l Mâcon Blanc Chaintré 229,- 305,33 pr. l. Medlemspris 194,65 pr. stk. v/",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Vignoble les Arbillons - 0,75l Mâcon Blanc Chaintré 229,- 305,33 pr. l. Medlemspris 194,65 pr. stk. v/",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/macon-blanc-chaintre/88371/",
 "ps": 229.0,
@@ -7190,7 +7472,7 @@
 "loegismose|https://www.loegismose.dk/produkter/macon-blanc-les-cousins-de-javernand/87366/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Château de Javernand - 0.75l Mâcon Blanc Les Cousins de Javernand 199,- 265,33 pr. l. Medlemspris 169,",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Château de Javernand - 0,75l Mâcon Blanc Les Cousins de Javernand 199,- 265,33 pr. l. Medlemspris 169,",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/macon-blanc-les-cousins-de-javernand/87366/",
 "ps": 199.0,
@@ -7204,7 +7486,7 @@
 "loegismose|https://www.loegismose.dk/produkter/macon-chaintre-les-grandes-terres-pampa/86565/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Clos Sauvage - 0.75l Mâcon-Chaintré les Grandes Terres Pampa 329,- 438,67 pr. l. Medlemspris 279,65 pr",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Clos Sauvage - 0,75l Mâcon-Chaintré les Grandes Terres Pampa 329,- 438,67 pr. l. Medlemspris 279,65 pr",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/macon-chaintre-les-grandes-terres-pampa/86565/",
 "ps": 329.0,
@@ -7218,7 +7500,7 @@
 "loegismose|https://www.loegismose.dk/produkter/macon-villages-blanc-domaine-les-chenevieres/88480/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Les Vins Georges Duboeuf - 0.75l Mâcon-Villages Blanc Domaine Les Chenevières 189,- 252,- pr. l. Medle",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Les Vins Georges Duboeuf - 0,75l Mâcon-Villages Blanc Domaine Les Chenevières 189,- 252,- pr. l. Medle",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/macon-villages-blanc-domaine-les-chenevieres/88480/",
 "ps": 189.0,
@@ -7232,7 +7514,7 @@
 "loegismose|https://www.loegismose.dk/produkter/macon-villages-cuvee-jp-oko/85597/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Château de Javernand - 0.75l Macon-Villages Cuvée JP ØKO 229,- 305,33 pr. l. Medlemspris 194,65 pr. st",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Château de Javernand - 0,75l Macon-Villages Cuvée JP ØKO 229,- 305,33 pr. l. Medlemspris 194,65 pr. st",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/macon-villages-cuvee-jp-oko/85597/",
 "ps": 229.0,
@@ -7246,7 +7528,7 @@
 "loegismose|https://www.loegismose.dk/produkter/macon-villages-selection-blanc/83900/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Les Vins Georges Duboeuf - 0.75l Mâcon-Villages Sélection Blanc 94 point Flaskehalsen 199,- 265,33 pr.",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Les Vins Georges Duboeuf - 0,75l Mâcon-Villages Sélection Blanc 94 point Flaskehalsen 199,- 265,33 pr.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/macon-villages-selection-blanc/83900/",
 "ps": 199.0,
@@ -7260,7 +7542,7 @@
 "loegismose|https://www.loegismose.dk/produkter/macon-villages-selection-blanc/87543/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Les Vins Georges Duboeuf - 0.75l Mâcon-Villages Sélection Blanc 199,- 265,33 pr. l. Medlemspris 169,15",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Les Vins Georges Duboeuf - 0,75l Mâcon-Villages Sélection Blanc 199,- 265,33 pr. l. Medlemspris 169,15",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/macon-villages-selection-blanc/87543/",
 "ps": 199.0,
@@ -7274,7 +7556,7 @@
 "loegismose|https://www.loegismose.dk/produkter/maranges-clos-roussots-1-cru-rouge--oko/87281/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0.75l Maranges Clos Roussots 1. Cru Rouge - ØKO 699,- 932,- pr. l. Medlems",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0,75l Maranges Clos Roussots 1. Cru Rouge - ØKO 699,- 932,- pr. l. Medlems",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/maranges-clos-roussots-1-cru-rouge--oko/87281/",
 "ps": 699.0,
@@ -7288,7 +7570,7 @@
 "loegismose|https://www.loegismose.dk/produkter/maranges-en-buliet-blanc--oko/87284/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0.75l Maranges En Buliet Blanc - ØKO 699,- 932,- pr. l. Medlemspris 594,15",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0,75l Maranges En Buliet Blanc - ØKO 699,- 932,- pr. l. Medlemspris 594,15",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/maranges-en-buliet-blanc--oko/87284/",
 "ps": 699.0,
@@ -7302,7 +7584,7 @@
 "loegismose|https://www.loegismose.dk/produkter/maranges-la-fussiere-1-cru-rouge--oko/87280/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0.75l Maranges La Fussière 1. Cru Rouge - ØKO 93 point Rene Langdahl - din",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0,75l Maranges La Fussière 1. Cru Rouge - ØKO 93 point Rene Langdahl - din",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/maranges-la-fussiere-1-cru-rouge--oko/87280/",
 "ps": 699.0,
@@ -7316,7 +7598,7 @@
 "loegismose|https://www.loegismose.dk/produkter/maranges-vigne-blanche-rouge--oko/87279/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0.75l Maranges Vigne Blanche Rouge - ØKO 569,- 758,67 pr. l. Medlemspris 4",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0,75l Maranges Vigne Blanche Rouge - ØKO 569,- 758,67 pr. l. Medlemspris 4",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/maranges-vigne-blanche-rouge--oko/87279/",
 "ps": 569.0,
@@ -7330,7 +7612,7 @@
 "loegismose|https://www.loegismose.dk/produkter/marsannay-blanc--oko/85573/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Thierry Mortet - 0.75l Marsannay Blanc - ØKO 459,- 612,- pr. l. Medlemspris 390,15 pr. stk. v/",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Thierry Mortet - 0,75l Marsannay Blanc - ØKO 459,- 612,- pr. l. Medlemspris 390,15 pr. stk. v/",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/marsannay-blanc--oko/85573/",
 "ps": 459.0,
@@ -7344,7 +7626,7 @@
 "loegismose|https://www.loegismose.dk/produkter/marsannay-blanc/87736/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0.75l Marsannay Blanc 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. v/6 Læg",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0,75l Marsannay Blanc 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. v/6 Læg",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/marsannay-blanc/87736/",
 "ps": 499.0,
@@ -7367,12 +7649,13 @@
 "before": null,
 "exp": null,
 "first": "2026-12-13",
-"since": "2026-12-13"
+"since": "2026-12-13",
+"gone": "2026-12-15"
 },
 "loegismose|https://www.loegismose.dk/produkter/marsannay-rouges-oko/87738/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0.75l Marsannay Rouges ØKO 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. v/",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Thierry Mortet - 0,75l Marsannay Rouges ØKO 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. v/",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/marsannay-rouges-oko/87738/",
 "ps": 499.0,
@@ -7386,7 +7669,7 @@
 "loegismose|https://www.loegismose.dk/produkter/mazoyeres-chambertin-grand-cru/70745/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l Mazoyères-Chambertin Grand Cru 96 point Jasper Morris Inside Burgundy 4.49",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l Mazoyères-Chambertin Grand Cru 96 point Jasper Morris Inside Burgundy 4.49",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/mazoyeres-chambertin-grand-cru/70745/",
 "ps": 4499.0,
@@ -7400,7 +7683,7 @@
 "loegismose|https://www.loegismose.dk/produkter/mazoyeres-chambertin-grand-cru/77452/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Mazoyères-Chambertin Grand Cru 93 point Allen Meadows - Burghound 4.999,- ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Mazoyères-Chambertin Grand Cru 93 point Allen Meadows - Burghound 4.999,- ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/mazoyeres-chambertin-grand-cru/77452/",
 "ps": 4999.0,
@@ -7414,7 +7697,7 @@
 "loegismose|https://www.loegismose.dk/produkter/mazoyeres-chambertin-grand-cru/80261/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Mazoyères-Chambertin Grand Cru 97 point Jasper Morris Inside Burgundy 6.99",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Mazoyères-Chambertin Grand Cru 97 point Jasper Morris Inside Burgundy 6.99",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/mazoyeres-chambertin-grand-cru/80261/",
 "ps": 6999.0,
@@ -7428,7 +7711,7 @@
 "loegismose|https://www.loegismose.dk/produkter/mazoyeres-chambertin-grand-cru/80304/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2016 - Domaine Perrot-Minot - 0.75l Mazoyères-Chambertin Grand Cru 96 point Jasper Morris Inside Burgundy 4.79",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2016 - Domaine Perrot-Minot - 0,75l Mazoyères-Chambertin Grand Cru 96 point Jasper Morris Inside Burgundy 4.79",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/mazoyeres-chambertin-grand-cru/80304/",
 "ps": 4799.0,
@@ -7442,7 +7725,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault--magnum-150cl-oko/87410/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2024 - Domaine Michelot - 1.5l Meursault - Magnum 150cl ØKO 90 point Jasper Morris Inside Burgundy 1.899,- 1.2",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2024 - Domaine Michelot - 1,5l Meursault - Magnum 150cl ØKO 90 point Jasper Morris Inside Burgundy 1.899,- 1.2",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault--magnum-150cl-oko/87410/",
 "ps": 1804.05,
@@ -7456,7 +7739,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-375cl-oko/87409/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0.375l Meursault 37,5cl ØKO 539,- 1.437,33 pr. l. Medlemspris 458,15 pr. stk. v/6 L",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0,375l Meursault 37,5cl ØKO 539,- 1.437,33 pr. l. Medlemspris 458,15 pr. stk. v/6 L",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-375cl-oko/87409/",
 "ps": 539.0,
@@ -7470,7 +7753,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-blagny-1-cru/76529/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0.75l Meursault Blagny 1. Cru 7.999,- 10.665,33 pr. l. Medlemspris 7.599,05 pr. stk. v/6",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0,75l Meursault Blagny 1. Cru 7.999,- 10.665,33 pr. l. Medlemspris 7.599,05 pr. stk. v/6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-blagny-1-cru/76529/",
 "ps": 7999.0,
@@ -7484,7 +7767,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-charmes-1-cru-oko/85564/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine Michelot - 0.75l Meursault Charmes 1. Cru ØKO 94 point Jasper Morris Inside Burgundy 1.399,- 1.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine Michelot - 0,75l Meursault Charmes 1. Cru ØKO 94 point Jasper Morris Inside Burgundy 1.399,- 1.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-charmes-1-cru-oko/85564/",
 "ps": 1399.0,
@@ -7498,7 +7781,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-charmes-1-cru-oko/87415/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Michelot - 0.75l Meursault Charmes 1. Cru ØKO 92 point Jasper Morris Inside Burgundy 1.399,- 1.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Michelot - 0,75l Meursault Charmes 1. Cru ØKO 92 point Jasper Morris Inside Burgundy 1.399,- 1.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-charmes-1-cru-oko/87415/",
 "ps": 1399.0,
@@ -7512,7 +7795,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-clos-saint-felix-monopole-oko/87412/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0.75l Meursault Clos Saint Félix Monopole ØKO 91 point Jasper Morris Inside Burgund",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0,75l Meursault Clos Saint Félix Monopole ØKO 91 point Jasper Morris Inside Burgund",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-clos-saint-felix-monopole-oko/87412/",
 "ps": 999.0,
@@ -7526,7 +7809,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-db-magnum-300cl-oko/87411/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2024 - Domaine Michelot - 3.0l Meursault DB Magnum 300cl ØKO 90 point Jasper Morris Inside Burgundy 3.999,- 1.",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2024 - Domaine Michelot - 3,0l Meursault DB Magnum 300cl ØKO 90 point Jasper Morris Inside Burgundy 3.999,- 1.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-db-magnum-300cl-oko/87411/",
 "ps": 3799.05,
@@ -7540,7 +7823,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-genevrieres-1-cru-oko/87416/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Michelot - 0.75l Meursault Genevrières 1. Cru ØKO 93 point Jasper Morris Inside Burgundy 1.599,",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine Michelot - 0,75l Meursault Genevrières 1. Cru ØKO 93 point Jasper Morris Inside Burgundy 1.599,",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-genevrieres-1-cru-oko/87416/",
 "ps": 1599.0,
@@ -7554,7 +7837,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-oko/87408/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0.75l Meursault ØKO 90 point Jasper Morris Inside Burgundy 849,- 1.132,- pr. l. Med",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0,75l Meursault ØKO 90 point Jasper Morris Inside Burgundy 849,- 1.132,- pr. l. Med",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-oko/87408/",
 "ps": 849.0,
@@ -7568,7 +7851,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-perrieres-1-cru/76526/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0.75l Meursault Perrieres 1. Cru 7.999,- 10.665,33 pr. l. Medlemspris 7.599,05 pr. stk. ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0,75l Meursault Perrieres 1. Cru 7.999,- 10.665,33 pr. l. Medlemspris 7.599,05 pr. stk. ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-perrieres-1-cru/76526/",
 "ps": 7999.0,
@@ -7582,7 +7865,7 @@
 "loegismose|https://www.loegismose.dk/produkter/meursault-sous-la-velle-375cl-oko/85569/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Michelot - 0.375l Meursault Sous La Velle 37,5cl ØKO 539,- 1.437,33 pr. l. Medlemspris 458,15 ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Michelot - 0,375l Meursault Sous La Velle 37,5cl ØKO 539,- 1.437,33 pr. l. Medlemspris 458,15 ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/meursault-sous-la-velle-375cl-oko/85569/",
 "ps": 539.0,
@@ -7596,7 +7879,7 @@
 "loegismose|https://www.loegismose.dk/produkter/monthelie-blanc-la-combe-danay/88269/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Dujardin - 0.75l Monthelie Blanc La Combe Danay 549,- 732,- pr. l. Medlemspris 466,65 pr. stk.",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Dujardin - 0,75l Monthelie Blanc La Combe Danay 549,- 732,- pr. l. Medlemspris 466,65 pr. stk.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/monthelie-blanc-la-combe-danay/88269/",
 "ps": 549.0,
@@ -7610,7 +7893,7 @@
 "loegismose|https://www.loegismose.dk/produkter/monthelie-les-duresses-cuvee-lebelin/74413/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2019 - Domaine de Hospice de Beaune - 0.75l Monthélie Les Duresses Cuvée Lebelin 1.099,- 1.465,33 pr. l. Medl",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2019 - Domaine de Hospice de Beaune - 0,75l Monthélie Les Duresses Cuvée Lebelin 1.099,- 1.465,33 pr. l. Medl",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/monthelie-les-duresses-cuvee-lebelin/74413/",
 "ps": 1099.0,
@@ -7624,7 +7907,7 @@
 "loegismose|https://www.loegismose.dk/produkter/monthelie-rouge-les-champs-fulliot-1-cru/85406/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Dujardin - 0.75l Monthelie Rouge Les Champs Fulliot 1. Cru 91 point Jasper Morris Inside Burgu",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Dujardin - 0,75l Monthelie Rouge Les Champs Fulliot 1. Cru 91 point Jasper Morris Inside Burgu",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/monthelie-rouge-les-champs-fulliot-1-cru/85406/",
 "ps": 799.0,
@@ -7638,7 +7921,7 @@
 "loegismose|https://www.loegismose.dk/produkter/monthelie-rouge-les-trois-climats/88270/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dujardin - 0.75l Monthelie Rouge \"Les Trois Climats\" 579,- 772,- pr. l. Medlemspris 492,15 pr.",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Dujardin - 0,75l Monthelie Rouge \"Les Trois Climats\" 579,- 772,- pr. l. Medlemspris 492,15 pr.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/monthelie-rouge-les-trois-climats/88270/",
 "ps": 579.0,
@@ -7652,7 +7935,7 @@
 "loegismose|https://www.loegismose.dk/produkter/monthelie-rouge/85404/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Dujardin - 0.75l Monthelie Rouge 88 point Jasper Morris Inside Burgundy 499,- 665,33 pr. l. Me",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Dujardin - 0,75l Monthelie Rouge 88 point Jasper Morris Inside Burgundy 499,- 665,33 pr. l. Me",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/monthelie-rouge/85404/",
 "ps": 499.0,
@@ -7666,7 +7949,7 @@
 "loegismose|https://www.loegismose.dk/produkter/monthelie-rouge/88268/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Dujardin - 0.75l Monthelie Rouge 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. v/6 Læg i kur",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Dujardin - 0,75l Monthelie Rouge 499,- 665,33 pr. l. Medlemspris 424,15 pr. stk. v/6 Læg i kur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/monthelie-rouge/88268/",
 "ps": 499.0,
@@ -7680,7 +7963,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis%C2%A0en-la-rue-de-vergy/73436/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis En la Rue de Vergy 92 point Jasper Morris Inside Burgun",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis En la Rue de Vergy 92 point Jasper Morris Inside Burgun",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis%C2%A0en-la-rue-de-vergy/73436/",
 "ps": 1399.0,
@@ -7694,7 +7977,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis-en-la-rue-de-vergy/70750/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis En la Rue de Vergy 90 point Allen Meadows - Burghound 1.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis En la Rue de Vergy 90 point Allen Meadows - Burghound 1.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis-en-la-rue-de-vergy/70750/",
 "ps": 1599.0,
@@ -7708,7 +7991,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis-en-la-rue-de-vergy/77464/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis En la Rue de Vergy 92 point Jasper Morris Inside Burgund",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis En la Rue de Vergy 92 point Jasper Morris Inside Burgund",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis-en-la-rue-de-vergy/77464/",
 "ps": 1499.0,
@@ -7722,7 +8005,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis-en-la-rue-de-vergy/80291/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis En la Rue de Vergy 93 point Jasper Morris Inside Burgund",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis En la Rue de Vergy 93 point Jasper Morris Inside Burgund",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis-en-la-rue-de-vergy/80291/",
 "ps": 1999.0,
@@ -7736,7 +8019,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/70748/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis La Riotte 1. Cru 91 point Allen Meadows - Burghound 1.99",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis La Riotte 1. Cru 91 point Allen Meadows - Burghound 1.99",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/70748/",
 "ps": 1999.0,
@@ -7750,7 +8033,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/73434/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis La Riotte 1. Cru 94 point Jasper Morris Inside Burgundy",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis La Riotte 1. Cru 94 point Jasper Morris Inside Burgundy",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/73434/",
 "ps": 1999.0,
@@ -7764,7 +8047,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/77458/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis La Riotte 1. Cru 92 point Allen Meadows - Burghound 1.99",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis La Riotte 1. Cru 92 point Allen Meadows - Burghound 1.99",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/77458/",
 "ps": 1999.0,
@@ -7778,7 +8061,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/80287/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis La Riotte 1. Cru 94 point Jasper Morris Inside Burgundy ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis La Riotte 1. Cru 94 point Jasper Morris Inside Burgundy ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/80287/",
 "ps": 2799.0,
@@ -7792,7 +8075,7 @@
 "loegismose|https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/80305/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2015 - Domaine Perrot-Minot - 0.75l Morey-Saint-Denis La Riotte 1. Cru 92 point Vinous by Antonio Galloni 2.19",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2015 - Domaine Perrot-Minot - 0,75l Morey-Saint-Denis La Riotte 1. Cru 92 point Vinous by Antonio Galloni 2.19",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/morey-saint-denis-la-riotte-1-cru/80305/",
 "ps": 2199.0,
@@ -7806,7 +8089,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges%C2%A0la-richemone-1-cru-ultra/61687/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2014 - Domaine Perrot-Minot - 0.75l Nuits-Saint-Georges La Richemone 1. Cru Ultra 90 point Robert Parker - The",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2014 - Domaine Perrot-Minot - 0,75l Nuits-Saint-Georges La Richemone 1. Cru Ultra 90 point Robert Parker - The",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges%C2%A0la-richemone-1-cru-ultra/61687/",
 "ps": 3999.0,
@@ -7820,7 +8103,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges%C2%A0la-richemone-1-cru-ultra/77455/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Nuits-Saint-Georges La Richemone 1. Cru Ultra 94 point Allen Meadows - Bur",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Nuits-Saint-Georges La Richemone 1. Cru Ultra 94 point Allen Meadows - Bur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges%C2%A0la-richemone-1-cru-ultra/77455/",
 "ps": 3999.0,
@@ -7834,7 +8117,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges-la-richemone-1-cru-ultra/62315/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2007 - Domaine Perrot-Minot - 0.75l Nuits-Saint-Georges La Richemone 1. Cru Ultra 92 point Allen Meadows - Bur",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2007 - Domaine Perrot-Minot - 0,75l Nuits-Saint-Georges La Richemone 1. Cru Ultra 92 point Allen Meadows - Bur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges-la-richemone-1-cru-ultra/62315/",
 "ps": 2999.0,
@@ -7848,7 +8131,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges-la-richemone-1-cru-ultra/80299/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Nuits-Saint-Georges La Richemone 1. Cru Ultra 98 point Jasper Morris Insid",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Nuits-Saint-Georges La Richemone 1. Cru Ultra 98 point Jasper Morris Insid",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges-la-richemone-1-cru-ultra/80299/",
 "ps": 6999.0,
@@ -7862,7 +8145,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges-les-murgers-des-cras/70742/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l Nuits-Saint-Georges Les Murgers Des Cras 92 point Vinous by Antonio Gallon",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l Nuits-Saint-Georges Les Murgers Des Cras 92 point Vinous by Antonio Gallon",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges-les-murgers-des-cras/70742/",
 "ps": 1499.0,
@@ -7876,7 +8159,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges-les-murgers-des-cras/73446/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Nuits-Saint-Georges Les Murgers Des Cras 96 point Jasper Morris Inside Bur",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Nuits-Saint-Georges Les Murgers Des Cras 96 point Jasper Morris Inside Bur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges-les-murgers-des-cras/73446/",
 "ps": 1399.0,
@@ -7890,7 +8173,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges-les-murgers-des-cras/80301/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Nuits-Saint-Georges Les Murgers Des Cras 91 point Jasper Morris Inside Bur",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Nuits-Saint-Georges Les Murgers Des Cras 91 point Jasper Morris Inside Bur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges-les-murgers-des-cras/80301/",
 "ps": 2199.0,
@@ -7904,7 +8187,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges-les-murges-des-cras-vieilles-vignes/68650/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2016 - Domaine Perrot-Minot - 0.75l Nuits-Saint-Georges Les Murges Des Cras Vieilles Vignes 91 point Allen Mea",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2016 - Domaine Perrot-Minot - 0,75l Nuits-Saint-Georges Les Murges Des Cras Vieilles Vignes 91 point Allen Mea",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges-les-murges-des-cras-vieilles-vignes/68650/",
 "ps": 1999.0,
@@ -7918,7 +8201,7 @@
 "loegismose|https://www.loegismose.dk/produkter/nuits-saint-georges/79241/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2013 - Maison Leroy - 0.75l Nuits-Saint-Georges 9.699,- 12.932,- pr. l. Medlemspris 9.214,05 pr. stk. v/6 Læg ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2013 - Maison Leroy - 0,75l Nuits-Saint-Georges 9.699,- 12.932,- pr. l. Medlemspris 9.214,05 pr. stk. v/6 Læg ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/nuits-saint-georges/79241/",
 "ps": 9699.0,
@@ -7932,7 +8215,7 @@
 "loegismose|https://www.loegismose.dk/produkter/petit-chablis-oko/87978/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Domaine Dominique Gruhier - 0.75l Petit Chablis ØKO 279,- 372,- pr. l. Medlemspris 237,15 pr. stk. v/6",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Domaine Dominique Gruhier - 0,75l Petit Chablis ØKO 279,- 372,- pr. l. Medlemspris 237,15 pr. stk. v/6",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/petit-chablis-oko/87978/",
 "ps": 279.0,
@@ -7946,7 +8229,7 @@
 "loegismose|https://www.loegismose.dk/produkter/petit-chablis/87383/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Bardet & Fils - 0.75l Petit Chablis 249,- 332,- pr. l. Medlemspris 211,65 pr. stk. v/6 Læg i k",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Bardet & Fils - 0,75l Petit Chablis 249,- 332,- pr. l. Medlemspris 211,65 pr. stk. v/6 Læg i k",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/petit-chablis/87383/",
 "ps": 249.0,
@@ -7960,7 +8243,7 @@
 "loegismose|https://www.loegismose.dk/produkter/pommard-1-cru/76534/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0.75l Pommard 1. Cru 6.299,- 8.398,67 pr. l. Medlemspris 5.984,05 pr. stk. v/6 Læg i kur",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0,75l Pommard 1. Cru 6.299,- 8.398,67 pr. l. Medlemspris 5.984,05 pr. stk. v/6 Læg i kur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/pommard-1-cru/76534/",
 "ps": 6299.0,
@@ -7974,7 +8257,7 @@
 "loegismose|https://www.loegismose.dk/produkter/pommard-1-cru/79242/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2003 - Maison Leroy - 0.75l Pommard 1. Cru 7.999,- 10.665,33 pr. l. Medlemspris 7.599,05 pr. stk. v/6 Læg i ku",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2003 - Maison Leroy - 0,75l Pommard 1. Cru 7.999,- 10.665,33 pr. l. Medlemspris 7.599,05 pr. stk. v/6 Læg i ku",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/pommard-1-cru/79242/",
 "ps": 7999.0,
@@ -7988,7 +8271,7 @@
 "loegismose|https://www.loegismose.dk/produkter/pommard-les-jarollieres-1-cru-bio/79848/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0.75l Pommard Les Jarollières 1. Cru BIO 91 point Allen Meadows - Burghound",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0,75l Pommard Les Jarollières 1. Cru BIO 91 point Allen Meadows - Burghound",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/pommard-les-jarollieres-1-cru-bio/79848/",
 "ps": 959.0,
@@ -8002,7 +8285,7 @@
 "loegismose|https://www.loegismose.dk/produkter/pommard-les-jarollieres-1-cru-bio/85781/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine de la Pousse d'Or - 0.75l Pommard Les Jarollières 1. Cru BIO 93 point James Suckling 999,- 1.33",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2024 - Domaine de la Pousse d'Or - 0,75l Pommard Les Jarollières 1. Cru BIO 93 point James Suckling 999,- 1.33",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/pommard-les-jarollieres-1-cru-bio/85781/",
 "ps": 999.0,
@@ -8016,7 +8299,7 @@
 "loegismose|https://www.loegismose.dk/produkter/pouilly-fuisse-eldorado-en-paradis/86568/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Clos Sauvage - 0.75l Pouilly-Fuissé Eldorado en Paradis 17 point Jancis Robinson 499,- 665,33 pr. l. M",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Clos Sauvage - 0,75l Pouilly-Fuissé Eldorado en Paradis 17 point Jancis Robinson 499,- 665,33 pr. l. M",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/pouilly-fuisse-eldorado-en-paradis/86568/",
 "ps": 499.0,
@@ -8030,7 +8313,7 @@
 "loegismose|https://www.loegismose.dk/produkter/pouilly-fuisse/88372/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Vignoble les Arbillons - 0.75l Pouilly-Fuissé 349,- 465,33 pr. l. Medlemspris 296,65 pr. stk. v/6 Læg ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2025 - Vignoble les Arbillons - 0,75l Pouilly-Fuissé 349,- 465,33 pr. l. Medlemspris 296,65 pr. stk. v/6 Læg ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/pouilly-fuisse/88372/",
 "ps": 349.0,
@@ -8044,7 +8327,7 @@
 "loegismose|https://www.loegismose.dk/produkter/puligny-montrachet-le-cailleret-1-cru-magnum-bio/86012/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2023 - Domaine de la Pousse d'Or - 1.5l Puligny-Montrachet Le Cailleret 1. Cru Magnum BIO 92 point Allen Meado",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2023 - Domaine de la Pousse d'Or - 1,5l Puligny-Montrachet Le Cailleret 1. Cru Magnum BIO 92 point Allen Meado",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/puligny-montrachet-le-cailleret-1-cru-magnum-bio/86012/",
 "ps": 2849.05,
@@ -8058,7 +8341,7 @@
 "loegismose|https://www.loegismose.dk/produkter/puligny-montrachet-les-combettes-1-cru/74127/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Leflaive - 0.75l Puligny-Montrachet Les Combettes 1. Cru 96 point Vinous by Antonio Galloni 6.9",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Leflaive - 0,75l Puligny-Montrachet Les Combettes 1. Cru 96 point Vinous by Antonio Galloni 6.9",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/puligny-montrachet-les-combettes-1-cru/74127/",
 "ps": 6999.0,
@@ -8072,7 +8355,7 @@
 "loegismose|https://www.loegismose.dk/produkter/puligny-montrachet-les-pucelles-1-cru/74126/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Leflaive - 0.75l Puligny-Montrachet Les Pucelles 1. Cru 96 point Jasper Morris Inside Burgundy ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Leflaive - 0,75l Puligny-Montrachet Les Pucelles 1. Cru 96 point Jasper Morris Inside Burgundy ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/puligny-montrachet-les-pucelles-1-cru/74126/",
 "ps": 8999.0,
@@ -8086,7 +8369,7 @@
 "loegismose|https://www.loegismose.dk/produkter/puligny-montrachet-oko/87414/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0.75l Puligny-Montrachet ØKO 89 point Jasper Morris Inside Burgundy 1.099,- 1.465,3",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0,75l Puligny-Montrachet ØKO 89 point Jasper Morris Inside Burgundy 1.099,- 1.465,3",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/puligny-montrachet-oko/87414/",
 "ps": 1099.0,
@@ -8100,7 +8383,7 @@
 "loegismose|https://www.loegismose.dk/produkter/saint-romain-sous-roche-blanc/85723/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Nicolas - 0.75l Saint-Romain Sous Roche Blanc 459,- 612,- pr. l. Medlemspris 390,15 pr. stk. v",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Nicolas - 0,75l Saint-Romain Sous Roche Blanc 459,- 612,- pr. l. Medlemspris 390,15 pr. stk. v",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/saint-romain-sous-roche-blanc/85723/",
 "ps": 459.0,
@@ -8114,7 +8397,7 @@
 "loegismose|https://www.loegismose.dk/produkter/saint-veran-canopee--oko/87453/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Clos Sauvage - 0.75l Saint-Véran Canopée - ØKO 399,- 532,- pr. l. Medlemspris 339,15 pr. stk. v/6 Læg ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Clos Sauvage - 0,75l Saint-Véran Canopée - ØKO 399,- 532,- pr. l. Medlemspris 339,15 pr. stk. v/6 Læg ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/saint-veran-canopee--oko/87453/",
 "ps": 399.0,
@@ -8128,7 +8411,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-blanc/85664/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Maison Jessiaume - 0.75l Santenay Blanc 89 point Jasper Morris Inside Burgundy 499,- 665,33 pr. l. Med",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Maison Jessiaume - 0,75l Santenay Blanc 89 point Jasper Morris Inside Burgundy 499,- 665,33 pr. l. Med",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-blanc/85664/",
 "ps": 499.0,
@@ -8142,7 +8425,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-grand-clos-rousseau-1-cru/85725/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Nicolas - 0.75l Santenay Grand Clos Rousseau 1. Cru 629,- 838,67 pr. l. Medlemspris 534,65 pr.",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Nicolas - 0,75l Santenay Grand Clos Rousseau 1. Cru 629,- 838,67 pr. l. Medlemspris 534,65 pr.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-grand-clos-rousseau-1-cru/85725/",
 "ps": 629.0,
@@ -8156,7 +8439,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-gravieres-blanc-1-cru-oko/85566/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Michelot - 0.75l Santenay Gravières Blanc 1. Cru ØKO 92 point Jasper Morris Inside Burgundy 76",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Michelot - 0,75l Santenay Gravières Blanc 1. Cru ØKO 92 point Jasper Morris Inside Burgundy 76",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-gravieres-blanc-1-cru-oko/85566/",
 "ps": 769.0,
@@ -8170,7 +8453,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-gravieres-blanc-1-cru-oko/87418/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0.75l Santenay Gravières Blanc 1. Cru ØKO 769,- 1.025,33 pr. l. Medlemspris 653,65 ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0,75l Santenay Gravières Blanc 1. Cru ØKO 769,- 1.025,33 pr. l. Medlemspris 653,65 ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-gravieres-blanc-1-cru-oko/87418/",
 "ps": 769.0,
@@ -8184,7 +8467,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-la-comme-1-cru/85568/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Michelot - 0.75l Santenay La Comme 1. Cru 669,- 892,- pr. l. Medlemspris 568,65 pr. stk. v/6 L",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Michelot - 0,75l Santenay La Comme 1. Cru 669,- 892,- pr. l. Medlemspris 568,65 pr. stk. v/6 L",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-la-comme-1-cru/85568/",
 "ps": 669.0,
@@ -8198,7 +8481,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-la-comme-1-cru/87419/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0.75l Santenay La Comme 1. Cru 679,- 905,33 pr. l. Medlemspris 577,15 pr. stk. v/6 ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2024 - Domaine Michelot - 0,75l Santenay La Comme 1. Cru 679,- 905,33 pr. l. Medlemspris 577,15 pr. stk. v/6 ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-la-comme-1-cru/87419/",
 "ps": 679.0,
@@ -8212,7 +8495,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-375cl-oko/87368/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0.375l Santenay Les Gravières 1. Cru Blanc 37,5cl. ØKO 92 point Jasper Morris Insi",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0,375l Santenay Les Gravières 1. Cru Blanc 37,5cl. ØKO 92 point Jasper Morris Insi",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-375cl-oko/87368/",
 "ps": 429.0,
@@ -8226,7 +8509,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-jeroboam-3-ltr-oko/86431/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2023 - Domaine Jessiaume - 3.0l Santenay Les Gravières 1. Cru Blanc Jeroboam 3 ltr. ØKO 92 point Jasper Morris",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2023 - Domaine Jessiaume - 3,0l Santenay Les Gravières 1. Cru Blanc Jeroboam 3 ltr. ØKO 92 point Jasper Morris",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-jeroboam-3-ltr-oko/86431/",
 "ps": 3419.05,
@@ -8240,7 +8523,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-magnum-150cl-oko/86427/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/1 stk. 2023 - Domaine Jessiaume - 1.5l Santenay Les Gravières 1. Cru Blanc Magnum 150cl. ØKO 92 point Jasper Morris ",
+"name": "Medlemsrabat Spar 15% v/1 stk. 2023 - Domaine Jessiaume - 1,5l Santenay Les Gravières 1. Cru Blanc Magnum 150cl. ØKO 92 point Jasper Morris ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-magnum-150cl-oko/86427/",
 "ps": 1104.15,
@@ -8254,7 +8537,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-magnum-150cl-oko/87356/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/1 stk. 2024 - Domaine Jessiaume - 1.5l Santenay Les Gravières 1. Cru Blanc Magnum 150cl. ØKO 90 point Jasper Morris ",
+"name": "Medlemsrabat Spar 15% v/1 stk. 2024 - Domaine Jessiaume - 1,5l Santenay Les Gravières 1. Cru Blanc Magnum 150cl. ØKO 90 point Jasper Morris ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-magnum-150cl-oko/87356/",
 "ps": 1274.15,
@@ -8268,7 +8551,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-mathusalem-6-ltr-oko/88376/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2023 - Domaine Jessiaume - 6.0l Santenay Les Gravières 1. Cru Blanc Mathusalem 6 ltr. ØKO 7.699,- 1.283,17 pr.",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2023 - Domaine Jessiaume - 6,0l Santenay Les Gravières 1. Cru Blanc Mathusalem 6 ltr. ØKO 7.699,- 1.283,17 pr.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-mathusalem-6-ltr-oko/88376/",
 "ps": 7314.05,
@@ -8282,7 +8565,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-oko/88382/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0.75l Santenay Les Gravières 1. Cru Blanc ØKO 699,- 932,- pr. l. Medlemspris 594,1",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0,75l Santenay Les Gravières 1. Cru Blanc ØKO 699,- 932,- pr. l. Medlemspris 594,1",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-blanc-oko/88382/",
 "ps": 699.0,
@@ -8296,7 +8579,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-rouge-375cl-oko/87370/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0.375l Santenay Les Gravières 1. Cru Rouge 37,5cl. ØKO 92 point Jasper Morris Insi",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0,375l Santenay Les Gravières 1. Cru Rouge 37,5cl. ØKO 92 point Jasper Morris Insi",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-rouge-375cl-oko/87370/",
 "ps": 339.0,
@@ -8310,7 +8593,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-rouge-jeroboam-3-ltr-oko/86432/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2023 - Domaine Jessiaume - 3.0l Santenay Les Gravières 1. Cru Rouge Jeroboam 3 ltr. ØKO 94 point Decanter Maga",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2023 - Domaine Jessiaume - 3,0l Santenay Les Gravières 1. Cru Rouge Jeroboam 3 ltr. ØKO 94 point Decanter Maga",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-rouge-jeroboam-3-ltr-oko/86432/",
 "ps": 3039.05,
@@ -8324,7 +8607,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-rouge-magnum-150cl-oko/86429/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/1 stk. 2023 - Domaine Jessiaume - 1.5l Santenay Les Gravières 1. Cru Rouge Magnum 150cl. ØKO 92 point Jasper Morris ",
+"name": "Medlemsrabat Spar 15% v/1 stk. 2023 - Domaine Jessiaume - 1,5l Santenay Les Gravières 1. Cru Rouge Magnum 150cl. ØKO 92 point Jasper Morris ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-rouge-magnum-150cl-oko/86429/",
 "ps": 934.15,
@@ -8338,7 +8621,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-rouge-oko/85161/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Jessiaume - 0.75l Santenay Les Gravières 1. Cru Rouge ØKO 94 point Decanter Magazine 579,- 772",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Domaine Jessiaume - 0,75l Santenay Les Gravières 1. Cru Rouge ØKO 94 point Decanter Magazine 579,- 772",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-les-gravieres-1-cru-rouge-oko/85161/",
 "ps": 579.0,
@@ -8352,7 +8635,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-saint-jean-de-narosse-blanc--oko/87285/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0.75l Santenay Saint-Jean de Narosse Blanc - ØKO 699,- 932,- pr. l. Medlem",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine des Rouges-Queues - 0,75l Santenay Saint-Jean de Narosse Blanc - ØKO 699,- 932,- pr. l. Medlem",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-saint-jean-de-narosse-blanc--oko/87285/",
 "ps": 699.0,
@@ -8366,7 +8649,7 @@
 "loegismose|https://www.loegismose.dk/produkter/santenay-vieilles-vignes-rouge/86464/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0.75l Santenay Vieilles Vignes Rouge 89 point Jasper Morris Inside Burgundy 439,- ",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Domaine Jessiaume - 0,75l Santenay Vieilles Vignes Rouge 89 point Jasper Morris Inside Burgundy 439,- ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/santenay-vieilles-vignes-rouge/86464/",
 "ps": 439.0,
@@ -8380,7 +8663,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-1-cru-cuvee-general-muteau--magnum-150cl/74412/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/1 stk. 2019 - Domaine de Hospice de Beaune - 1.5l Volnay 1. Cru Cuvée Général Muteau - magnum 150cl 2.799,- 1.866,- p",
+"name": "Medlemsrabat Spar 5% v/1 stk. 2019 - Domaine de Hospice de Beaune - 1,5l Volnay 1. Cru Cuvée Général Muteau - magnum 150cl 2.799,- 1.866,- p",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-1-cru-cuvee-general-muteau--magnum-150cl/74412/",
 "ps": 2659.05,
@@ -8394,7 +8677,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-1-cru-cuvee-general-muteau/74411/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. 2019 - Domaine de Hospice de Beaune - 0.75l Volnay 1. Cru Cuvée Général Muteau 1.499,- 1.998,67 pr. l. Medlem",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2019 - Domaine de Hospice de Beaune - 0,75l Volnay 1. Cru Cuvée Général Muteau 1.499,- 1.998,67 pr. l. Medlem",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-1-cru-cuvee-general-muteau/74411/",
 "ps": 1499.0,
@@ -8408,7 +8691,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1-cru-amphore-bio/79842/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine de la Pousse d'Or - 0.75l Volnay Clos de la Bousse d'Or 1. Cru Amphore BIO 92 point Jasper Morr",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine de la Pousse d'Or - 0,75l Volnay Clos de la Bousse d'Or 1. Cru Amphore BIO 92 point Jasper Morr",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1-cru-amphore-bio/79842/",
 "ps": 1099.0,
@@ -8422,7 +8705,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1-cru-amphore-bio/79844/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0.75l Volnay Clos de la Bousse d'Or 1. Cru Amphore BIO 91 point Allen Meado",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0,75l Volnay Clos de la Bousse d'Or 1. Cru Amphore BIO 91 point Allen Meado",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1-cru-amphore-bio/79844/",
 "ps": 1099.0,
@@ -8436,7 +8719,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1-cru-bio/79839/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine de la Pousse d'Or - 0.75l Volnay Clos de la Bousse d'Or 1. Cru BIO 91 point Jyllands-Posten 999",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine de la Pousse d'Or - 0,75l Volnay Clos de la Bousse d'Or 1. Cru BIO 91 point Jyllands-Posten 999",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1-cru-bio/79839/",
 "ps": 999.0,
@@ -8450,7 +8733,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1-cru-bio/79843/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0.75l Volnay Clos de la Bousse d'Or 1. Cru BIO 92 point Allen Meadows - Bur",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0,75l Volnay Clos de la Bousse d'Or 1. Cru BIO 92 point Allen Meadows - Bur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1-cru-bio/79843/",
 "ps": 999.0,
@@ -8464,7 +8747,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1er-cru-bio/85792/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine de la Pousse d'Or - 0.75l Volnay Clos de la Bousse d'Or 1er Cru BIO 93 point Jeb Dunnuck 1.199,",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2023 - Domaine de la Pousse d'Or - 0,75l Volnay Clos de la Bousse d'Or 1er Cru BIO 93 point Jeb Dunnuck 1.199,",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-de-la-bousse-dor-1er-cru-bio/85792/",
 "ps": 1199.0,
@@ -8478,7 +8761,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-amphore-bio/76411/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine de la Pousse d'Or - 0.75l Volnay Clos des 60 Ouvrées 1. Cru Amphore BIO 92 point Jasper Morris ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine de la Pousse d'Or - 0,75l Volnay Clos des 60 Ouvrées 1. Cru Amphore BIO 92 point Jasper Morris ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-amphore-bio/76411/",
 "ps": 1099.0,
@@ -8492,7 +8775,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-amphore-bio/76412/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine de la Pousse d'Or - 0.75l Volnay Clos des 60 Ouvrées 1. Cru Amphore BIO 94 point Jasper Morris ",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine de la Pousse d'Or - 0,75l Volnay Clos des 60 Ouvrées 1. Cru Amphore BIO 94 point Jasper Morris ",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-amphore-bio/76412/",
 "ps": 1099.0,
@@ -8506,7 +8789,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-amphore-bio/79846/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0.75l Volnay Clos des 60 Ouvrées 1. Cru Amphore BIO 1.099,- 1.465,33 pr. l.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0,75l Volnay Clos des 60 Ouvrées 1. Cru Amphore BIO 1.099,- 1.465,33 pr. l.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-amphore-bio/79846/",
 "ps": 1099.0,
@@ -8520,7 +8803,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-bio/75390/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine de la Pousse d'Or - 0.75l Volnay Clos des 60 Ouvrées 1. Cru BIO 91 point Allen Meadows - Burgho",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine de la Pousse d'Or - 0,75l Volnay Clos des 60 Ouvrées 1. Cru BIO 91 point Allen Meadows - Burgho",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-bio/75390/",
 "ps": 999.0,
@@ -8534,7 +8817,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-bio/79845/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0.75l Volnay Clos des 60 Ouvrées 1. Cru BIO 90 point Allen Meadows - Burgho",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0,75l Volnay Clos des 60 Ouvrées 1. Cru BIO 90 point Allen Meadows - Burgho",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-clos-des-60-ouvrees-1-cru-bio/79845/",
 "ps": 1099.0,
@@ -8548,7 +8831,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay-les-caillerets-1-cru-amphore-bio/79847/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0.75l Volnay Les Caillerets 1. Cru Amphore BIO 91 point Allen Meadows - Bur",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine de la Pousse d'Or - 0,75l Volnay Les Caillerets 1. Cru Amphore BIO 91 point Allen Meadows - Bur",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay-les-caillerets-1-cru-amphore-bio/79847/",
 "ps": 959.0,
@@ -8562,7 +8845,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay/76537/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0.75l Volnay 6.299,- 8.398,67 pr. l. Medlemspris 5.984,05 pr. stk. v/6 Læg i kurven",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2009 - Maison Leroy - 0,75l Volnay 6.299,- 8.398,67 pr. l. Medlemspris 5.984,05 pr. stk. v/6 Læg i kurven",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay/76537/",
 "ps": 6299.0,
@@ -8576,7 +8859,7 @@
 "loegismose|https://www.loegismose.dk/produkter/volnay/79240/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2003 - Maison Leroy - 0.75l Volnay 9.299,- 12.398,67 pr. l. Medlemspris 8.834,05 pr. stk. v/6 Læg i kurven",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2003 - Maison Leroy - 0,75l Volnay 9.299,- 12.398,67 pr. l. Medlemspris 8.834,05 pr. stk. v/6 Læg i kurven",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/volnay/79240/",
 "ps": 9299.0,
@@ -8590,7 +8873,7 @@
 "loegismose|https://www.loegismose.dk/produkter/vosne-romanee-les-champs-perdrix/73448/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0.75l Vosne-Romanée Les Champs Perdrix 95 point Jasper Morris Inside Burgundy 1.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2018 - Domaine Perrot-Minot - 0,75l Vosne-Romanée Les Champs Perdrix 95 point Jasper Morris Inside Burgundy 1.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/vosne-romanee-les-champs-perdrix/73448/",
 "ps": 1799.0,
@@ -8604,7 +8887,7 @@
 "loegismose|https://www.loegismose.dk/produkter/vosne-romanee-les-champs-perdrix/77461/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0.75l Vosne-Romanée Les Champs Perdrix 91 point Allen Meadows - Burghound 1.899,",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2019 - Domaine Perrot-Minot - 0,75l Vosne-Romanée Les Champs Perdrix 91 point Allen Meadows - Burghound 1.899,",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/vosne-romanee-les-champs-perdrix/77461/",
 "ps": 1899.0,
@@ -8618,7 +8901,7 @@
 "loegismose|https://www.loegismose.dk/produkter/vosne-romanee-les-champs-perdrix/80302/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Vosne-Romanée Les Champs Perdrix 93 point Jasper Morris Inside Burgundy 2.",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Vosne-Romanée Les Champs Perdrix 93 point Jasper Morris Inside Burgundy 2.",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/vosne-romanee-les-champs-perdrix/80302/",
 "ps": 2999.0,
@@ -8632,7 +8915,7 @@
 "loegismose|https://www.loegismose.dk/produkter/vosne-romanee-ormes-des-chalandins-vielles-vignes/70744/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0.75l Vosne-Romanée Ormes des Chalandins Vielles Vignes 91 point Jasper Morris I",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2017 - Domaine Perrot-Minot - 0,75l Vosne-Romanée Ormes des Chalandins Vielles Vignes 91 point Jasper Morris I",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/vosne-romanee-ormes-des-chalandins-vielles-vignes/70744/",
 "ps": 1999.0,
@@ -8646,7 +8929,7 @@
 "loegismose|https://www.loegismose.dk/produkter/vosne-romanee-ormes-des-chalandins-vielles-vignes/80303/": {
 "shop": "loegismose",
 "src": "loegismose_bourgogne.json",
-"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0.75l Vosne-Romanée Ormes des Chalandins Vielles Vignes 89 point Jasper Morris I",
+"name": "Medlemsrabat Spar 5% v/6 stk. 2020 - Domaine Perrot-Minot - 0,75l Vosne-Romanée Ormes des Chalandins Vielles Vignes 89 point Jasper Morris I",
 "group": "bourgogne",
 "url": "https://www.loegismose.dk/produkter/vosne-romanee-ormes-des-chalandins-vielles-vignes/80303/",
 "ps": 2199.0,
@@ -8656,6 +8939,34 @@
 "exp": null,
 "first": "2026-12-13",
 "since": "2026-12-13"
+},
+"philipson|https://philipsonwine.com/produkter/2016-barolo-terlo-vigna-costa-grimaldi-luigi-einaudi": {
+"shop": "philipson",
+"src": "philipson_piemonte.json",
+"name": "SPAR 53% VEGANSK PODERI LUIGI EINAUDI 2016 Barolo Terlo Vigna Costa Grimaldi Luigi Einaudi Italien Piemonte Rødvin Luigi Einaudi Barolo Terl",
+"group": "nebbiolo",
+"url": "https://philipsonwine.com/produkter/2016-barolo-terlo-vigna-costa-grimaldi-luigi-einaudi",
+"ps": null,
+"p6": 279.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
+},
+"philipson|https://philipsonwine.com/produkter/2017-barolo-bussia-luigi-einaudi": {
+"shop": "philipson",
+"src": "philipson_piemonte.json",
+"name": "SPAR 50% VEGANSK PODERI LUIGI EINAUDI 2017 Barolo Bussia Luigi Einaudi Italien Piemonte Rødvin Barolo ”Bussia” fra historiske Luigi Einaudi ",
+"group": "nebbiolo",
+"url": "https://philipsonwine.com/produkter/2017-barolo-bussia-luigi-einaudi",
+"ps": null,
+"p6": 299.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
 },
 "philipson|https://philipsonwine.com/produkter/2017-barolo-castello-arnaldo-rivera": {
 "shop": "philipson",
@@ -8767,7 +9078,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-15"
 },
 "philipson|https://philipsonwine.com/produkter/2019-barolo-undicicomuni-arnaldo-rivera": {
 "shop": "philipson",
@@ -8870,16 +9182,16 @@
 "philipson|https://philipsonwine.com/produkter/2020-barbaresco-luigi-einaudi": {
 "shop": "philipson",
 "src": "philipson_piemonte.json",
-"name": "PODERI LUIGI EINAUDI 2020 Barbaresco Luigi Einaudi Italien Piemonte Rødvin Luigi Einaudi Barbaresco er indbegrebet af elegance og finesse fr",
+"name": "SPAR 43% PODERI LUIGI EINAUDI 2020 Barbaresco Luigi Einaudi Italien Piemonte Rødvin Luigi Einaudi Barbaresco er indbegrebet af elegance og f",
 "group": "nebbiolo",
 "url": "https://philipsonwine.com/produkter/2020-barbaresco-luigi-einaudi",
 "ps": null,
-"p6": 290.0,
+"p6": 199.95,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-15"
 },
 "philipson|https://philipsonwine.com/produkter/2020-chablis-la-chablisienne-by-la-chablisienne": {
 "shop": "philipson",
@@ -9010,16 +9322,16 @@
 "philipson|https://philipsonwine.com/produkter/2021-barolo-ludo-luigi-einaudi": {
 "shop": "philipson",
 "src": "philipson_piemonte.json",
-"name": "VEGANSK PODERI LUIGI EINAUDI 2021 Barolo Ludo Luigi Einaudi Italien Piemonte Rødvin Slotsaftappet Barolo \"Ludo\" fra historiske og familieeje",
+"name": "SPAR 49% VEGANSK PODERI LUIGI EINAUDI 2021 Barolo Ludo Luigi Einaudi Italien Piemonte Rødvin Slotsaftappet Barolo \"Ludo\" fra historiske og f",
 "group": "nebbiolo",
 "url": "https://philipsonwine.com/produkter/2021-barolo-ludo-luigi-einaudi",
 "ps": null,
-"p6": 290.0,
+"p6": 179.95,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-15"
 },
 "philipson|https://philipsonwine.com/produkter/2021-bourgogne-pinot-noir-loree-des-vignes": {
 "shop": "philipson",
@@ -9369,7 +9681,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-15"
 },
 "philipson|https://philipsonwine.com/produkter/2023-barbera-piemonte-doc-gioso": {
 "shop": "philipson",
@@ -9678,7 +9991,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-12",
-"since": "2026-12-12"
+"since": "2026-12-12",
+"gone": "2026-12-15"
 },
 "philipson|https://philipsonwine.com/produkter/2024-en-barbi-chardonnay-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
@@ -16596,7 +16910,7 @@
 "theis|https://www.theis-vine.dk/products/chassagne-montrachet-blanc-domaine-michel-niellon": {
 "shop": "theis",
 "src": "theis_bourgogne.json",
-"name": "Hvidvin Chassagne-Montrachet Blanc 2024 Domaine Michel Niellon 90 p. Vinous Pris v. 1 stk. 819,95 kr 3 stk. 719,95 kr Spar 300,-",
+"name": "Hvidvin Chassagne-Montrachet Blanc 2024 Domaine Michel Niellon 90 p. Vinous Pris v. 1 stk. 719,95 kr Spar 100,-",
 "group": "bourgogne",
 "url": "https://www.theis-vine.dk/products/chassagne-montrachet-blanc-domaine-michel-niellon",
 "ps": 719.95,
@@ -18595,6 +18909,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"theis|https://www.theis-vine.dk/products/roero-rosso-riserva-renesio-malvira": {
+"shop": "theis",
+"src": "theis_piemonte.json",
+"name": "Rødvin Roero Rosso Riserva Renesio 2010 Malvira 92 p. Falstaff 91 p. Vinous Pris v. 1 stk. 529,95 kr 6 stk. 479,95 kr Spar 300,-",
+"group": "nebbiolo",
+"url": "https://www.theis-vine.dk/products/roero-rosso-riserva-renesio-malvira",
+"ps": 529.95,
+"p6": 479.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-15",
+"since": "2026-12-15"
 },
 "theis|https://www.theis-vine.dk/products/roero-rosso-superiore-vigna-mombeltramo-malvira": {
 "shop": "theis",
@@ -27438,7 +27766,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-15"
 },
 "uhrskov|https://www.uhrskov-vine.dk/le-radici-2022-barolo-docg-revello": {
 "shop": "uhrskov",
