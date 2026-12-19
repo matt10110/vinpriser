@@ -604,7 +604,7 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 13",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 12",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
@@ -731,7 +731,7 @@
 "jyskvin|https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Bourgogne Blanc Selection 2024 P ET M. JACQUESON, FRANKRIG 239,00 DKK v/3 stk. 269,00 DKK v/1 stk. Tilbud Denne pris udløber om: 10 dage 17 ",
+"name": "Bourgogne Blanc Selection 2024 P ET M. JACQUESON, FRANKRIG 239,00 DKK v/3 stk. 269,00 DKK v/1 stk. Tilbud Denne pris udløber om: 9 dage 17 t",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136",
 "ps": 239.0,
@@ -1097,7 +1097,7 @@
 "jyskvin|https://www.jyskvin.dk/chablis-1er-cru-vaillons-vieilles-vignes-2023-1634536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Chablis 1er Cru, Vaillons Vieilles Vign… DOMAINE JULES BILLAUD, FRANKRIG 539,00 DKK v/1 stk. 665,00 DKK Tilbud Denne pris udløber om: 13 dag",
+"name": "Chablis 1er Cru, Vaillons Vieilles Vign… DOMAINE JULES BILLAUD, FRANKRIG 539,00 DKK v/1 stk. 665,00 DKK Tilbud Denne pris udløber om: 12 dag",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/chablis-1er-cru-vaillons-vieilles-vignes-2023-1634536",
 "ps": 539.0,
@@ -1520,7 +1520,7 @@
 "jyskvin|https://www.jyskvin.dk/cobrana-2023-3196436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "96+ point Robert Parker’s Wine Adv... 96 point Vinous Cobrana 2023 VERONICA ORTEGA, SPANIEN 355,00 DKK v/3 stk. 395,00 DKK v/1 stk.",
+"name": "96+ point Robert Parker’s Wine Adv... Ugens Bedste Vin Din Vin Guide Cobrana 2023 VERONICA ORTEGA, SPANIEN 355,00 DKK v/3 stk. 395,00 DKK v/",
 "group": "galicien_bierzo",
 "url": "https://www.jyskvin.dk/cobrana-2023-3196436",
 "ps": 355.0,
@@ -1604,7 +1604,7 @@
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 13 dage 17 timer ",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 12 dage 17 timer ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
@@ -1731,7 +1731,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin 1er Cru Les Champeaux… DOMAINE TORTOCHOT, FRANKRIG 775,00 DKK v/1 stk. 1.055,00 DKK Tilbud Denne pris udløber om: 13 dage ",
+"name": "Gevrey Chambertin 1er Cru Les Champeaux… DOMAINE TORTOCHOT, FRANKRIG 775,00 DKK v/1 stk. 1.055,00 DKK Tilbud Denne pris udløber om: 12 dage ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936",
 "ps": 775.0,
@@ -1815,7 +1815,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 13 dage",
+"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 12 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736",
 "ps": 425.0,
@@ -2863,7 +2863,7 @@
 "jyskvin|https://www.jyskvin.dk/nuits-saint-georges-les-charmois-cuvee-du-fils-2023-1596736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Nuits Saint Georges, Les Charmois Cuvée… LUDOVIC MARTIN, FRANKRIG 450,00 DKK v/1 stk. 630,00 DKK Tilbud Denne pris udløber om: 13 dage 17 ti",
+"name": "Nuits Saint Georges, Les Charmois Cuvée… LUDOVIC MARTIN, FRANKRIG 450,00 DKK v/1 stk. 630,00 DKK Tilbud Denne pris udløber om: 12 dage 17 ti",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/nuits-saint-georges-les-charmois-cuvee-du-fils-2023-1596736",
 "ps": 450.0,
@@ -3173,7 +3173,7 @@
 "jyskvin|https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Pouilly-Fuissé Vieilles Vignes 2023 DOMAINE SEBASTIEN GIROUX, FRANKRIG 229,00 DKK v/1 stk. 299,00 DKK Tilbud Denne pris udløber om: 13 dage ",
+"name": "Pouilly-Fuissé Vieilles Vignes 2023 DOMAINE SEBASTIEN GIROUX, FRANKRIG 229,00 DKK v/1 stk. 299,00 DKK Tilbud Denne pris udløber om: 12 dage ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436",
 "ps": 229.0,
@@ -4301,7 +4301,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay 1er Cru Beaurepaire 2022 DOMAINE SORINE, FRANKRIG 295,00 DKK v/1 stk. 410,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 ",
+"name": "Santenay 1er Cru Beaurepaire 2022 DOMAINE SORINE, FRANKRIG 295,00 DKK v/1 stk. 410,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536",
 "ps": 295.0,
@@ -4372,7 +4372,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 13 d",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 12 d",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
@@ -4386,7 +4386,7 @@
 "jyskvin|https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1623036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Savigny-Les-Beaune, Vieilles Vignes 2024 BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/1 stk. 329,00 DKK Tilbud Denne pris udløber om: 13 dage 17 t",
+"name": "Savigny-Les-Beaune, Vieilles Vignes 2024 BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/1 stk. 329,00 DKK Tilbud Denne pris udløber om: 12 dage 17 t",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1623036",
 "ps": 259.0,
@@ -5140,6 +5140,21 @@
 "since": "2026-11-24",
 "gone": "2026-12-05"
 },
+"laudrup|https://laudrup.dk/products/louis-latour-hautes-cotes-de-beaune-rouge": {
+"shop": "laudrup",
+"src": "laudrup.json",
+"name": "EKSTRA NEDSAT EKSTRA NEDSAT Frankrig | Bourgogne | Pinot Noir 2023 Louis Latour Hautes-Côtes de Beaune Rouge Fra 198,00 kr. Spar 50% ved køb",
+"group": "bourgogne",
+"url": "https://laudrup.dk/products/louis-latour-hautes-cotes-de-beaune-rouge",
+"ps": null,
+"p6": 198.0,
+"p12": null,
+"before": 396.0,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19",
+"flag": 198.0
+},
 "laudrup|https://laudrup.dk/products/louis-latour-rully-blanc": {
 "shop": "laudrup",
 "src": "laudrup.json",
@@ -5201,7 +5216,7 @@
 "laudrup|https://laudrup.dk/products/nicolas-rossignol-savigny-les-beaune": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Pinot Noir 2023 Nicolas Rossignol Savigny-lés-Beaune 419,00 kr. 699,00 kr.",
+"name": "UDSOLGT UDSOLGT Frankrig | Bourgogne | Pinot Noir 2023 Nicolas Rossignol Savigny-lés-Beaune 419,00 kr. 699,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/nicolas-rossignol-savigny-les-beaune",
 "ps": 419.0,
@@ -5287,7 +5302,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-saint-aubin-blanc-en-vesvau-magnum": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "UDSOLGT UDSOLGT Frankrig | Bourgogne | Chardonnay 2023 Philippe le Hardi Saint-Aubin 'En Vesvau' Magnum 717,00 kr. 1.195,00 kr. 4,1 Vivino",
+"name": "SPAR 40% SPAR 40% Frankrig | Bourgogne | Chardonnay 2023 Philippe le Hardi Saint-Aubin 'En Vesvau' Magnum 717,00 kr. 1.195,00 kr. 4,1 Vivino",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-saint-aubin-blanc-en-vesvau-magnum",
 "ps": 717.0,
@@ -8955,7 +8970,7 @@
 "philipson|https://philipsonwine.com/produkter/2016-barolo-terlo-vigna-costa-grimaldi-luigi-einaudi": {
 "shop": "philipson",
 "src": "philipson_piemonte.json",
-"name": "SPAR 53% SKARP PRIS VEGANSK PODERI LUIGI EINAUDI 2016 Barolo Terlo Vigna Costa Grimaldi Luigi Einaudi Italien Piemonte Rødvin Luigi Einaudi ",
+"name": "SPAR 53% VEGANSK PODERI LUIGI EINAUDI 2016 Barolo Terlo Vigna Costa Grimaldi Luigi Einaudi Italien Piemonte Rødvin Luigi Einaudi Barolo Terl",
 "group": "nebbiolo",
 "url": "https://philipsonwine.com/produkter/2016-barolo-terlo-vigna-costa-grimaldi-luigi-einaudi",
 "ps": null,
@@ -9022,7 +9037,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-19"
 },
 "philipson|https://philipsonwine.com/produkter/2018-grand-curoulet-chardonnay-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
@@ -9502,6 +9518,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"philipson|https://philipsonwine.com/produkter/2022-bourgogne-pinot-noir-fut-de-chene-cave-daze": {
+"shop": "philipson",
+"src": "philipson_bourgogne.json",
+"name": "SPAR 47% CAVE D'AZÉ 2022 Bourgogne Pinot Noir Fût de Chêne Cave d'Azé Frankrig Bourgogne Rødvin Fût de Chéne Pinot Noir er lavet på over 30 ",
+"group": "bourgogne",
+"url": "https://philipsonwine.com/produkter/2022-bourgogne-pinot-noir-fut-de-chene-cave-daze",
+"ps": null,
+"p6": 99.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
+},
 "philipson|https://philipsonwine.com/produkter/2022-chardonnay-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
 "src": "philipson_jura.json",
@@ -9964,7 +9994,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-17"
+"since": "2026-12-17",
+"gone": "2026-12-19"
 },
 "philipson|https://philipsonwine.com/produkter/2024-barbera-piemonte-cantina-terre-del-barolo": {
 "shop": "philipson",
@@ -10021,7 +10052,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-12",
-"since": "2026-12-18"
+"since": "2026-12-18",
+"gone": "2026-12-19"
 },
 "philipson|https://philipsonwine.com/produkter/2024-en-barbi-chardonnay-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
@@ -10161,8 +10193,7 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11",
-"gone": "2026-12-16"
+"since": "2026-12-19"
 },
 "philipson|https://philipsonwine.com/produkter/2024-langhe-nebbiolo-tra-produttori": {
 "shop": "philipson",
@@ -10178,19 +10209,33 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"philipson|https://philipsonwine.com/produkter/2024-langhe-nebbiolo-trediberri": {
+"shop": "philipson",
+"src": "philipson_piemonte.json",
+"name": "TREDIBERRI 2024 Langhe Nebbiolo Trediberri Italien Piemonte Rødvin Energisk Langhe med en duft af rød frugt, blomster og tranebær. Letdrikke",
+"group": "nebbiolo",
+"url": "https://philipsonwine.com/produkter/2024-langhe-nebbiolo-trediberri",
+"ps": null,
+"p6": 190.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
+},
 "philipson|https://philipsonwine.com/produkter/2024-macon-village-chardonnay-blasons-de-bourgogne": {
 "shop": "philipson",
 "src": "philipson_bourgogne.json",
-"name": "VIGNERONS ASSOCIÉS 2024 Mâcon-Village Chardonnay Blasons de Bourgogne Frankrig Bourgogne Hvidvin Denne Mâcon-Villages Chardonnay kommer fra ",
+"name": "SPAR 52% VIGNERONS ASSOCIÉS 2024 Mâcon-Village Chardonnay Blasons de Bourgogne Frankrig Bourgogne Hvidvin Denne Mâcon-Villages Chardonnay ko",
 "group": "bourgogne",
 "url": "https://philipsonwine.com/produkter/2024-macon-village-chardonnay-blasons-de-bourgogne",
 "ps": null,
-"p6": 119.95,
+"p6": 69.95,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-19"
 },
 "philipson|https://philipsonwine.com/produkter/2024-macon-villages-pierre-andre": {
 "shop": "philipson",
@@ -10430,7 +10475,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-19"
 },
 "philipson|https://philipsonwine.com/produkter/2025-bourgogne-chardonnay-les-genevrieres-domaine-frederic-esmonin": {
 "shop": "philipson",
@@ -10599,6 +10645,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/2025-pundericher-kabinett-mosel-clemens-busch": {
+"shop": "philipson",
+"src": "philipson_tyskland.json",
+"name": "WEINGUT CLEMENS BUSCH 2025 Pündericher Kabinett Mosel Clemens Busch Tyskland Mosel Hvidvin Frisk Riesling Kabinett fra forskellige parceller",
+"group": "riesling_de",
+"url": "https://philipsonwine.com/produkter/2025-pundericher-kabinett-mosel-clemens-busch",
+"ps": null,
+"p6": 179.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
 },
 "philipson|https://philipsonwine.com/produkter/2025-riesling-pfalz-dr-burklin-wolf": {
 "shop": "philipson",
@@ -11540,6 +11600,20 @@
 "exp": "2027-01-06",
 "first": "2026-11-24",
 "since": "2026-12-01"
+},
+"supervin|chateau-vitallis-pouilly-fuisse-1er-cru-les-perrieres-2025": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Château Vitallis Pouilly-Fuissé 1er Cru \"Les Perrières\" 2025",
+"group": "bourgogne",
+"url": "https://www.supervin.dk/chateau-vitallis-pouilly-fuisse-1er-cru-les-perrieres-2025",
+"ps": 509.95,
+"p6": 259.95,
+"p12": null,
+"before": 509.95,
+"exp": "2026-12-31",
+"first": "2026-12-19",
+"since": "2026-12-19"
 },
 "supervin|chateau-vitallis-pouilly-fuisse-1er-cru-pouilly-2025": {
 "shop": "supervin",
@@ -13147,6 +13221,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"supervin|feudo-maccari-animalucente-2024": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Animalucente Etna Bianco DOC 2024",
+"group": "etna",
+"url": "https://www.supervin.dk/feudo-maccari-animalucente-2024",
+"ps": 249.95,
+"p6": 149.95,
+"p12": null,
+"before": 249.95,
+"exp": "2026-12-26",
+"first": "2026-12-19",
+"since": "2026-12-19"
+},
 "supervin|giodo-nerello-mascalese-alberelli-di-giodo-2020": {
 "shop": "supervin",
 "src": "supervin.json",
@@ -13727,7 +13815,8 @@
 "before": 1869.7,
 "exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-19"
 },
 "supervin|jc-guyaux-batard-montrachet-grand-cru-2020": {
 "shop": "supervin",
@@ -14308,7 +14397,8 @@
 "before": 699.95,
 "exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-12-17"
+"since": "2026-12-17",
+"gone": "2026-12-19"
 },
 "supervin|meursault-les-chevalieres-2022": {
 "shop": "supervin",
@@ -15015,7 +15105,8 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-12-18",
-"flag": 169.95
+"flag": 169.95,
+"gone": "2026-12-19"
 },
 "supervin|prosper-maufoux-gevrey-chambertin-2022": {
 "shop": "supervin",
@@ -16595,6 +16686,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"theis|https://www.theis-vine.dk/products/barolo-le-rocche-bruno-giacosa": {
+"shop": "theis",
+"src": "theis_piemonte.json",
+"name": "Rødvin Barolo Le Rocche 2022 Bruno Giacosa Ikonisk Barolo med dyb frugt, florale noter og mineralsk kompleksitet fra Le Rocche. Pris v. 1 st",
+"group": "nebbiolo",
+"url": "https://www.theis-vine.dk/products/barolo-le-rocche-bruno-giacosa",
+"ps": 3679.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
+},
 "theis|https://www.theis-vine.dk/products/barolo-mauro-molino": {
 "shop": "theis",
 "src": "theis_piemonte.json",
@@ -17958,6 +18063,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"theis|https://www.theis-vine.dk/products/meursault-meursault-victor-blachet": {
+"shop": "theis",
+"src": "theis_bourgogne.json",
+"name": "Hvidvin Meursault Meursault 2024 Victor Blachet Klassisk og velsmagende hvid Bourgogne fra Meursault. Pris v. 1 stk. 709,95 kr 3 stk. 619,95",
+"group": "bourgogne",
+"url": "https://www.theis-vine.dk/products/meursault-meursault-victor-blachet",
+"ps": 619.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
+},
 "theis|https://www.theis-vine.dk/products/meursault-meursault-victor-blanchet": {
 "shop": "theis",
 "src": "theis_bourgogne.json",
@@ -17970,7 +18089,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-19"
 },
 "theis|https://www.theis-vine.dk/products/moncerbal-bierzo-alvaro-palacios": {
 "shop": "theis",
@@ -18857,6 +18977,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"theis|https://www.theis-vine.dk/products/riesling-auslese-mosel-auslese-wehlener-sonnenuhr-halvflaske-joh-jos-prum": {
+"shop": "theis",
+"src": "theis_tysk_hvid.json",
+"name": "Hvidvin Riesling Auslese Mosel Auslese Wehlener Sonnenuhr halvflaske 2006 Joh. Jos. Prüm Moden Auslese med stenfrugt, citrus og mineralsk fr",
+"group": "riesling_de",
+"url": "https://www.theis-vine.dk/products/riesling-auslese-mosel-auslese-wehlener-sonnenuhr-halvflaske-joh-jos-prum",
+"ps": 629.95,
+"p6": 549.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
+},
 "theis|https://www.theis-vine.dk/products/riesling-auslese-mosel-auslese-wehlener-sonnenuhr-joh-jos-prum": {
 "shop": "theis",
 "src": "theis_tysk_hvid.json",
@@ -19235,6 +19369,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"theis|https://www.theis-vine.dk/products/santenay-rouge-1-cru-beauregard-domaine-borgeot": {
+"shop": "theis",
+"src": "theis_bourgogne.json",
+"name": "Rødvin Santenay Rouge 1. Cru Beauregard 2023 Domaine Borgeot Santenay Premier Cru fra marken ved møllen. Pris v. 1 stk. 499,95 kr",
+"group": "bourgogne",
+"url": "https://www.theis-vine.dk/products/santenay-rouge-1-cru-beauregard-domaine-borgeot",
+"ps": 499.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
+},
 "theis|https://www.theis-vine.dk/products/sashimi-rheinhessen-riesling-dry-schmitt-sohne": {
 "shop": "theis",
 "src": "theis_tysk_hvid.json",
@@ -19276,6 +19424,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"theis|https://www.theis-vine.dk/products/savigny-les-beaune-rouge-1-cru-les-serpentieres-domaine-michel-mallard": {
+"shop": "theis",
+"src": "theis_bourgogne.json",
+"name": "Rødvin Savigny-lès-Beaune Rouge 1. Cru Les Serpentières 2020 Domaine Michel Mallard 93 p. Decanter Pris v. 1 stk. 619,95 kr 6 stk. 539,95 kr",
+"group": "bourgogne",
+"url": "https://www.theis-vine.dk/products/savigny-les-beaune-rouge-1-cru-les-serpentieres-domaine-michel-mallard",
+"ps": 619.95,
+"p6": 539.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
 },
 "theis|https://www.theis-vine.dk/products/sous-le-chateau-saint-romain-blanc-domaine-alain-gras": {
 "shop": "theis",
@@ -19500,6 +19662,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"theis|https://www.theis-vine.dk/products/vina-mein-blanco-magnum-vina-mein": {
+"shop": "theis",
+"src": "theis_spansk.json",
+"name": "Hvidvin Viña Mein Blanco Magnum 2023 Viña Meín Stor, frisk Ribeiro-hvidvin i magnum med mineralitet og silkeblød kompleksitet. Pris v. 1 stk",
+"group": "galicien_bierzo",
+"url": "https://www.theis-vine.dk/products/vina-mein-blanco-magnum-vina-mein",
+"ps": 569.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
 },
 "theis|https://www.theis-vine.dk/products/volnay-1-cru-clos-des-chenes-domaine-francois-gaunoux": {
 "shop": "theis",
@@ -23405,6 +23581,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/chablis-1-cru-les-forets-domaine-jean-collet-2024": {
+"shop": "uhrskov",
+"src": "uhrskov_hvid.json",
+"name": "Domaine Jean Collet Chablis 1. Cru 2024 Les Forêts, Domaine Jean Collet ",
+"group": "bourgogne",
+"url": "https://www.uhrskov-vine.dk/chablis-1-cru-les-forets-domaine-jean-collet-2024",
+"ps": 359.0,
+"p6": 299.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-19",
+"since": "2026-12-19"
 },
 "uhrskov|https://www.uhrskov-vine.dk/chablis-1er-cru-2022-butteaux-domaine-brocard": {
 "shop": "uhrskov",
