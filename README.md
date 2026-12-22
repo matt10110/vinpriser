@@ -13,11 +13,14 @@ Claude-opgave læser `candidates.json` hver morgen og skriver kun, når der er e
 | Etna | 250 kr. |
 | Jura | 250 kr. |
 | Bierzo/Galicien (Mencía, Godello m.fl.) | 250 kr. |
+| Loire, Beaujolais og Alsace (kun kandidater anbefalet af René Langdahl) | 250 kr. |
 
 Kilder: Supervins vine på tilbud, Jysk Vins `/vintilbud` (druefiltre), Uhrskovs Bourgogne (rød/hvid),
 Nebbiolo, tysk hvidvin og outlet, Laudrups tilbudsliste, Theis Vins tilbudsliste og kategorierne Bourgogne,
 Piemonte, tysk hvidvin og Spanien (alle sider), Philipson Wines tilbud, Bourgogne, Piemonte, Tyskland og Jura
 (kun første side: robots.txt spærrer sidenummeret) og Løgismoses Bourgogne (sidens egen "Vis flere"-knap).
+Vinova hentes som hele sortimentet på én side, Bichel kun som udvalgte producentsider (`BICHEL_PRODUCERS`).
+Viser en af dem et bot-tjek, springes butikken over den dag; tjekket forsøges ikke omgået.
 Adresser, som butikkens robots.txt spærrer, hentes ikke.
 
 Nye butikker giver først prisfald efter 14 dages historik og først `billigst_dk` efter 7 dage.

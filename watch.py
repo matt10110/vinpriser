@@ -27,6 +27,23 @@ GROUPS = {
     "etna": {"navn": "Etna", "loft": 250},
     "jura": {"navn": "Jura", "loft": 250},
     "galicien_bierzo": {"navn": "Bierzo/Galicien", "loft": 250},
+    "loire": {"navn": "Loire", "loft": 250},
+    "beaujolais": {"navn": "Beaujolais", "loft": 250},
+    "alsace": {"navn": "Alsace", "loft": 250},
+}
+# Grupper, hvor en vin kun bliver kandidat, når René Langdahl har anbefalet vinen eller producenten.
+# Prishistorikken føres for alle vine i grupperne.
+KUN_ANBEFALEDE = {"loire", "beaujolais", "alsace"}
+# Langdahls franske favoritliste (dec. 2026) for de overvågede grupper; regulære udtryk på norm()-tekst.
+LANGDAHL = {
+    "bourgogne": ["piuze", "jules billaud", "lavantureux", "arlaud", "rossignol.?trapet", "gerard mugneret",
+                  "lorenzon", "dureuil.?janthial", "cellier aux moines", "guffens", "verget", "saumaize.?michelin",
+                  "littaud", "domaine des croix", "jean.?marc vincent", "charles boigelot"],
+    "jura": ["cellier (?:st|saint).{0,2}benoit", "benjamin benoit", "oxymore", "canons de jean"],
+    "loire": ["luneau.?papin", "huchet", "pepiere", "plaisance", "roches neuves", "boudignon", "francois cotat",
+              "agisson", "vacheron", "amirault", "clos naudin", "taille aux loups"],
+    "beaujolais": ["bouland", "grand.?cour", "anne.?sophie dubois"],
+    "alsace": ["barmes.?buecher", "kreydenweiss", "schoffit"],
 }
 HIST_MIN_DAYS = 14      # så mange dages egen historik før et prisfald tæller
 NEW_AFTER_DAYS = 7      # nye vine tæller først, når butikken har været overvåget så længe
@@ -64,6 +81,13 @@ BURG_WORDS = [
     "maranges", "irancy", "saint-bris", "montrachet", "musigny", "chambertin", "bonnes-mares",
     "coteaux bourguignons",
 ]
+# Matches som hele ord (se _word), så fx "gloire" ikke bliver til Loire.
+LOIRE_WORDS = ["loire", "sancerre", "pouilly[- ]fume", "menetou[- ]salon", "reuilly", "vouvray", "montlouis",
+               "chinon", "bourgueil", "saumur", "anjou", "savennieres", "muscadet", "touraine", "cheverny",
+               "coteaux du layon"]
+BEAUJ_WORDS = ["beaujolais", "morgon", "fleurie", "brouilly", "julienas", "chenas", "chiroubles", "regnie",
+               "moulin[- ]a[- ]vent", "saint[- ]amour"]
+ALSACE_WORDS = ["alsace"]
 DE_REGIONS = ["mosel", "saar", "ruwer", "nahe", "rheingau", "rheinhessen", "pfalz", "franken", "baden",
               "wurttemberg", "ahr", "mittelrhein", "sachsen", "saale", "bergstrasse", "tyskland", "germany"]
 DE_HINTS = ["weingut", "kabinett", "spatlese", "auslese", "trocken", "grosses gewachs", "erste lage",
@@ -75,13 +99,37 @@ JURA_WORDS = ["jura", "arbois", "l'etoile", "chateau-chalon", "savagnin", "pouls
 GAL_WORDS = ["bierzo", "ribeira sacra", "valdeorras", "galicia", "galicien", "rias baixas", "monterrei",
              "ribeiro", "mencia", "godello", "souson", "caino", "merenzao", "brancellao"]
 NOT_WINE = ["gavekort", "cremant", "gin ", "whisky", "rom ", "glas ", "kasse med", "smagekasse", "vinpakke",
-            "-tema", "luksus-", "creme de", "likor", "marc de", "eau de vie"]
+            "-tema", "-kassen", "blandet kasse", "luksus-", "creme de", "likor", "marc de", "eau de vie"]
 # Jysk Vins kort viser "PRODUCENT, LAND"; druefiltret alene giver også fx australsk Mencía
-JYSK_COUNTRY = {"nebbiolo": "italien", "etna": "italien", "jura": "frankrig", "galicien_bierzo": "spanien"}
+JYSK_COUNTRY = {"nebbiolo": "italien", "etna": "italien", "jura": "frankrig", "galicien_bierzo": "spanien",
+                "beaujolais": "frankrig", "alsace": "frankrig", "loire_ord": "frankrig"}
 
 
 def _has(t, words):
     return any(w in t for w in words)
+
+
+def _word(t, words):
+    return any(re.search(r"\b" + w + r"\b", t) for w in words)
+
+
+def french_region(t):
+    """Loire, Beaujolais eller Alsace ud fra appellationer i teksten (norm()-tekst)."""
+    if _word(t, ALSACE_WORDS):
+        return "alsace"
+    if _word(t, BEAUJ_WORDS):
+        return "beaujolais"
+    if _word(t, LOIRE_WORDS):
+        return "loire"
+    return None
+
+
+def langdahl(group, text):
+    """"vin", hvis butikken angiver Langdahl ved netop denne vin; "producent", hvis producenten er på listen."""
+    t = norm(text)
+    if "langdahl" in t:
+        return "vin"
+    return "producent" if _word(t, LANGDAHL.get(group, [])) else None
 
 
 def classify_text(text, hint=None):
@@ -89,7 +137,12 @@ def classify_text(text, hint=None):
     t = norm(text)
     if _has(t, NOT_WINE):
         return None
+    if hint == "loire_ord":        # hele fransk hvid-/rødvin hos Jysk Vin: kun Loire beholdes
+        return "loire" if french_region(t) == "loire" else None
     if hint == "bourgogne":
+        region = french_region(t)  # Uhrskovs Bourgogne-kategorier rummer også Beaujolais og lidt Loire
+        if region:
+            return region
         return "bourgogne" if "gamay" not in t else None
     if hint == "nebbiolo":
         return "nebbiolo"
@@ -100,10 +153,15 @@ def classify_text(text, hint=None):
     if hint == "jysk_riesling":
         return "riesling_de" if "tyskland" in t else None
     if hint == "tysk":             # kategori med kun tyske vine: Riesling er nok
+        if _word(t, ALSACE_WORDS):
+            return "alsace"        # Theis har enkelte Alsace-vine i den tyske kategori
         return "riesling_de" if "riesling" in t else None
     if hint in GROUPS:
         return hint
     # uden hint (fx Laudrups samlede tilbudsliste)
+    region = french_region(t)
+    if region:
+        return region
     if _has(t, ETNA_WORDS):
         return "etna"
     if _has(t, GAL_WORDS):
@@ -143,6 +201,17 @@ def classify_supervin(h):
     where = " ".join([area, district, country, name])
     if "cremant" in name:
         return None
+    if "frankrig" in country:
+        region = french_region(where)
+        if region:
+            return region
+        if _word(name, ["barmes.?buecher", "kreydenweiss", "schoffit"]):
+            return "alsace"
+        if not _has(name, BURG_WORDS):       # navnet nævner ikke altid området (fx "Rosenberg Riesling")
+            if set(grapes) & {"riesling", "gewurztraminer", "sylvaner"}:
+                return "alsace"
+            if set(grapes) == {"chenin blanc"} or "melon de bourgogne" in grapes:
+                return "loire"
     # Område mangler i de nye data: Bourgogne genkendes så på land + appellation i navnet.
     if area == "bourgogne" or (not area and "frankrig" in country and _has(name, BURG_WORDS)):
         return "bourgogne" if set(grapes) & {"pinot noir", "chardonnay", "aligote"} else None
@@ -184,7 +253,9 @@ def items_supervin(d):
             if disc.get("to"):
                 exp = str(disc["to"])[:10]
         key = h.get("node_path") or h.get("objectID")
-        out.append({"id": key, "name": supervin_name(h), "group": g, "prices": prices,
+        reviewers = " ".join(txt(r.get("reviewer")) for r in (h.get("wine_ratings") or []) if isinstance(r, dict))
+        out.append({"id": key, "name": supervin_name(h), "group": g,
+                    "rec": langdahl(g, f"{supervin_name(h)} {txt(h.get('field_producer'))} {reviewers}"), "prices": prices,
                     "before": before, "exp": exp if exp and not exp.startswith("2080") else None,
                     "url": f"https://www.supervin.dk/{h.get('node_path')}" if h.get("node_path") else None,
                     "sold_out": h.get("commerce_stock_bool") in (0, False)})
@@ -213,7 +284,8 @@ def items_jysk(d):
         prices = {int(q): P(p) for p, q in re.findall(NUM + r" DKK v/(\d+) stk", t)}
         m = re.search(NUM + r" DKK v/1 stk\. " + NUM + r" DKK (?!v/)", t)
         before = P(m.group(2)) if m else None
-        out.append({"id": c["href"], "name": t[:140], "group": g, "prices": prices, "before": before,
+        out.append({"id": c["href"], "name": t[:140], "group": g, "rec": langdahl(g, t),
+                    "prices": prices, "before": before,
                     "exp": (c.get("countdown") or "")[:10] or None, "url": c["href"],
                     "sold_out": "udsolgt" in t.lower()})
     return out
@@ -228,7 +300,8 @@ def items_uhrskov(d, hint):
             continue
         prices = {int(q): P(p) for p, q in re.findall(NUM + r"\s*DKK\s*ved (\d+) stk", t)}
         m = re.search(r"Før:\s*" + NUM, t)
-        out.append({"id": c["href"], "name": re.split(NUM, t)[0][:140], "group": g, "prices": prices,
+        out.append({"id": c["href"], "name": re.split(NUM, t)[0][:140], "group": g, "rec": langdahl(g, t),
+                    "prices": prices,
                     "before": P(m.group(1)) if m else None, "exp": None, "url": c["href"],
                     "sold_out": "udsolgt" in t.lower() or "Læg i kurv" not in t})
     return out
@@ -254,7 +327,8 @@ def items_laudrup(d):
                 before = nums[1] if len(nums) > 1 and nums[1] > nums[0] else None
         if not prices:
             continue
-        out.append({"id": c["href"], "name": t[:140], "group": g, "prices": prices, "before": before,
+        out.append({"id": c["href"], "name": t[:140], "group": g, "rec": langdahl(g, t),
+                    "prices": prices, "before": before,
                     "exp": None, "url": c["href"], "sold_out": "udsolgt" in t.lower()})
     return out
 
@@ -315,9 +389,73 @@ def items_generic(d, hint=None):
         if not prices:
             continue
         low = t.lower()
-        out.append({"id": c["href"], "name": t[:140], "group": g, "prices": prices, "before": before,
+        out.append({"id": c["href"], "name": t[:140], "group": g, "rec": langdahl(g, t),
+                    "prices": prices, "before": before,
                     "exp": None, "url": c["href"],
                     "sold_out": "udsolgt" in low or "ikke på lager" in low or "ikke paa lager" in low})
+    return out
+
+
+# Vinova: "210,00 kr. TILBUD 190 DKK v. 3 fl."  ·  "Den oprindelige pris var: 330,00 kr. ... 230,00 kr."
+# Bichel: "Stykpris ved 6 stk. 180 kr 235" (kampagnepris, enkeltpris)  ·  "Stykpris ved 1 stk. Fra 1,204 kr"
+def _with_year(href, name):
+    """Begge butikker genbruger samme adresse til nye årgange; årgangen gør nøgle og link entydige."""
+    y = re.findall(r"\b(?:19[5-9]\d|20[0-4]\d)\b", name)
+    return f"{href}#{y[-1]}" if y else href
+
+
+def items_vinova(d):
+    out = []
+    for c in d.get("items") or []:
+        t = re.sub(r"\s+", " ", c.get("text") or "")
+        name = re.sub(r"\s+", " ", c.get("name") or "").strip()
+        g, n = classify_text(name), norm(name)
+        # Vinova skriver sjældent "Riesling" ved prädikatsvinene
+        if not g and "weingut" in n and _has(n, ["vollenweider", "kabinett", "spatlese", "auslese"]) \
+                and not _has(n, ["muskateller", "rieslaner", "scheurebe", "gewurz", "burgunder", "silvaner"]):
+            g = "riesling_de"
+        kr = sorted({PX(x) for x in re.findall(NUMX + r"\s*kr", t)})
+        if not g or not kr:
+            continue
+        prices, before = {1: kr[0]}, kr[-1] if len(kr) > 1 else None
+        for p, q in re.findall(r"(\d[\d.]*(?:,\d{2})?)\s*DKK\s*v\.?\s*(\d+)\s*fl", t):
+            prices[int(q)] = P(p)
+            if int(q) <= 3:
+                before = before or prices[1]
+        url = _with_year(c["href"], name)
+        out.append({"id": url, "name": name[:140], "group": g, "rec": langdahl(g, t + " " + name),
+                    "prices": prices, "before": before, "exp": None, "url": url,
+                    "sold_out": "ikke på lager" in t.lower() or "udsolgt" in t.lower()})
+    return out
+
+
+def items_bichel(d):
+    num = r"(\d{1,3}(?:[.,]\d{3})+|\d+)"
+    out = []
+    for c in d.get("items") or []:
+        lines = [x.strip() for x in (c.get("text") or "").splitlines() if x.strip()]
+        t = " ".join(lines)
+        i = next((i for i, x in enumerate(lines) if re.search(r"\| .*\d|^Stykpris ved", x)), None)
+        if not i:
+            continue
+        year = re.match(r"(\d{4}) \|", lines[i])
+        name = lines[i - 1] + (f" {year.group(1)}" if year and year.group(1) not in lines[i - 1] else "")
+        g = classify_text(name, c.get("hint"))
+        m = re.search(r"Stykpris ved (\d+) stk\.?\s*(?:Fra\s*)?" + num + r"\s*(?:kr|DKK)\.?(?:\s*" + num + r"(?![.,]?\d))?", t)
+        if not g or not m:
+            continue
+        q, p = int(m.group(1)), float(re.sub(r"[.,]", "", m.group(2)))
+        one = float(re.sub(r"[.,]", "", m.group(3))) if m.group(3) else None
+        if p < 20:
+            continue
+        prices = {q: p}
+        if one and q > 1:
+            prices[1] = one
+        url = _with_year(c["href"], name)
+        magnum = " Magnum" if "magnum" in lines[i].lower() else ""
+        out.append({"id": url, "name": (name + magnum)[:140], "group": g,
+                    "rec": langdahl(g, f"{t} {c.get('badges') or ''}"),
+                    "prices": prices, "before": one, "exp": None, "url": url, "sold_out": "udsolgt" in t.lower()})
     return out
 
 
@@ -341,6 +479,21 @@ SOURCES = {  # snapshot-fil -> (butik, parser)
     "philipson_tyskland.json": ("philipson", lambda d: items_generic(d, "tysk")),
     "philipson_jura.json": ("philipson", items_generic),
     "loegismose_bourgogne.json": ("loegismose", items_generic),
+    # Loire, Beaujolais og Alsace (dec. 2026)
+    "jyskvin_beaujolais.json": ("jyskvin", items_jysk),
+    "jyskvin_alsace.json": ("jyskvin", items_jysk),
+    "jyskvin_fransk_hvid.json": ("jyskvin", items_jysk),
+    "jyskvin_fransk_roed.json": ("jyskvin", items_jysk),
+    "uhrskov_alsace.json": ("uhrskov", lambda d: items_uhrskov(d, "alsace")),
+    "theis_beaujolais.json": ("theis", lambda d: items_generic(d, "beaujolais")),
+    "theis_alsace.json": ("theis", lambda d: items_generic(d, "alsace")),
+    "theis_loire_hvid.json": ("theis", lambda d: items_generic(d, "loire")),
+    "philipson_loire_hvid.json": ("philipson", lambda d: items_generic(d, "loire")),
+    "philipson_alsace.json": ("philipson", lambda d: items_generic(d, "alsace")),
+    "loegismose_beaujolais.json": ("loegismose", lambda d: items_generic(d, "beaujolais")),
+    "loegismose_loire.json": ("loegismose", lambda d: items_generic(d, "loire")),
+    "vinova.json": ("vinova", items_vinova),
+    "bichel.json": ("bichel", items_bichel),
 }
 
 # ---------- samme vin i flere danske butikker ----------
@@ -376,11 +529,15 @@ def same_wine(a, b):
     return bool(da) and bool(db) and da <= wb and db <= wa and len(wa & wb) >= 2
 
 
+def kan_meldes(it):
+    return it["group"] not in KUN_ANBEFALEDE or bool(it.get("rec"))
+
+
 def judge_market(it, me, pool):
     """R3-kandidat: prisen ved 1-3 fl. er mindst 15 % under den laveste pris for samme vin og årgang
     hos en anden dansk butik (nuværende priser). Navne matches forsigtigt; Claude tjekker bagefter.
     pool = [(vin, tokens)] med samme gruppe og årgang."""
-    if not it["ps"] or it["ps"] > GROUPS[it["group"]]["loft"]:
+    if not kan_meldes(it) or not it["ps"] or it["ps"] > GROUPS[it["group"]]["loft"]:
         return None
     others = [v for v, tk in pool if v.get("shop") != it["shop"] and same_wine(me, tk)]
     if not others:
@@ -479,6 +636,11 @@ def main(date=None):
         for it in items:
             seen[f"{shop}|{it['id']}"] = dict(it, shop=shop, src=fname)
 
+    # Nye grupper i gamle kilder: vine tæller først som "nye", når gruppen er overvåget i NEW_AFTER_DAYS dage.
+    for g in KUN_ANBEFALEDE:
+        if any(it["group"] == g for it in seen.values()):
+            sources.setdefault(f"gruppe:{g}", today)
+
     for fname, ok in list(src_ok.items()):
         prev_n = sum(1 for v in current.values() if v.get("src") == fname and not v.get("gone"))
         now_n = sum(1 for v in seen.values() if v["src"] == fname)
@@ -518,7 +680,8 @@ def main(date=None):
                           "url": it["url"], "ps": it["ps"], "p6": it["p6"], "p12": it["p12"],
                           "before": it["before"], "exp": it["exp"], "first": today, "since": today}
             ev(k, "new", it)
-            base_age = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(sources[it["src"]])).days
+            start = max(sources[it["src"]], sources.get(f"gruppe:{it['group']}", ""))
+            base_age = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(start)).days
             if base_age >= NEW_AFTER_DAYS and not it["sold_out"]:
                 c = judge_new(it, typical.get(it["shop"], {}))
                 if c:
@@ -594,7 +757,8 @@ def main(date=None):
         for e in new_events:
             fh.write(json.dumps(e, ensure_ascii=False) + "\n")
     out = {"date": today, "regler": {"grupper": GROUPS, "fald_1_3_fl": DROP_SMALL, "fald_6_fl": DROP_SIX,
-                                     "historik_dage": HIST_MIN_DAYS, "billigst_dk": MARKET_GAP},
+                                     "historik_dage": HIST_MIN_DAYS, "billigst_dk": MARKET_GAP,
+                                     "kun_langdahl_anbefalede": sorted(KUN_ANBEFALEDE)},
            "kilder": {f: {"ok": ok, "vine": sum(1 for v in seen.values() if v["src"] == f),
                           "overvaaget_siden": sources.get(f)} for f, ok in src_ok.items()},
            "candidates": cands}
@@ -616,10 +780,12 @@ def _base(it, kind, price, qty, ref=None, hist_days=None):
             "url": it["url"], "pris": price, "antal": qty, "priser": it["prices"],
             "butikkens_foerpris": it.get("before"), "butikkens_rabat": round(claimed, 3) if claimed else None,
             "egen_60d_pris": ref, "reelt_fald": round(drop, 3) if drop else None, "historik_dage": hist_days,
-            "udloeber": it.get("exp"), "loft": loft, "styrke": round(styrke, 3)}
+            "udloeber": it.get("exp"), "langdahl": it.get("rec"), "loft": loft, "styrke": round(styrke, 3)}
 
 
 def judge_drop(it, hist, today, flag):
+    if not kan_meldes(it):
+        return None
     loft = GROUPS[it["group"]]["loft"]
     ref_s, days_s = tw_median(hist, "ps", today)
     ref_6, days_6 = tw_median(hist, "p6", today)
@@ -638,6 +804,8 @@ def judge_drop(it, hist, today, flag):
 
 def judge_new(it, typical):
     """Ny vin uden egen historik: kun hvis rabatten er stor OG klart større end butikkens sædvane."""
+    if not kan_meldes(it):
+        return None
     loft = GROUPS[it["group"]]["loft"]
     b = it.get("before")
     t_small = typical.get("small") or 1.0

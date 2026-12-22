@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Dagligt snapshot af tilbud hos Supervin, Jysk Vin, Uhrskov, Laudrup, Theis Vin, Philipson Wine og Løgismose.
+"""Dagligt snapshot af tilbud hos Supervin, Jysk Vin, Uhrskov, Laudrup, Theis Vin, Philipson Wine, Løgismose, Vinova og Bichel.
 
 Indlæser de offentlige lister i en headless Chromium (som en almindelig browser),
 gemmer produkternes tekst og priser som JSON i snapshots/<dato>/ og skriver en
 meta.json med antal og eventuelle fejl. Adresser, som butikkens robots.txt spærrer,
 hentes ikke. watch.py læser bagefter snapshottet og finder nye reelle kup.
-Én kørsel = ca. 150 sidevisninger fordelt på syv butikker.
+Én kørsel = ca. 180 sidevisninger fordelt på ni butikker.
 """
 import datetime
 import json
@@ -83,6 +83,41 @@ PHILIPSON = {
 # Løgismose: Bourgogne-kategorien (ca. 290 vine). Flere vine hentes med sidens egen "Vis flere"-knap.
 LOEGISMOSE = {
     "loegismose_bourgogne": "https://loegismose.dk/vin/omraader/bourgogne",
+}
+# ---------- Loire, Beaujolais og Alsace (dec. 2026) ----------
+# Jysk Vin har ingen Loire-side, så fransk hvid- og rødvin hentes hele, og watch.py beholder kun Loire.
+JYSK_PAGES = {                              # snapshot-navn -> (side, gruppe-hint)
+    "jyskvin_beaujolais": ("beaujolais", "beaujolais"),
+    "jyskvin_alsace": ("alsace-vine", "alsace"),
+    "jyskvin_fransk_hvid": ("fransk-hvidvin", "loire_ord"),
+    "jyskvin_fransk_roed": ("fransk-roedvin", "loire_ord"),
+}
+UHRSKOV_ALSACE = ("https://www.uhrskov-vine.dk/produkter/vin/hvidvin/frankrig-hvidvin/alsace-hvidvin"
+                  + UHRSKOV_LIST_QS)
+THEIS_COLLECTIONS.update({
+    "theis_beaujolais": "beaujolais",
+    "theis_alsace": "alsace-vin",
+    "theis_loire_hvid": "hvidvin-fra-loire",
+})
+PHILIPSON.update({                          # Philipsons Beaujolais-side viser ingen vine
+    "philipson_loire_hvid": "https://philipsonwine.com/vin/hvidvin/omraader/loire",
+    "philipson_alsace": "https://philipsonwine.com/vin/alle-vine/omraader/alsace",
+})
+LOEGISMOSE.update({
+    "loegismose_beaujolais": "https://www.loegismose.dk/vin/omraader/beaujolais/",
+    "loegismose_loire": "https://www.loegismose.dk/vin/omraader/loire/",
+})
+# ---------- Vinova og Bichel (dec. 2026) ----------
+# Vinova viser hele sortimentet (ca. 700 vine) på én side.
+VINOVA = "https://vinova.dk/shop/"
+# Bichel svarer med et bot-tjek på de bladrede kategorisider, så vi henter kun udvalgte
+# producentsider (én visning hver). Producentside -> gruppe-hint til watch.py.
+BICHEL_PRODUCERS = {
+    "https://bichel.dk/producenten/yannick_amirault_bourgeuil": "loire",
+    "https://bichel.dk/producenten/rossignol_trapet_bourgogne": "bourgogne",
+    "https://bichel.dk/producenten/henri_prudhon_bourgogne": "bourgogne",
+    "https://bichel.dk/producenten/machard_de_gramont_bourgogne": "bourgogne",
+    "https://bichel.dk/producenten/martin_mullen_mosel": "tysk",
 }
 MORE_BUTTONS = ("Vis mere", "Vis flere", "Indlæs flere", "Se flere", "Hent flere")   # Løgismose: "Vis mere"
 
@@ -428,6 +463,85 @@ def scrape_jysk_watch(page):
     return {"url": JYSK_VINTILBUD, "count": len(items), "per_group": per_group, "items": items}
 
 
+def scrape_jysk_page(page, path, hint):
+    """En hel kategori hos Jysk Vin (ikke kun tilbud), alle sider."""
+    items, seen, pages = [], set(), None
+    url_tpl = f"https://www.jyskvin.dk/{path}?products_per_page=90&page={{p}}"
+    for p in range(0, 10):          # Jysk Vin tæller sider fra 0
+        goto(page, url_tpl.format(p=p))
+        page.wait_for_timeout(1200)
+        if pages is None:
+            m = re.search(r"Side \d+ af (\d+)", page.evaluate(JS_MAIN_TEXT))
+            pages = int(m.group(1)) if m else 1
+        new = [c for c in page.evaluate(JS_JYSK_CARDS) if c["href"] not in seen]
+        for c in new:
+            c["hint"] = hint
+            seen.add(c["href"])
+        items.extend(new)
+        if not new or p + 1 >= pages:
+            break
+    return {"url": url_tpl, "count": len(items), "items": items}
+
+
+class BotCheck(Exception):
+    pass
+
+
+def goto_checked(page, url):
+    """Som goto, men giver op, hvis butikken viser et bot-tjek, der ikke forsvinder af sig selv.
+    Tjekket forsøges aldrig løst eller omgået; kilden springes bare over den dag."""
+    goto(page, url)
+    for _ in range(8):
+        if not re.search(r"(just a|one) moment", page.title(), re.I):
+            return
+        page.wait_for_timeout(2000)
+    raise BotCheck(f"butikken viser et bot-tjek: {url}")
+
+
+JS_VINOVA_CARDS = """() => [...document.querySelectorAll('a[href*="/vin/"]')]
+  .filter(a => a.querySelector('h2'))
+  .map(a => ({href: a.href.split('?')[0], name: a.querySelector('h2').innerText, text: a.innerText}))"""
+
+
+def scrape_vinova(page):
+    goto_checked(page, VINOVA)
+    page.wait_for_selector('a[href*="/vin/"] h2', timeout=20_000)
+    page.wait_for_timeout(1500)
+    m = re.search(r"Viser (?:alle )?(\d+) resultater", page.evaluate(JS_MAIN_TEXT))
+    items = page.evaluate(JS_VINOVA_CARDS)
+    return {"url": VINOVA, "total_reported": int(m.group(1)) if m else None, "count": len(items), "items": items}
+
+
+# Kortet er den største boks, der kun rummer én "Stykpris ved ..."-tekst. Anmelderpoint kan stå som
+# alt-tekst på billeder og tilføjes derfor efter teksten.
+JS_BICHEL_CARDS = """() => {
+  const re = /Stykpris ved/g, count = n => (n.textContent.match(re) || []).length;
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), out = new Map();
+  while (w.nextNode()) {
+    const t = w.currentNode;
+    if (!/Stykpris ved/.test(t.nodeValue) || /SCRIPT|STYLE/.test(t.parentElement.tagName)) continue;
+    let el = t.parentElement;
+    while (el.parentElement && el.parentElement !== document.body && count(el.parentElement) === 1) el = el.parentElement;
+    const a = el.querySelector('a[href*=".html"]');
+    if (!a) continue;
+    const href = a.href.split('?')[0];
+    const alts = [...el.querySelectorAll('img[alt]')].map(i => i.alt).join(' | ');
+    if (!out.has(href)) out.set(href, {href, text: el.innerText, badges: alts});
+  }
+  return [...out.values()];
+}"""
+
+
+def scrape_bichel(page):
+    items = []
+    for url, hint in BICHEL_PRODUCERS.items():
+        goto_checked(page, url)
+        page.wait_for_timeout(1500)
+        items.extend(dict(c, hint=hint) for c in page.evaluate(JS_BICHEL_CARDS))
+        page.wait_for_timeout(2000)
+    return {"url": list(BICHEL_PRODUCERS), "count": len(items), "items": items}
+
+
 # ---------- robots.txt ----------
 # Python's urllib.robotparser forstår ikke wildcards (*, $), som fx Shopify bruger,
 # så reglerne matches her efter samme princip som Google: længste matchende regel vinder,
@@ -649,7 +763,12 @@ def main():
         "uhrskov_nebbiolo": lambda pg: scrape_magento_listing(pg, UHRSKOV_NEBBIOLO),
         "uhrskov_tysk_hvid": lambda pg: scrape_magento_listing(pg, UHRSKOV_TYSK_HVID),
         "laudrup": lambda pg: scrape_shopify_listing(pg, LAUDRUP),
+        "vinova": lambda pg: scrape_vinova(pg),
+        "bichel": lambda pg: scrape_bichel(pg),
+        "uhrskov_alsace": lambda pg: scrape_magento_listing(pg, UHRSKOV_ALSACE),
     }
+    for name, (path, hint) in JYSK_PAGES.items():
+        jobs[name] = (lambda u, h: (lambda pg: scrape_jysk_page(pg, u, h)))(path, hint)
     for name, coll in THEIS_COLLECTIONS.items():
         jobs[name] = (lambda u: (lambda pg: scrape_shopify_listing(pg, u, max_pages=30)))(THEIS.format(c=coll))
     for name, url in PHILIPSON.items():
