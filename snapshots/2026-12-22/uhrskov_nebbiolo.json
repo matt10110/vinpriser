@@ -69,7 +69,7 @@
    "page": 1
   },
   {
-   "text": "Ca del Baio\n\nLanghe Nebbiolo 2024 DOCG, Ca del Baio\n\n149,00 DKK ved 1 stk.\n\n139,00 DKK\nved 6 stk.\nSpar i alt 60,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "text": "Ca del Baio\n\nLanghe Nebbiolo 2024 DOCG, Ca del Baio\n\n149,00 DKK ved 1 stk.\n\n139,00 DKK\nved 6 stk.\nSpar i alt 60,00\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
    "href": "https://www.uhrskov-vine.dk/langhe-nebbiolo-2024-ca-del-baio",
    "page": 1
   },
@@ -234,13 +234,13 @@
    "page": 2
   },
   {
-   "text": "Barolo ALESTE 2020, DOCG Luciano Sandrone\n\n999,00 DKK ved 1 stk.\n\n899,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-aleste-2020-luciano-sandrone",
+   "text": "Elio Altare\n\nElio Altare 2020 Barolo DOCG\n\n649,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/elio-altare-2020-barolo-docg",
    "page": 2
   },
   {
-   "text": "Elio Altare\n\nElio Altare 2020 Barolo DOCG\n\n649,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/elio-altare-2020-barolo-docg",
+   "text": "Barolo ALESTE 2020, DOCG Luciano Sandrone\n\n999,00 DKK ved 1 stk.\n\n899,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-aleste-2020-luciano-sandrone",
    "page": 2
   },
   {
@@ -364,6 +364,11 @@
    "page": 3
   },
   {
+   "text": "Elio Altare\n\nElio Altare 2020 ARBORINA Barolo DOCG, La Morra\n\n1.099,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/elio-altare-2020-arborina-barolo-docg-la-morra",
+   "page": 4
+  },
+  {
    "text": "Barolo Le Vigne 2018, DOCG Luciano Sandrone\n\n799,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/barolo-le-vigne-2018-luciano-sandrone",
    "page": 4
@@ -376,11 +381,6 @@
   {
    "text": "Fratelli Alessandria\n\nBarolo 2019 GRAMOLERE Fratelli Alessandria DOCG\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/barolo-2019-fratelli-alessandria-gramolere",
-   "page": 4
-  },
-  {
-   "text": "Elio Altare\n\nElio Altare 2020 ARBORINA Barolo DOCG, La Morra\n\n1.099,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/elio-altare-2020-arborina-barolo-docg-la-morra",
    "page": 4
   },
   {
@@ -594,43 +594,68 @@
    "page": 5
   },
   {
-   "text": "Revello\n\nBarolo Cerretta, Revello Fratelli 2019 DOCG Piemonte\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-cerretta-revello-fratelli-2019",
+   "text": "Bel Colle\n\nBarolo Riserva 10 Anni 2016 Bel Colle, Piemonte\n\n399,00 DKK ved 1 stk.\n\n279,00 DKK\nved 6 stk.\nSpar i alt 720,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-riserva-10-anni-2016-bel-colle-piemonte",
    "page": 5
   },
   {
-   "text": "Elio Altare\n\nLa Villa, Langhe 2020 Elio Altare\n\n795,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/la-villa-langhe-2020-elio-altare",
+   "text": "Matteo Correggia\n\nLa Val dei Preti Riserva 2022 Roero DOCG Matteo Correggia\n\n259,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/la-val-dei-preti-roero-2022-docg-matteo-corregio",
    "page": 5
   },
   {
-   "text": "Elio Altare\n\nGiàrborina, Langhe 2020 Elio Altare, La Morra\n\n795,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/giarborina-langhe-2020-elio-altare",
+   "text": "Giacomo Conterno\n\nMONFORTINO 2020 Barolo Riserva DOCG,Giacomo Conterno\n\n7.554,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/giacomo-conterno-barolo-riserva-2020-monfortino",
    "page": 6
   },
   {
-   "text": "Nervi\n\nNervi Gattinara 2020 Vino Rosso, Conterno\n\n799,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/nervi-gattinara-2020-vino-rosso-conterno",
+   "text": "Barolo Marcenasco 2022 Renato Ratti\n\n519,00 DKK ved 1 stk.\n\n249,00 DKK\nved 6 stk.\nSpar i alt 1620,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-marcenasco-2022-renato-ratti",
    "page": 6
   },
   {
-   "text": "Nervi\n\nNervi Gattinara, Vigna Valferana 2019 Conterno\n\n1.599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/nervi-gattinara-vigna-valferana-2019-conterno",
+   "text": "Barbaresco 2022, Luigi Giordano\n\n280,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barbaresco-2022-luigi-giordano",
    "page": 6
   },
   {
-   "text": "Nervi\n\nNervi Gattinara, Vigna Molsino 2019 Conterno\n\n1.599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/nervi-gattinara-vigna-molsino-2019-conterno",
+   "text": "Luigi Pira\n\nBarolo Serralunga 2022 Luigi Pira, Piemonte\n\n379,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-serralunga-2022-luigi-pira-piemonte",
    "page": 6
   },
   {
-   "text": "Barolo Bricco Boschis 2019 Cavallotto ØKO\n\n819,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-bricco-boschis-2019-cavallotto",
+   "text": "Revello\n\nLe Radici 2022 Barolo DOCG, Revello\n\n219,00 DKK ved 1 stk.\n\n179,00 DKK\nved 2 stk.\nSpar i alt 80,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/le-radici-2022-barolo-docg-revello",
    "page": 6
   },
   {
-   "text": "Bartolo Mascarello\n\nBarolo 2010 Bartolo Mascarello DOCG\n\n5.500,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-2010-bartolo-mascarello",
+   "text": "Bartolo Mascarello\n\nLanghe Nebbiolo 2024 Bartolo Mascarello, Barolo\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/langhe-nebbi-2024-bartolo-mascarello-barolo",
+   "page": 6
+  },
+  {
+   "text": "Bartolo Mascarello\n\nBarolo 2022 Bartolo Mascarello DOCG\n\n1.799,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-2022-bartolo-mascarello-docg",
+   "page": 6
+  },
+  {
+   "text": "Bartolo Mascarello\n\nMAGNUM Barolo 2021 Bartolo Mascarello DOCG\n\n4.895,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/magnum-barolo-2021-bartolo-mascarello-docg",
+   "page": 6
+  },
+  {
+   "text": "Barbaresco ANGELO 2019 DOCG Albino Rocca\n\n899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barbaresco-angelo-2019-docg-albino-rocca-1",
+   "page": 6
+  },
+  {
+   "text": "La Spinetta\n\nMAGNUM Langhe Nebbiolo 2025 La Spinetta DOC, Piemonte 150cl\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/magnum-langhe-nebbiolo-2025-la-spinetta-doc-piemonte-150-cl",
+   "page": 6
+  },
+  {
+   "text": "Vietti\n\nLanghe Nebbiolo 2023 Perbacco DOC, Vietti, Piemonte\n\n269,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/langhe-nebbiolo-2023-perbacco-doc-vietti-piemonte",
    "page": 6
   },
   {
@@ -689,108 +714,83 @@
    "page": 6
   },
   {
+   "text": "Revello\n\nBarolo CONCA 2021 Revello Fratelli DOCG\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-conca-revello-fratelli-2021",
+   "page": 6
+  },
+  {
+   "text": "Revello\n\nBarolo Cerretta, Revello Fratelli 2019 DOCG Piemonte\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-cerretta-revello-fratelli-2019",
+   "page": 6
+  },
+  {
+   "text": "Elio Altare\n\nLa Villa, Langhe 2020 Elio Altare\n\n795,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/la-villa-langhe-2020-elio-altare",
+   "page": 7
+  },
+  {
+   "text": "Elio Altare\n\nGiàrborina, Langhe 2020 Elio Altare, La Morra\n\n795,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/giarborina-langhe-2020-elio-altare",
+   "page": 7
+  },
+  {
+   "text": "Nervi\n\nNervi Gattinara 2020 Vino Rosso, Conterno\n\n799,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/nervi-gattinara-2020-vino-rosso-conterno",
+   "page": 7
+  },
+  {
+   "text": "Nervi\n\nNervi Gattinara, Vigna Valferana 2019 Conterno\n\n1.599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/nervi-gattinara-vigna-valferana-2019-conterno",
+   "page": 7
+  },
+  {
+   "text": "Nervi\n\nNervi Gattinara, Vigna Molsino 2019 Conterno\n\n1.599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/nervi-gattinara-vigna-molsino-2019-conterno",
+   "page": 7
+  },
+  {
+   "text": "Barolo Bricco Boschis 2019 Cavallotto ØKO\n\n819,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-bricco-boschis-2019-cavallotto",
+   "page": 7
+  },
+  {
+   "text": "Bartolo Mascarello\n\nBarolo 2010 Bartolo Mascarello DOCG\n\n5.500,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/barolo-2010-bartolo-mascarello",
+   "page": 7
+  },
+  {
    "text": "Giacomo Conterno\n\nBarolo ARIONE 2022 DOCG, Giacomo Conterno\n\n2.189,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/giacomo-conterno-barolo-arione-2022-docg",
-   "page": 6
+   "page": 7
   },
   {
    "text": "Giacomo Conterno\n\nMONFORTINO 2019 Barolo Riserva DOCG,Giacomo Conterno\n\n9.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/giacomo-conterno-barolo-riserva-2019-monfortino",
-   "page": 6
+   "page": 7
   },
   {
    "text": "Bartolo Mascarello\n\nMAGNUM Barolo 2020 Bartolo Mascarello DOCG\n\n4.895,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/magnum-barolo-2020-bartolo-mascarello-docg",
-   "page": 6
+   "page": 7
   },
   {
    "text": "Gaja\n\nDagromis 2021 Barolo, Angelo Gaja\n\n1.095,00 DKK ved 1 stk.\n\n749,00 DKK\nved 6 stk.\nSpar i alt 2076,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/dagromis-2021-barolo-gaja",
-   "page": 6
+   "page": 7
   },
   {
    "text": "Barolo 2018 CANNUBI DOCG REVA, Monforte D´Alba\n\n1.499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/barolo-2018-cannubi-reva-montforte-alba",
-   "page": 6
+   "page": 7
   },
   {
    "text": "Barolo 2016 LAZZARITO RISERVA DOCG REVA, Monforte D´Alba\n\n2.695,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/barolo-2016-lazzarito-reva-montforte-alba",
-   "page": 6
+   "page": 7
   },
   {
    "text": "Figli Luigi Oddero\n\nBarolo 2021, Figli Luigi Oddero\n\n550,00 DKK ved 1 stk.\n\n450,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/barolo-2021-figli-luigi-oddero",
-   "page": 6
-  },
-  {
-   "text": "Revello\n\nBarolo CONCA 2021 Revello Fratelli DOCG\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-conca-revello-fratelli-2021",
-   "page": 7
-  },
-  {
-   "text": "Bel Colle\n\nBarolo Riserva 10 Anni 2016 Bel Colle, Piemonte\n\n399,00 DKK ved 1 stk.\n\n279,00 DKK\nved 6 stk.\nSpar i alt 720,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-riserva-10-anni-2016-bel-colle-piemonte",
-   "page": 7
-  },
-  {
-   "text": "Matteo Correggia\n\nLa Val dei Preti Riserva 2022 Roero DOCG Matteo Correggia\n\n259,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/la-val-dei-preti-roero-2022-docg-matteo-corregio",
-   "page": 7
-  },
-  {
-   "text": "Giacomo Conterno\n\nMONFORTINO 2020 Barolo Riserva DOCG,Giacomo Conterno\n\n7.554,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/giacomo-conterno-barolo-riserva-2020-monfortino",
-   "page": 7
-  },
-  {
-   "text": "Barolo Marcenasco 2022 Renato Ratti\n\n519,00 DKK ved 1 stk.\n\n249,00 DKK\nved 6 stk.\nSpar i alt 1620,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-marcenasco-2022-renato-ratti",
-   "page": 7
-  },
-  {
-   "text": "Barbaresco 2022, Luigi Giordano\n\n280,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barbaresco-2022-luigi-giordano",
-   "page": 7
-  },
-  {
-   "text": "Luigi Pira\n\nBarolo Serralunga 2022 Luigi Pira, Piemonte\n\n379,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-serralunga-2022-luigi-pira-piemonte",
-   "page": 7
-  },
-  {
-   "text": "Revello\n\nLe Radici 2022 Barolo DOCG, Revello\n\n219,00 DKK ved 1 stk.\n\n179,00 DKK\nved 2 stk.\nSpar i alt 80,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/le-radici-2022-barolo-docg-revello",
-   "page": 7
-  },
-  {
-   "text": "Bartolo Mascarello\n\nLanghe Nebbiolo 2024 Bartolo Mascarello, Barolo\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/langhe-nebbi-2024-bartolo-mascarello-barolo",
-   "page": 7
-  },
-  {
-   "text": "Bartolo Mascarello\n\nBarolo 2022 Bartolo Mascarello DOCG\n\n1.799,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barolo-2022-bartolo-mascarello-docg",
-   "page": 7
-  },
-  {
-   "text": "Bartolo Mascarello\n\nMAGNUM Barolo 2021 Bartolo Mascarello DOCG\n\n4.895,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/magnum-barolo-2021-bartolo-mascarello-docg",
-   "page": 7
-  },
-  {
-   "text": "Barbaresco ANGELO 2019 DOCG Albino Rocca\n\n899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/barbaresco-angelo-2019-docg-albino-rocca-1",
-   "page": 7
-  },
-  {
-   "text": "La Spinetta\n\nMAGNUM Langhe Nebbiolo 2025 La Spinetta DOC, Piemonte 150cl\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/magnum-langhe-nebbiolo-2025-la-spinetta-doc-piemonte-150-cl",
-   "page": 7
-  },
-  {
-   "text": "Vietti\n\nLanghe Nebbiolo 2023 Perbacco DOC, Vietti, Piemonte\n\n269,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/langhe-nebbiolo-2023-perbacco-doc-vietti-piemonte",
    "page": 7
   },
   {
@@ -964,6 +964,11 @@
    "page": 8
   },
   {
+   "text": "Bartolo Mascarello\n\nLanghe Nebbiolo 2022 Bartolo Mascarello, Barolo\n\n599,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/langhe-nebbi-2022-bartolo-mascarello-barolo",
+   "page": 9
+  },
+  {
    "text": "Vietti\n\nBarbaresco Roncaglie Masseria 2019, DOCG Vietti Piemonte\n\n1.299,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/barbaresco-roncaglie-masseria-2019-vietti",
    "page": 9
@@ -976,11 +981,6 @@
   {
    "text": "Bartolo Mascarello\n\nMAGNUM Barolo 2018 Bartolo Mascarello DOCG\n\n4.150,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/magnum-barolo-2018-bartolo-mascarello-docg",
-   "page": 9
-  },
-  {
-   "text": "Bartolo Mascarello\n\nLanghe Nebbiolo 2022 Bartolo Mascarello, Barolo\n\n599,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/langhe-nebbi-2022-bartolo-mascarello-barolo",
    "page": 9
   },
   {
@@ -1039,8 +1039,8 @@
    "page": 9
   },
   {
-   "text": "Mauro Veglio\n\nBarolo Paiagallo 2019 DOCG Mauro Veglio\n\n550,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/barolo-paiagallo-2019-docg-veglio",
+   "text": "Albino Rocca\n\nBarbaresco Ronchi RISERVA 2020 DOCG Albino Rocca\n\n1.095,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/albino-rocca-barbaresco-ronchi-riserva-2020",
    "page": 9
   },
   {
@@ -1054,8 +1054,18 @@
    "page": 9
   },
   {
-   "text": "Vite Colte\n\nMAGNUM Essenze Barolo Riserva 2010 Vite Colte, Piemonte\n\n750,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/essenze-barolo-riserva-2010-vite-colte-piemonte",
+   "text": "Ca del Baio\n\nBarbaresco Asili Riserva 2019 DOCG, Ca del Baio\n\n999,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/barbaresco-asili-riserva-2019-ca-del-baio",
+   "page": 9
+  },
+  {
+   "text": "Gaja\n\nSito Moresco 2018 Langhe Angelo Gaja MAGNUM\n\n1.149,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/sito-moresco-langhe-angelo-gaja-2018-magnum",
+   "page": 9
+  },
+  {
+   "text": "Mauro Veglio\n\nBarolo Paiagallo 2019 DOCG Mauro Veglio\n\n550,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/barolo-paiagallo-2019-docg-veglio",
    "page": 9
   },
   {
@@ -1069,18 +1079,8 @@
    "page": 9
   },
   {
-   "text": "Ca del Baio\n\nBarbaresco Asili Riserva 2019 DOCG, Ca del Baio\n\n999,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/barbaresco-asili-riserva-2019-ca-del-baio",
-   "page": 9
-  },
-  {
-   "text": "Gaja\n\nSito Moresco 2018 Langhe Angelo Gaja MAGNUM\n\n1.149,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/sito-moresco-langhe-angelo-gaja-2018-magnum",
-   "page": 9
-  },
-  {
-   "text": "Albino Rocca\n\nBarbaresco Ronchi RISERVA 2020 DOCG Albino Rocca\n\n1.095,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/albino-rocca-barbaresco-ronchi-riserva-2020",
+   "text": "Vite Colte\n\nMAGNUM Essenze Barolo Riserva 2010 Vite Colte, Piemonte\n\n750,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/essenze-barolo-riserva-2010-vite-colte-piemonte",
    "page": 9
   }
  ]

@@ -1,8 +1,8 @@
 {
  "url": "https://www.supervin.dk/vin?Products_dk%5Btoggle%5D%5Bon_discount%5D=true",
  "variant": "netvaerk",
- "total_reported": 1602,
- "count": 321,
+ "total_reported": 1610,
+ "count": 398,
  "truncated": false,
  "hits": [
   {
@@ -176,6 +176,105 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "166685",
+   "title": [
+    {
+     "value": "Marcel Meyer Alsace Riesling 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 111.96,
+      "inc": 139.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 83.96,
+      "inc": 104.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 59.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Wine Enthusiast",
+     "max_rating": "",
+     "rating_label": "\"BEST BUY\"",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinvalget",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6/6",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-alsace-riesling-2024",
+   "group": "alsace"
+  },
+  {
    "objectID": "166759",
    "title": [
     {
@@ -259,6 +358,55 @@
    "commerce_stock_bool": 1,
    "node_path": "rudi-ruttger-riesling-le-tendre-feinherb-pfalz-2025",
    "group": "riesling_de"
+  },
+  {
+   "objectID": "167437",
+   "title": [
+    {
+     "value": "Marcel Meyer Alsace Sylvaner Alsace 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Sylvaner"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 87.96,
+      "inc": 109.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 67.96,
+      "inc": 84.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 64.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-alsace-sylvaner-2024",
+   "group": "alsace"
   },
   {
    "objectID": "167111",
@@ -614,6 +762,98 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "164674",
+   "title": [
+    {
+     "value": "Marcel Meyer Alsace Pinot Noir 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Pinot Noir"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 111.96,
+      "inc": 139.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 83.96,
+      "inc": 104.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 74.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6/6",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-alsace-pinot-noir-2024",
+   "group": "alsace"
+  },
+  {
    "objectID": "164478",
    "title": [
     {
@@ -676,6 +916,162 @@
    "commerce_stock_bool": 1,
    "node_path": "rudi-ruttger-riesling-kabinett-trocken-pfalz-2024-1-liter",
    "group": "riesling_de"
+  },
+  {
+   "objectID": "164386",
+   "title": [
+    {
+     "value": "Marcel Meyer Alsace Pinot Gris 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Pinot Gris (Pinot Grigio)"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 111.96,
+      "inc": 139.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 83.96,
+      "inc": 104.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 74.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Concours General Agricole",
+     "max_rating": "",
+     "rating_label": "Gold Medal Winner",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "91 point.",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinvalget",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-pinot-gris-2023",
+   "group": "alsace"
+  },
+  {
+   "objectID": "164381",
+   "title": [
+    {
+     "value": "Marcel Meyer Alsace Muscat 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Muscat (Moscatel)"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 111.96,
+      "inc": 139.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 83.96,
+      "inc": 104.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 74.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-muscat-2023",
+   "group": "alsace"
   },
   {
    "objectID": "166762",
@@ -1023,6 +1419,70 @@
    "commerce_stock_bool": 1,
    "node_path": "bertrand-de-monceny-bourgogne-pinot-noir-2022",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166882",
+   "title": [
+    {
+     "value": "Marcel Meyer French #Apéro Riesling BIO 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 143.96,
+      "inc": 179.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 103.96,
+      "inc": 129.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 84.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Le Mondial des Vins Blancs Strassbourg",
+     "max_rating": "",
+     "rating_label": "Gold Medal Winner",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-french-apero-riesling-bio-2025",
+   "group": "alsace"
   },
   {
    "objectID": "164672",
@@ -1778,6 +2238,91 @@
    "group": "riesling_de"
   },
   {
+   "objectID": "166500",
+   "title": [
+    {
+     "value": "Domaine du Clos des Aumones Vouvray Sec 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Chenin Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 135.96,
+      "inc": 169.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 119.96,
+      "inc": 149.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 99.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "clos-des-aumones-vouvray-sparkling-demi-sec",
+   "group": "loire"
+  },
+  {
    "objectID": "166478",
    "title": [
     {
@@ -1919,6 +2464,140 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "166555",
+   "title": [
+    {
+     "value": "Patrice Moreux Pouilly-sur-Loire 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Chasselas"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 119.96,
+      "inc": 149.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 99.96,
+      "inc": 124.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 99.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "patrice-moreux-pouilly-sur-loire-2024",
+   "group": "loire"
+  },
+  {
+   "objectID": "166335",
+   "title": [
+    {
+     "value": "Marcel Meyer Riesling Alsace Grand Cru Ollwiller 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 151.96,
+      "inc": 189.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 123.96,
+      "inc": 154.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 99.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6/6",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinvalget",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-riesling-alsace-grand-cru-ollwiller-2024",
+   "group": "alsace"
+  },
+  {
    "objectID": "166278",
    "title": [
     {
@@ -1974,126 +2653,6 @@
    "commerce_stock_bool": 1,
    "node_path": "prosper-maufoux-bourgogne-chardonnay-2024",
    "group": "bourgogne"
-  },
-  {
-   "objectID": "164618",
-   "title": [
-    {
-     "value": "Tesch Riesling Krone Nahe 2024",
-     "score": 1
-    }
-   ],
-   "field_vintage": 2024,
-   "field_grapes": [
-    "Riesling"
-   ],
-   "price_table": {
-    "def": 6,
-    "unit": "fl.",
-    "pricings": [
-     {
-      "ex": 207.96,
-      "inc": 259.95,
-      "min": 1,
-      "max": 5,
-      "discount": []
-     },
-     {
-      "ex": 179.96,
-      "inc": 224.95,
-      "min": 6,
-      "max": -1,
-      "discount": {
-       "price": 99.95,
-       "to": "2027-01-06T23:00:00+00:00"
-      }
-     }
-    ]
-   },
-   "wine_ratings": [
-    {
-     "reviewer": "Robert Parker",
-     "max_rating": "",
-     "rating_label": "",
-     "rating": 94,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "James Suckling",
-     "max_rating": "",
-     "rating_label": "",
-     "rating": 94,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "Mad og Monopolet",
-     "max_rating": "",
-     "rating_label": "",
-     "rating": 94,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "Vinous",
-     "max_rating": "",
-     "rating_label": "",
-     "rating": 93,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "Winewherever, Rasmus Christensen",
-     "max_rating": "",
-     "rating_label": "",
-     "rating": 93,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "Flaskehalsen",
-     "max_rating": "",
-     "rating_label": "",
-     "rating": 93,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "Vin.connaisseur",
-     "max_rating": "",
-     "rating_label": "Value: ★★★★★ 5/6",
-     "rating": 93,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "Vinvalget",
-     "max_rating": "",
-     "rating_label": "",
-     "rating": 93,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "Vinbladet",
-     "max_rating": "",
-     "rating_label": "",
-     "rating": 92,
-     "is_previous_vintage": false
-    },
-    {
-     "reviewer": "Jancis Robinson",
-     "max_rating": "",
-     "rating_label": "17 / 20 Point",
-     "rating": null,
-     "is_previous_vintage": false
-    }
-   ],
-   "tags": [
-    {
-     "icon": "/assets/country_icons/de_round.svg",
-     "altText": "Tyskland",
-     "text": "",
-     "color": "",
-     "type": "country"
-    }
-   ],
-   "commerce_stock_bool": 1,
-   "node_path": "tesch-riesling-krone-nahe-2024",
-   "group": "riesling_de"
   },
   {
    "objectID": "166421",
@@ -2386,6 +2945,90 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "166499",
+   "title": [
+    {
+     "value": "Domaine du Clos des Aumônes Vouvray Brut",
+     "score": 1
+    }
+   ],
+   "field_grapes": [
+    "Chenin Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 159.96,
+      "inc": 199.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 143.96,
+      "inc": 179.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 99.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6/6",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Prisvurdering: ★★★★★ 5 / 6",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "clos-des-aumones-vouvray-sparkling-brut",
+   "group": "loire"
+  },
+  {
    "objectID": "166355",
    "title": [
     {
@@ -2554,6 +3197,169 @@
    "commerce_stock_bool": 1,
    "node_path": "martin-codax-cuatro-pasos-black-bierzo-2021",
    "group": "galicien_bierzo"
+  },
+  {
+   "objectID": "166376",
+   "title": [
+    {
+     "value": "Domaines Schlumberger Riesling Les Princes Abbés 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 175.96,
+      "inc": 219.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 119.96,
+      "inc": 149.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 119.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 91,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-riesling-les-princes-abbes-2023",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166924",
+   "title": [
+    {
+     "value": "Marcel Meyer Gewurztraminer Alsace Grand Cru Ollwiller 2022",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Gewürztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 151.96,
+      "inc": 189.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 123.96,
+      "inc": 154.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 119.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "International Wine Challenge",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Concours Mondial des Féminalise",
+     "max_rating": "",
+     "rating_label": "Gold Medal Winner",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-gewurztraminer-alsace-grand-cru-ollwiller-2022",
+   "group": "alsace"
   },
   {
    "objectID": "166493",
@@ -2759,6 +3565,55 @@
    "commerce_stock_bool": 1,
    "node_path": "prosper-maufoux-hautes-cotes-de-nuits-rouge-vigne-au-roy-2023",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166380",
+   "title": [
+    {
+     "value": "Domaines Schlumberger \"S de Schlumberger\" Alsace",
+     "score": 1
+    }
+   ],
+   "field_grapes": [
+    "Pinot Gris (Pinot Grigio)",
+    "Pinot Noir"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 159.96,
+      "inc": 199.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 119.96,
+      "inc": 149.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 129.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-s-de-schlumberger",
+   "group": "alsace"
   },
   {
    "objectID": "109466",
@@ -3370,6 +4225,91 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "166558",
+   "title": [
+    {
+     "value": "Patrice Moreux Pouilly-Fumé 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Sauvignon Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 167.96,
+      "inc": 209.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 147.96,
+      "inc": 184.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 149.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 (Value for money)",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "patrice-moreux-pouilly-fume-2025",
+   "group": "loire"
+  },
+  {
    "objectID": "167365",
    "title": [
     {
@@ -3534,6 +4474,227 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "166398",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Alsace \"Gewurz\" 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 191.96,
+      "inc": 239.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 143.96,
+      "inc": 179.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 149.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-alsace-gewurztraminer-2024",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166396",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Alsace Riesling 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 191.96,
+      "inc": 239.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 143.96,
+      "inc": 179.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 149.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "BEDSTE KØB – RIESLING FRA ALSACE",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Prisvurdering: ★★★★★ 5 / 6",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-alsace-riesling-2024",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166395",
+   "title": [
+    {
+     "value": "Domaines Barmès-Buecher Alsace 7 Grains 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Pinot Blanc (Pinot Bianco)",
+    "Gewurztraminer",
+    "Pinot Gris (Pinot Grigio)",
+    "Øvrige"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 199.96,
+      "inc": 249.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 159.96,
+      "inc": 199.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 149.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-alsace-7-grains-2024",
+   "group": "alsace"
+  },
+  {
    "objectID": "118379",
    "title": [
     {
@@ -3596,6 +4757,147 @@
    "commerce_stock_bool": 1,
    "node_path": "axel-pauly-niederberg-helden-riesling-spatlese-2024",
    "group": "riesling_de"
+  },
+  {
+   "objectID": "166382",
+   "title": [
+    {
+     "value": "Domaines Schlumberger Riesling Grand Cru Saering 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 199.96,
+      "inc": 249.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 149.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Janice Wang, Master of Wine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Ian D'Agata",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Prisvurdering: ★★★★★ 5 / 6",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Gilbert & Gaillard",
+     "max_rating": "",
+     "rating_label": "DOUBLE GOLD MEDAL",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐4,0",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-riesling-grand-cru-saering-2023",
+   "group": "alsace"
   },
   {
    "objectID": "166480",
@@ -3761,6 +5063,70 @@
    "group": "riesling_de"
   },
   {
+   "objectID": "164673",
+   "title": [
+    {
+     "value": "Vieil Armand Alsace Pinot Noir Rendez-Vous 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Pinot Noir"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 223.96,
+      "inc": 279.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 179.96,
+      "inc": 224.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 154.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,0",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "vieil-armand-alsace-pinot-noir-rendez-vous-2023",
+   "group": "alsace"
+  },
+  {
    "objectID": "32635",
    "title": [
     {
@@ -3917,6 +5283,318 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "166875",
+   "title": [
+    {
+     "value": "Domaine Anita Moulin-à-Vent Haut des Seigneaux 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 159.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★★ 6/6 stjerner (Value for money)",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-moulin-a-vent-haut-des-seigneaux-2025",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "166868",
+   "title": [
+    {
+     "value": "Domaine Anita Fleurie Poncie 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 159.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★  – Imponerende kvalitet til prisen",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 stjerner (Value for money)",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jeb Dunnuck",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-fleurie-poncie-2025",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "166726",
+   "title": [
+    {
+     "value": "Frédéric Champault Sancerre Blanc La Vigne Blanche 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Sauvignon Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 199.96,
+      "inc": 249.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 183.96,
+      "inc": 229.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 159.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Prisvurdering: ★★★★★ 5 / 6",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Gilbert & Gaillard",
+     "max_rating": "",
+     "rating_label": "DOUBLE GOLD WINNER",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "fredric-champault-sancerre-blanc-2025",
+   "group": "loire"
+  },
+  {
+   "objectID": "166557",
+   "title": [
+    {
+     "value": "Patrice Moreux Sancerre Blanc 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Sauvignon Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 183.96,
+      "inc": 229.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 155.96,
+      "inc": 194.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 159.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "patrice-moreux-sancerre-blanc-2025",
+   "group": "loire"
+  },
+  {
    "objectID": "164726",
    "title": [
     {
@@ -4013,6 +5691,70 @@
    "commerce_stock_bool": 1,
    "node_path": "henri-de-villamont-bourgogne-hautes-cotes-de-beaune-2023",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166378",
+   "title": [
+    {
+     "value": "Domaines Schlumberger Gewurztraminer Les Princes Abbes 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 215.96,
+      "inc": 269.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 159.96,
+      "inc": 199.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 159.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Ian D'Agata",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 90,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-gewurztraminer-les-princes-abbes-2023",
+   "group": "alsace"
   },
   {
    "objectID": "167078",
@@ -4164,6 +5906,232 @@
    "group": "riesling_de"
   },
   {
+   "objectID": "164212",
+   "title": [
+    {
+     "value": "Domaine Anita Morgon Château-Gaillard 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 164.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★★ 6 / 6",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "GASTRO",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jyllands Posten",
+     "max_rating": "",
+     "rating_label": "★★★★★",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "GODT KØB",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-morgon-chateau-gaillard-2024",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "164210",
+   "title": [
+    {
+     "value": "Domaine Anita Fleurie Poncie 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 1,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": -1,
+      "discount": {
+       "price": 164.95,
+       "to": "2080-01-01T00:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-fleurie-poncie-2024",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "109391",
+   "title": [
+    {
+     "value": "Domaine Anita Chénas Cuvée P'tit Co Les Brureaux 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 164.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Michael Godel",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "David Lawrason",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "John Szabo, Master Sommelier",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine-Searcher",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-chenas-cuvee-p-tit-co-les-brureaux-2023",
+   "group": "beaujolais"
+  },
+  {
    "objectID": "21128",
    "title": [
     {
@@ -4240,6 +6208,84 @@
    "commerce_stock_bool": 1,
    "node_path": "schmitt-sohne-ice-wine-2020",
    "group": "riesling_de"
+  },
+  {
+   "objectID": "166871",
+   "title": [
+    {
+     "value": "Domaine Anita Morgon Château-Gaillard 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 169.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 stjerner (Value for money)",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jeb Dunnuck",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-morgon-chateau-gaillard-2025",
+   "group": "beaujolais"
   },
   {
    "objectID": "164617",
@@ -4475,6 +6521,148 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "166111",
+   "title": [
+    {
+     "value": "Prosper Maufoux (Domaine) Hautes-Côtes de Beaune Blanc 2021",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Chardonnay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 223.96,
+      "inc": 279.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 199.96,
+      "inc": 249.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 169.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "prosper-maufoux-domaine-hautes-cotes-de-beaune-blanc-2021",
+   "group": "bourgogne"
+  },
+  {
+   "objectID": "109392",
+   "title": [
+    {
+     "value": "Domaine Anita Chénas Les Brureaux 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 247.96,
+      "inc": 309.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 203.96,
+      "inc": 254.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 174.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine-Searcher",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-chenas-premium-les-brureaux-2023",
+   "group": "beaujolais"
+  },
+  {
    "objectID": "32629",
    "title": [
     {
@@ -4574,6 +6762,184 @@
    "group": "riesling_de"
   },
   {
+   "objectID": "164392",
+   "title": [
+    {
+     "value": "Marcel Meyer Alsace Gewurztraminer Vendanges Tardives 2020",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Gewürztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 231.96,
+      "inc": 289.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 187.96,
+      "inc": 234.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 174.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "GODT KØB",
+     "rating": 92,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-gewurztrauminer-late-harvest-2020",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166873",
+   "title": [
+    {
+     "value": "Domaine Anita Moulin-à-Vent Trés Vieilles Vignes Les Caves 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 179.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-moulin-a-vent-tres-vieilles-vignes-les-caves-2025",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "166867",
+   "title": [
+    {
+     "value": "Domaine Anita Chénas Les Brureaux 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 247.96,
+      "inc": 309.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 203.96,
+      "inc": 254.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 179.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-chenas-les-brureaux-2025",
+   "group": "beaujolais"
+  },
+  {
    "objectID": "166616",
    "title": [
     {
@@ -4670,6 +7036,55 @@
    "commerce_stock_bool": 1,
    "node_path": "domaine-chavet-pouilly-fuisse-2025",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166503",
+   "title": [
+    {
+     "value": "Frédéric Champault Sancerre Rouge 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Pinot Noir"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 199.96,
+      "inc": 249.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 183.96,
+      "inc": 229.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 179.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-barbotaine-sancerre-rouge-2024",
+   "group": "loire"
   },
   {
    "objectID": "166359",
@@ -4933,6 +7348,55 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "164211",
+   "title": [
+    {
+     "value": "Domaine Anita Fleurie Les Moriers 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 184.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-fleurie-les-moriers-2024",
+   "group": "beaujolais"
+  },
+  {
    "objectID": "118262",
    "title": [
     {
@@ -4988,6 +7452,282 @@
    "commerce_stock_bool": 1,
    "node_path": "tesch-riesling-rothenberg-nahe-2023",
    "group": "riesling_de"
+  },
+  {
+   "objectID": "90077",
+   "title": [
+    {
+     "value": "Domaine Anita Morgon Château-Gaillard 2022",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 184.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "DE BEDSTE FRA BEAUJOLAIS",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "91+ Point",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "92+ Point",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine-Searcher",
+     "max_rating": "",
+     "rating_label": "BEAUJOLAIS 2022 | Vintage quality: Excellent",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-morgon-chateau-gaillard-2022",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "164396",
+   "title": [
+    {
+     "value": "Marcel Meyer Alsace Pinot Gris Vendanges Tardives 2017",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2017,
+   "field_grapes": [
+    "Pinot Gris (Pinot Grigio)"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 223.96,
+      "inc": 279.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 179.96,
+      "inc": 224.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 184.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Din VinGuide",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Andreas Larsson, Tasted",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "marcel-meyer-pinot-gris-late-harvest-2017",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166866",
+   "title": [
+    {
+     "value": "Domaine Anita Moulin-à-Vent Reine de Nuit-Aux Caves 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 247.96,
+      "inc": 309.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 203.96,
+      "inc": 254.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 189.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Danishwinetaster",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/5 (Value for money)",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 stjerner (Value for money)",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jeb Dunnuck",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-moulin-a-vent-reine-de-nuit-aux-caves-2025",
+   "group": "beaujolais"
   },
   {
    "objectID": "166433",
@@ -5173,6 +7913,219 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "166401",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Pinot Blanc Rosenberg 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Pinot Blanc (Pinot Bianco)"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 195,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 92,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-rosenberg-pinot-blanc-2023",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166872",
+   "title": [
+    {
+     "value": "Domaine Anita Morgon Le Clachet 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 263.96,
+      "inc": 329.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 211.96,
+      "inc": 264.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 199.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★★ 6/6 stjerner (Value for money)",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-morgon-le-clachet-2025",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "166869",
+   "title": [
+    {
+     "value": "Domaine Anita Fleurie Les Moriers 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 207.96,
+      "inc": 259.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 163.96,
+      "inc": 204.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 199.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 stjerner (Value for money)",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-fleurie-les-moriers-2025",
+   "group": "beaujolais"
+  },
+  {
    "objectID": "166648",
    "title": [
     {
@@ -5251,6 +8204,70 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "167323",
+   "title": [
+    {
+     "value": "Patrice Moreux Pouilly-Fumé Corty Artisan Silex 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Sauvignon Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 231.96,
+      "inc": 289.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 203.96,
+      "inc": 254.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 199.95,
+       "to": "2026-12-31T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 (Value)",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "patrice-moreux-pouilly-fume-corty-artisan-silex-2024",
+   "group": "loire"
+  },
+  {
    "objectID": "167121",
    "title": [
     {
@@ -5306,6 +8323,190 @@
    "commerce_stock_bool": 1,
    "node_path": "domaine-pascal-renaud-pouilly-fuisse-vv-2024",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166498",
+   "title": [
+    {
+     "value": "Roger & Christophe Moreux Sancerre Rouge Caractère 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Pinot Noir"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 199.96,
+      "inc": 249.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 183.96,
+      "inc": 229.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 199.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,0",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-moreux-sancerre-rouge-2024",
+   "group": "loire"
+  },
+  {
+   "objectID": "166402",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Rosenberg Riesling 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 199.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Janice Wang, Master of Wine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Prisvurdering: ★★★★★★ 6 / 6",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "BEDSTE VINE – RIESLING FRA ALSACE",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "BEDSTE KØB – RIESLING FRA ALSACE",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-rosenberg-riesling-2024",
+   "group": "alsace"
   },
   {
    "objectID": "166760",
@@ -5575,6 +8776,105 @@
    "commerce_stock_bool": 1,
    "node_path": "axel-pauly-niederberg-helden-riesling-auslese-2023-37-5-cl",
    "group": "riesling_de"
+  },
+  {
+   "objectID": "90074",
+   "title": [
+    {
+     "value": "Domaine Anita Chénas Les Brureaux 2022",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 247.96,
+      "inc": 309.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 203.96,
+      "inc": 254.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 199.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "DE BEDSTE FRA BEAUJOLAIS",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Rolf Madsen, Vinexpressen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine-Searcher",
+     "max_rating": "",
+     "rating_label": "BEAUJOLAIS 2022 | Vintage quality: Excellent",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-chenas-premium-les-brureaux-2022",
+   "group": "beaujolais"
   },
   {
    "objectID": "166766",
@@ -6121,6 +9421,413 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "166400",
+   "title": [
+    {
+     "value": "Barmes-Buecher Rosenberg Sylvaner 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Sylvaner"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 219.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 91,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-rosenberg-sylvaner-2024",
+   "group": "alsace"
+  },
+  {
+   "objectID": "164215",
+   "title": [
+    {
+     "value": "Domaine Anita Moulin-à-Vent La Rochelle 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 219.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 98,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-moulin-a-vent-la-rochelle-2024",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "166408",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Filigrane 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Pinot Blanc (Pinot Bianco)",
+    "Sylvaner"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 219.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "La Revue du Vin de France",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-filigrane-pinot-blanc-2023",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166404",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Rosenberg Gewurztraminer 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 219.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-rosenberg-gewurztraminer-2023",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166403",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Pinot Gris Rosenberg 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Pinot Gris (Pinot Grigio)"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 219.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "La Revue du Vin de France",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "The Real Review",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-rosenberg-pinot-gris-2023",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166399",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Alsace MUE 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Gewurztraminer",
+    "Pinot Gris (Pinot Grigio)"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 219.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-alsace-mue-2023",
+   "group": "alsace"
+  },
+  {
    "objectID": "166818",
    "title": [
     {
@@ -6603,6 +10310,219 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "166415",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Pinot Noir Coteaux Calcaire 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Pinot Noir"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 319.96,
+      "inc": 399.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 263.96,
+      "inc": 329.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 229.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-coteaux-calcaire-pinot-noir-2024",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166556",
+   "title": [
+    {
+     "value": "Patrice Moreux Pouilly-Fume Corty Artisan Loge Aux Moines Monopole 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Sauvignon Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 299.96,
+      "inc": 374.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 229.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Decanter",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Jancis Robinson",
+     "max_rating": "",
+     "rating_label": "17,5/20 Points",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "patrice-moreux-pouilly-fume-corty-artisan-loge-aux-moines-monopole-2023",
+   "group": "loire"
+  },
+  {
+   "objectID": "167126",
+   "title": [
+    {
+     "value": "Domaine Pascal Renaud Pouilly-Fuissé 1'er Cru \"Aux Bouthières\" 2022",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Chardonnay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 343.96,
+      "inc": 429.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 263.96,
+      "inc": 329.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 229.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "★★★★★ 5/6 (Value)",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-pascal-renaud-pouilly-fuisse-1-er-cru-aux-bouthieres-2022",
+   "group": "bourgogne"
+  },
+  {
    "objectID": "166767",
    "title": [
     {
@@ -6699,6 +10619,70 @@
    "commerce_stock_bool": 1,
    "node_path": "henri-de-villamont-auxey-duresses-la-canee-2020",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166393",
+   "title": [
+    {
+     "value": "Domaines Schlumberger Gewurztraminer Vendanges Tardives Cuvée Christine 2020 - 37,5 CL",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 319.96,
+      "inc": 399.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 239.96,
+      "inc": 299.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 229.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Ian D'Agata",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐4,3",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-gewurztraminer-vendanges-tardives-cuvee-christine-2020",
+   "group": "alsace"
   },
   {
    "objectID": "164454",
@@ -6828,6 +10812,127 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "166876",
+   "title": [
+    {
+     "value": "Domaine Anita Moulin-à-Vent La Rochelle 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 327.96,
+      "inc": 409.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 283.96,
+      "inc": 354.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 249.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 98,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,1",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-moulin-a-vent-la-rochelle-2025",
+   "group": "beaujolais"
+  },
+  {
+   "objectID": "166874",
+   "title": [
+    {
+     "value": "Domaine Anita Moulin-à-Vent Cœur de Vigneronne – Aux Caves 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 287.96,
+      "inc": 359.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 243.96,
+      "inc": 304.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 249.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 98,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-moulin-a-vent-coeur-de-vigneronne-aux-caves-2025",
+   "group": "beaujolais"
+  },
+  {
    "objectID": "166800",
    "title": [
     {
@@ -6948,6 +11053,91 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "166615",
+   "title": [
+    {
+     "value": "Bertrand de Monceny Pouilly-Fuissé 1er Cru 2025",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Chardonnay"
+   ],
+   "price_table": {
+    "def": 1,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 407.96,
+      "inc": 509.95,
+      "min": 1,
+      "max": -1,
+      "discount": {
+       "price": 249.95,
+       "to": "2080-01-01T00:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Dorthe Kristine",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Mad og Monopolet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "bertrand-de-monceny-pouilly-fuisse-1er-cru-sur-la-roche-2025",
+   "group": "bourgogne"
+  },
+  {
    "objectID": "166704",
    "title": [
     {
@@ -6995,6 +11185,70 @@
    "commerce_stock_bool": 1,
    "node_path": "domaine-geantet-pansiot-hautes-cotes-de-nuits-2024",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166405",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Alsace Riesling Leimental 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 319.96,
+      "inc": 399.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 249.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "BEDSTE KØB – RIESLING FRA ALSACE",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-leimental-riesling-2024",
+   "group": "alsace"
   },
   {
    "objectID": "167125",
@@ -8396,6 +12650,169 @@
    "group": "etna"
   },
   {
+   "objectID": "166387",
+   "title": [
+    {
+     "value": "Domaines Schlumberger Gewurztraminer Grand Cru Kessler 2021",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2021,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 319.96,
+      "inc": 399.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 263.96,
+      "inc": 329.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 269.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Gilbert & Gaillard",
+     "max_rating": "",
+     "rating_label": "DOUBLE GOLD MEDAL",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-gewurztraminer-grand-cru-kessler-2021",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166385",
+   "title": [
+    {
+     "value": "Domaines Schlumberger Riesling Grand Cru Kessler 2020",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2020,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 319.96,
+      "inc": 399.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 263.96,
+      "inc": 329.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 269.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinonyme",
+     "max_rating": "",
+     "rating_label": "Prisvurdering: ★★★★★★ 6 / 6",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "★★★★★ – Imponerende kvalitet til prisen",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Ian D'Agata",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vin.connaisseur",
+     "max_rating": "",
+     "rating_label": "Value: ★★★★★ 5/6",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-riesling-grand-cru-kessler-2020",
+   "group": "alsace"
+  },
+  {
    "objectID": "118305",
    "title": [
     {
@@ -9059,6 +13476,154 @@
    "commerce_stock_bool": 1,
    "node_path": "prosper-maufoux-rully-1er-cru-gresigny-2024",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166407",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Clos Sand Riesling 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 359.96,
+      "inc": 449.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 319.96,
+      "inc": 399.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "BEDSTE VINE – RIESLING FRA ALSACE",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "BEDSTE KØB – RIESLING FRA ALSACE",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-clos-sand-riesling-2024",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166406",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Clos Sand Pinot Blanc 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Pinot Blanc (Pinot Bianco)"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 359.96,
+      "inc": 449.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 319.96,
+      "inc": 399.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-sand-pinot-blanc-2024",
+   "group": "alsace"
   },
   {
    "objectID": "166199",
@@ -9917,6 +14482,63 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "166388",
+   "title": [
+    {
+     "value": "Schlumberger Gewurztraminer Grand Cru Kitterle 2015",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2015,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 359.96,
+      "inc": 449.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 279.96,
+      "inc": 349.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 299.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-gewurztraminer-grand-cru-kitterle-2015",
+   "group": "alsace"
+  },
+  {
    "objectID": "13902",
    "title": [
     {
@@ -10000,6 +14622,84 @@
    "commerce_stock_bool": 1,
    "node_path": "broccardo-barolo-san-giovanni-2018",
    "group": "nebbiolo"
+  },
+  {
+   "objectID": "108632",
+   "title": [
+    {
+     "value": "Patrice Moreux Pouilly-Fume Corty Artisan Terrasses 2022",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Sauvignon Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 407.96,
+      "inc": 509.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 371.96,
+      "inc": 464.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 324.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Winewherever, Rasmus Christensen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Wine Spectator",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "patrice-moreux-pouilly-fume-corty-artisan-terrasses-2022",
+   "group": "loire"
   },
   {
    "objectID": "164329",
@@ -11071,6 +15771,63 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "164435",
+   "title": [
+    {
+     "value": "Patrice Moreux Pouilly-Fume Corty Artisan Terrasses 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Sauvignon Blanc"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 407.96,
+      "inc": 509.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 371.96,
+      "inc": 464.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 359.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "patrice-moreux-pouilly-fume-corty-artisan-terrasses-2023",
+   "group": "loire"
+  },
+  {
    "objectID": "21144",
    "title": [
     {
@@ -11318,6 +16075,212 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "166411",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Grand Cru Steingrubler Riesling 2024",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 479.96,
+      "inc": 599.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 399.96,
+      "inc": 499.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 369.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "TOP 4 BEDSTE VINE – RIESLING FRA ALSACE",
+     "rating": 96,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-grand-cru-steingrubler-riesling-2024",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166413",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Grand Cru Pfersigberg Gewurztraminer 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 479.96,
+      "inc": 599.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 399.96,
+      "inc": 499.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 369.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-grand-cru-pfersigberg-gewurztraminer-2023",
+   "group": "alsace"
+  },
+  {
+   "objectID": "166412",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Grand Cru Steingrubler Gewurztraminer 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 479.96,
+      "inc": 599.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 399.96,
+      "inc": 499.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 369.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 97,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-grand-cru-steingrubler-gewurztraminer-2023",
+   "group": "alsace"
+  },
+  {
    "objectID": "166775",
    "title": [
     {
@@ -11549,6 +16512,77 @@
    "commerce_stock_bool": 1,
    "node_path": "manzone-barolo-docg-bricat-2019",
    "group": "nebbiolo"
+  },
+  {
+   "objectID": "166416",
+   "title": [
+    {
+     "value": "Barmes-Buecher Leimental Riesling Vendanges Tardives 2015 50 cl",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2015,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 479.96,
+      "inc": 599.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 399.96,
+      "inc": 499.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 369.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 93,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-leimental-riesling-vendanges-tardives-2015",
+   "group": "alsace"
   },
   {
    "objectID": "118457",
@@ -12379,6 +17413,84 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "166410",
+   "title": [
+    {
+     "value": "Domaine Barmès-Buecher Gewurztraminer Grand Cru Hengst 2023",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2023,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 479.96,
+      "inc": 599.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 399.96,
+      "inc": 499.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 399.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 98,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "La Revue du Vin de France",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    },
+    {
+     "icon": "",
+     "altText": "",
+     "text": "Økologisk",
+     "color": "green",
+     "type": "organic"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "barmes-buecher-grand-cru-hengst-gewurztraminer-2023",
+   "group": "alsace"
+  },
+  {
    "objectID": "166324",
    "title": [
     {
@@ -12553,6 +17665,70 @@
    "commerce_stock_bool": 1,
    "node_path": "beaune-1er-cru-les-montrevenots-2022",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "166392",
+   "title": [
+    {
+     "value": "Domaines Schlumberger Gewurztraminer Vendanges Tardives Cuvée Christine 2022",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Gewurztraminer"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 479.96,
+      "inc": 599.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 399.96,
+      "inc": 499.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 399.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Vinous",
+     "max_rating": "",
+     "rating_label": "93-95 points",
+     "rating": null,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐4,3",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-gewurztraminer-vendanges-tardives-cuvee-christine-2022",
+   "group": "alsace"
   },
   {
    "objectID": "166778",
@@ -12743,6 +17919,91 @@
    "commerce_stock_bool": 1,
    "node_path": "damilano-barolo-docg-del-comune-di-serralunga-d-alba-2020",
    "group": "nebbiolo"
+  },
+  {
+   "objectID": "166389",
+   "title": [
+    {
+     "value": "Domaines Schlumberger Riesling Grand Cru Kitterlé 2019",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2019,
+   "field_grapes": [
+    "Riesling"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 479.96,
+      "inc": 599.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 399.96,
+      "inc": 499.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 399.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinbladet",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Robert Parker",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vinum",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "René Langdahl",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 94,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "schlumberger-riesling-grand-cru-kitterle-2019",
+   "group": "alsace"
   },
   {
    "objectID": "118444",
@@ -13848,6 +19109,77 @@
    ],
    "commerce_stock_bool": 1,
    "node_path": "pommard-1er-cru-argillieres-2022",
+   "group": "bourgogne"
+  },
+  {
+   "objectID": "109338",
+   "title": [
+    {
+     "value": "Domaine Michel Rebourgeon Pommard Cuvee William 2022",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Pinot Noir"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 567.96,
+      "inc": 709.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 483.96,
+      "inc": 604.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 449.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Houlberg",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Flaskehalsen",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    },
+    {
+     "reviewer": "Vivino",
+     "max_rating": "",
+     "rating_label": "⭐ 4,2",
+     "rating": null,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "michel-rebourgeon-pommard-cuvee-william-2022",
    "group": "bourgogne"
   },
   {
@@ -16137,6 +21469,63 @@
    "group": "bourgogne"
   },
   {
+   "objectID": "166870",
+   "title": [
+    {
+     "value": "Domaine Anita Morgon Anthologie 2025 Magnum",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2025,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 807.96,
+      "inc": 1009.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 643.96,
+      "inc": 804.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 599.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 95,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-morgon-anthologie-2025-magnum",
+   "group": "beaujolais"
+  },
+  {
    "objectID": "166763",
    "title": [
     {
@@ -16654,6 +22043,55 @@
    "group": "nebbiolo"
   },
   {
+   "objectID": "164208",
+   "title": [
+    {
+     "value": "Domaine Anita Morgon Anthologie 2024 Magnum",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2024,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 807.96,
+      "inc": 1009.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 643.96,
+      "inc": 804.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 604.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-morgon-anthologie-2024-magnum",
+   "group": "beaujolais"
+  },
+  {
    "objectID": "164573",
    "title": [
     {
@@ -16907,6 +22345,63 @@
    "commerce_stock_bool": 1,
    "node_path": "domaine-michel-rebourgeon-volnay-1-er-cru-carelle-sous-la-chapelle-2022",
    "group": "bourgogne"
+  },
+  {
+   "objectID": "109403",
+   "title": [
+    {
+     "value": "Domaine Anita Morgon Anthologie 2022 Magnum",
+     "score": 1
+    }
+   ],
+   "field_vintage": 2022,
+   "field_grapes": [
+    "Gamay"
+   ],
+   "price_table": {
+    "def": 6,
+    "unit": "fl.",
+    "pricings": [
+     {
+      "ex": 807.96,
+      "inc": 1009.95,
+      "min": 1,
+      "max": 5,
+      "discount": []
+     },
+     {
+      "ex": 643.96,
+      "inc": 804.95,
+      "min": 6,
+      "max": -1,
+      "discount": {
+       "price": 604.95,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "James Suckling",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "domaine-anita-morgon-anthologie-2022-magnum",
+   "group": "beaujolais"
   },
   {
    "objectID": "81762",
@@ -19365,6 +24860,55 @@
    "commerce_stock_bool": 1,
    "node_path": "tesch-riesling-lohrer-berg-vintage-box",
    "group": "riesling_de"
+  },
+  {
+   "objectID": "82108",
+   "title": [
+    {
+     "value": "Hvid Bourgogne smagekasse",
+     "score": 1
+    }
+   ],
+   "field_grapes": [
+    "Chardonnay"
+   ],
+   "price_table": {
+    "def": 1,
+    "unit": "ks.",
+    "pricings": [
+     {
+      "ex": 1495.76,
+      "inc": 1869.7,
+      "min": 1,
+      "max": -1,
+      "discount": {
+       "price": 982.7,
+       "to": "2027-01-06T23:00:00+00:00"
+      }
+     }
+    ]
+   },
+   "wine_ratings": [
+    {
+     "reviewer": "Højeste rating",
+     "max_rating": "",
+     "rating_label": "",
+     "rating": 96,
+     "is_previous_vintage": false
+    }
+   ],
+   "tags": [
+    {
+     "icon": "/assets/country_icons/fr_round.svg",
+     "altText": "Frankrig",
+     "text": "",
+     "color": "",
+     "type": "country"
+    }
+   ],
+   "commerce_stock_bool": 1,
+   "node_path": "hvid-bourgogne-smagekasse",
+   "group": "bourgogne"
   },
   {
    "objectID": "166447",
@@ -21982,18 +27526,18 @@
   {
    "variant": "netvaerk",
    "url": "https://www.supervin.dk/vin?Products_dk%5Btoggle%5D%5Bon_discount%5D=true",
-   "count": 1602,
-   "total": 1602,
+   "count": 1610,
+   "total": 1610,
    "responses": 34,
    "params": "attributesToHighlight=%5B%5D&attributesToRetrieve=%5B%22objectID%22%2C%22title%22%2C%22node_path%22%2C%22product_image_large%22%2C%22body_short%22%2C%22tags%22%2C%22badge_html%22%2C%22product_image_badge%22%2C%22price_table%22%2C%22hide_price_table%22%2C%22field_cta_hide_price%22%2C%22suggested_retail_price%22%2C%22saving_potential%22%2C%22show_discount%22%2C%22top_cta%22%2C%22commerce_stock_bool%22%2C%22field_cta_link%3Aurl%22%2C%22field_cta_link%3Atitle%22%2C%22field_is_b2b%22%2C%22field_type%22%2C%22product_sku%22%2C%22visma_id%22%2C%22wine_ratings%22%2C%22energy_label%22%2C%22energy_label_",
    "groups": [
     {
      "params": "attributesToHighlight=%5B%5D&attributesToRetrieve=%5B%22objectID%22%2C%22title%22%2C%22node_path%22%2C%22product_image_large%22%2C%22body_short%22%2C%22tags%22%2C%22badge_html%22%2C%22product_image_badge%22%2C%22price_table%22%2C%22hide_price_table%22%2C%22field_cta_hide_price%22%2C%22suggested_reta",
-     "nbHits": 1602,
-     "count": 1602
+     "nbHits": 1610,
+     "count": 1610
     }
    ]
   }
  ],
- "count_all": 1602
+ "count_all": 1610
 }

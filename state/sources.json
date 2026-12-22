@@ -17,5 +17,22 @@
  "philipson_piemonte.json": "2026-12-11",
  "philipson_tyskland.json": "2026-12-11",
  "philipson_jura.json": "2026-12-11",
- "loegismose_bourgogne.json": "2026-12-11"
+ "loegismose_bourgogne.json": "2026-12-11",
+ "jyskvin_beaujolais.json": "2026-12-22",
+ "jyskvin_alsace.json": "2026-12-22",
+ "jyskvin_fransk_hvid.json": "2026-12-22",
+ "jyskvin_fransk_roed.json": "2026-12-22",
+ "uhrskov_alsace.json": "2026-12-22",
+ "theis_beaujolais.json": "2026-12-22",
+ "theis_alsace.json": "2026-12-22",
+ "theis_loire_hvid.json": "2026-12-22",
+ "philipson_loire_hvid.json": "2026-12-22",
+ "philipson_alsace.json": "2026-12-22",
+ "loegismose_beaujolais.json": "2026-12-22",
+ "loegismose_loire.json": "2026-12-22",
+ "vinova.json": "2026-12-22",
+ "bichel.json": "2026-12-22",
+ "gruppe:alsace": "2026-12-22",
+ "gruppe:loire": "2026-12-22",
+ "gruppe:beaujolais": "2026-12-22"
 }

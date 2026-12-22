@@ -25,17 +25,34 @@
    "galicien_bierzo": {
     "navn": "Bierzo/Galicien",
     "loft": 250
+   },
+   "loire": {
+    "navn": "Loire",
+    "loft": 250
+   },
+   "beaujolais": {
+    "navn": "Beaujolais",
+    "loft": 250
+   },
+   "alsace": {
+    "navn": "Alsace",
+    "loft": 250
    }
   },
   "fald_1_3_fl": 0.15,
   "fald_6_fl": 0.2,
   "historik_dage": 14,
-  "billigst_dk": 0.15
+  "billigst_dk": 0.15,
+  "kun_langdahl_anbefalede": [
+   "alsace",
+   "beaujolais",
+   "loire"
+  ]
  },
  "kilder": {
   "supervin.json": {
    "ok": true,
-   "vine": 321,
+   "vine": 398,
    "overvaaget_siden": "2026-11-24"
   },
   "jyskvin_tilbud.json": {
@@ -70,7 +87,7 @@
   },
   "laudrup.json": {
    "ok": true,
-   "vine": 19,
+   "vine": 21,
    "overvaaget_siden": "2026-11-24"
   },
   "theis_tilbud.json": {
@@ -100,12 +117,12 @@
   },
   "philipson_tilbud.json": {
    "ok": true,
-   "vine": 1,
+   "vine": 0,
    "overvaaget_siden": "2026-12-11"
   },
   "philipson_bourgogne.json": {
-   "ok": false,
-   "vine": 0,
+   "ok": true,
+   "vine": 19,
    "overvaaget_siden": "2026-12-11"
   },
   "philipson_piemonte.json": {
@@ -127,6 +144,76 @@
    "ok": true,
    "vine": 224,
    "overvaaget_siden": "2026-12-11"
+  },
+  "jyskvin_beaujolais.json": {
+   "ok": true,
+   "vine": 14,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "jyskvin_alsace.json": {
+   "ok": true,
+   "vine": 11,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "jyskvin_fransk_hvid.json": {
+   "ok": true,
+   "vine": 10,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "jyskvin_fransk_roed.json": {
+   "ok": true,
+   "vine": 1,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "uhrskov_alsace.json": {
+   "ok": true,
+   "vine": 16,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "theis_beaujolais.json": {
+   "ok": true,
+   "vine": 4,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "theis_alsace.json": {
+   "ok": true,
+   "vine": 7,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "theis_loire_hvid.json": {
+   "ok": true,
+   "vine": 15,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "philipson_loire_hvid.json": {
+   "ok": true,
+   "vine": 41,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "philipson_alsace.json": {
+   "ok": true,
+   "vine": 44,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "loegismose_beaujolais.json": {
+   "ok": true,
+   "vine": 43,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "loegismose_loire.json": {
+   "ok": true,
+   "vine": 55,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "vinova.json": {
+   "ok": true,
+   "vine": 226,
+   "overvaaget_siden": "2026-12-22"
+  },
+  "bichel.json": {
+   "ok": true,
+   "vine": 78,
+   "overvaaget_siden": "2026-12-22"
   }
  },
  "candidates": []
