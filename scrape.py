@@ -91,21 +91,27 @@ JYSK_PAGES = {                              # snapshot-navn -> (side, gruppe-hin
     "jyskvin_alsace": ("alsace-vine", "alsace"),
     "jyskvin_fransk_hvid": ("fransk-hvidvin", "loire_ord"),
     "jyskvin_fransk_roed": ("fransk-roedvin", "loire_ord"),
+    "jyskvin_tysk_roed": ("tysk-roedvin", "tysk_roed"),
 }
 UHRSKOV_ALSACE = ("https://www.uhrskov-vine.dk/produkter/vin/hvidvin/frankrig-hvidvin/alsace-hvidvin"
                   + UHRSKOV_LIST_QS)
+# Tysk Spätburgunder: Theis har ingen tysk rødvinsside, så hele Tyskland hentes, og watch.py beholder de røde.
+UHRSKOV_TYSK_ROED = "https://www.uhrskov-vine.dk/produkter/vin/roedvin/tyskland-roedvin" + UHRSKOV_LIST_QS
 THEIS_COLLECTIONS.update({
+    "theis_tyskland": "tyskland",
     "theis_beaujolais": "beaujolais",
     "theis_alsace": "alsace-vin",
     "theis_loire_hvid": "hvidvin-fra-loire",
 })
 PHILIPSON.update({                          # Philipsons Beaujolais-side viser ingen vine
     "philipson_loire_hvid": "https://philipsonwine.com/vin/hvidvin/omraader/loire",
+    "philipson_tysk_roed": "https://philipsonwine.com/vin/roedvin/lande/tyskland",
     "philipson_alsace": "https://philipsonwine.com/vin/alle-vine/omraader/alsace",
 })
 LOEGISMOSE.update({
     "loegismose_beaujolais": "https://www.loegismose.dk/vin/omraader/beaujolais/",
     "loegismose_loire": "https://www.loegismose.dk/vin/omraader/loire/",
+    "loegismose_tyskland": "https://www.loegismose.dk/vin/land/tyskland/",
 })
 # ---------- Vinova og Bichel (dec. 2026) ----------
 # Vinova viser hele sortimentet (ca. 700 vine) på én side.
@@ -765,6 +771,7 @@ def main():
         "laudrup": lambda pg: scrape_shopify_listing(pg, LAUDRUP),
         "vinova": lambda pg: scrape_vinova(pg),
         "bichel": lambda pg: scrape_bichel(pg),
+        "uhrskov_tysk_roed": lambda pg: scrape_magento_listing(pg, UHRSKOV_TYSK_ROED),
         "uhrskov_alsace": lambda pg: scrape_magento_listing(pg, UHRSKOV_ALSACE),
     }
     for name, (path, hint) in JYSK_PAGES.items():

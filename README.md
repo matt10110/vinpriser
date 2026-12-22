@@ -9,6 +9,7 @@ Claude-opgave læser `candidates.json` hver morgen og skriver kun, når der er e
 |---|---|
 | Bourgogne (Pinot Noir, Chardonnay, Aligoté) | 350 kr. |
 | Tysk Riesling | 250 kr. |
+| Tysk Spätburgunder (Pinot Noir) | 250 kr. |
 | Piemonte/Nebbiolo | 250 kr. |
 | Etna | 250 kr. |
 | Jura | 250 kr. |

@@ -23,6 +23,7 @@ STATE = ROOT / "state"
 GROUPS = {
     "bourgogne": {"navn": "Bourgogne", "loft": 350},
     "riesling_de": {"navn": "Tysk Riesling", "loft": 250},
+    "spatburgunder_de": {"navn": "Tysk Spätburgunder", "loft": 250},
     "nebbiolo": {"navn": "Piemonte/Nebbiolo", "loft": 250},
     "etna": {"navn": "Etna", "loft": 250},
     "jura": {"navn": "Jura", "loft": 250},
@@ -34,6 +35,8 @@ GROUPS = {
 # Grupper, hvor en vin kun bliver kandidat, når René Langdahl har anbefalet vinen eller producenten.
 # Prishistorikken føres for alle vine i grupperne.
 KUN_ANBEFALEDE = {"loire", "beaujolais", "alsace"}
+# Grupper, der er kommet til senere end deres kilder: tæller først som "nye" vine efter NEW_AFTER_DAYS dage.
+SENERE_GRUPPER = KUN_ANBEFALEDE | {"spatburgunder_de"}
 # Langdahls franske favoritliste (dec. 2026) for de overvågede grupper; regulære udtryk på norm()-tekst.
 LANGDAHL = {
     "bourgogne": ["piuze", "jules billaud", "lavantureux", "arlaud", "rossignol.?trapet", "gerard mugneret",
@@ -102,7 +105,8 @@ NOT_WINE = ["gavekort", "cremant", "gin ", "whisky", "rom ", "glas ", "kasse med
             "-tema", "-kassen", "blandet kasse", "luksus-", "creme de", "likor", "marc de", "eau de vie"]
 # Jysk Vins kort viser "PRODUCENT, LAND"; druefiltret alene giver også fx australsk Mencía
 JYSK_COUNTRY = {"nebbiolo": "italien", "etna": "italien", "jura": "frankrig", "galicien_bierzo": "spanien",
-                "beaujolais": "frankrig", "alsace": "frankrig", "loire_ord": "frankrig"}
+                "beaujolais": "frankrig", "alsace": "frankrig", "loire_ord": "frankrig",
+                "tysk_roed": "tyskland"}
 
 
 def _has(t, words):
@@ -124,6 +128,13 @@ def french_region(t):
     return None
 
 
+def is_spatburgunder(t):
+    """Tysk Spätburgunder/Pinot Noir som rødvin (norm()-tekst); ikke rosé, sekt eller blanc de noir."""
+    if _word(t, ["rose", "roseva?in", "sekt", "blanc de noirs?", "alkoholfri", "ostrig", "schweiz"]):
+        return False
+    return "spatburgunder" in t or ("pinot noir" in t and _word(t, ["weingut", "kaiserstuhl"] + DE_REGIONS))
+
+
 def langdahl(group, text):
     """"vin", hvis butikken angiver Langdahl ved netop denne vin; "producent", hvis producenten er på listen."""
     t = norm(text)
@@ -137,6 +148,8 @@ def classify_text(text, hint=None):
     t = norm(text)
     if _has(t, NOT_WINE):
         return None
+    if hint == "tysk_roed":        # kategori med tysk rødvin: kun Spätburgunder beholdes
+        return "spatburgunder_de" if is_spatburgunder(t + " tyskland") else None
     if hint == "loire_ord":        # hele fransk hvid-/rødvin hos Jysk Vin: kun Loire beholdes
         return "loire" if french_region(t) == "loire" else None
     if hint == "bourgogne":
@@ -155,6 +168,8 @@ def classify_text(text, hint=None):
     if hint == "tysk":             # kategori med kun tyske vine: Riesling er nok
         if _word(t, ALSACE_WORDS):
             return "alsace"        # Theis har enkelte Alsace-vine i den tyske kategori
+        if is_spatburgunder(t + " tyskland"):
+            return "spatburgunder_de"
         return "riesling_de" if "riesling" in t else None
     if hint in GROUPS:
         return hint
@@ -162,6 +177,9 @@ def classify_text(text, hint=None):
     region = french_region(t)
     if region:
         return region
+    if is_spatburgunder(t):
+        return "spatburgunder_de"
+    t = re.sub(r"\w*burgunder", " ", t)   # Weissburgunder, Grauburgunder m.fl. er ikke Bourgogne
     if _has(t, ETNA_WORDS):
         return "etna"
     if _has(t, GAL_WORDS):
@@ -215,6 +233,10 @@ def classify_supervin(h):
     # Område mangler i de nye data: Bourgogne genkendes så på land + appellation i navnet.
     if area == "bourgogne" or (not area and "frankrig" in country and _has(name, BURG_WORDS)):
         return "bourgogne" if set(grapes) & {"pinot noir", "chardonnay", "aligote"} else None
+    if ("tyskland" in country or not country) and is_spatburgunder(
+            " ".join([where, "tyskland" if country else ""] + grapes)) \
+            and set(grapes) <= {"pinot noir", "spatburgunder"}:
+        return "spatburgunder_de"
     if "riesling" in grapes and (_has(where, DE_REGIONS)):
         return "riesling_de"
     if "nebbiolo" in grapes or _has(where, NEBB_WORDS[1:]):
@@ -494,6 +516,12 @@ SOURCES = {  # snapshot-fil -> (butik, parser)
     "loegismose_loire.json": ("loegismose", lambda d: items_generic(d, "loire")),
     "vinova.json": ("vinova", items_vinova),
     "bichel.json": ("bichel", items_bichel),
+    # Tysk Spätburgunder (dec. 2026)
+    "jyskvin_tysk_roed.json": ("jyskvin", items_jysk),
+    "uhrskov_tysk_roed.json": ("uhrskov", lambda d: items_uhrskov(d, "tysk_roed")),
+    "theis_tyskland.json": ("theis", lambda d: items_generic(d, "tysk_roed")),
+    "philipson_tysk_roed.json": ("philipson", lambda d: items_generic(d, "tysk_roed")),
+    "loegismose_tyskland.json": ("loegismose", lambda d: items_generic(d, "tysk_roed")),
 }
 
 # ---------- samme vin i flere danske butikker ----------
@@ -508,7 +536,7 @@ sicily piemonte piemont galicien galicia france italy germany spain""".split())
 GENERIC = set("""pinot noir chardonnay aligote gamay vieilles vielles vignes vv cuvee premier cru grand
 riesling trocken feinherb kabinett spatlese auslese gutswein ortswein gg grosses gewachs erste lage alte reben
 nebbiolo langhe barolo barbaresco roero alba etna nerello mascalese carricante jura savagnin chardonnay
-mencia godello bierzo ribeira sacra valdeorras sur lie reserve reserva riserva selection tradition
+spatburgunder mencia godello bierzo ribeira sacra valdeorras sur lie reserve reserva riserva selection tradition
 cotes cote nuits beaune villages hautes""".split())
 
 
@@ -637,7 +665,7 @@ def main(date=None):
             seen[f"{shop}|{it['id']}"] = dict(it, shop=shop, src=fname)
 
     # Nye grupper i gamle kilder: vine tæller først som "nye", når gruppen er overvåget i NEW_AFTER_DAYS dage.
-    for g in KUN_ANBEFALEDE:
+    for g in SENERE_GRUPPER:
         if any(it["group"] == g for it in seen.values()):
             sources.setdefault(f"gruppe:{g}", today)
 
