@@ -1,0 +1,208 @@
+diff --git a/README.md b/README.md
+index b3cc8e1..7d4f12e 100644
+--- a/README.md
++++ b/README.md
+@@ -19,6 +19,8 @@ Kilder: Supervins vine på tilbud, Jysk Vins `/vintilbud` (druefiltre), Uhrskovs
+ Nebbiolo, tysk hvidvin og outlet, Laudrups tilbudsliste, Theis Vins tilbudsliste og kategorierne Bourgogne,
+ Piemonte, tysk hvidvin og Spanien (alle sider), Philipson Wines tilbud, Bourgogne, Piemonte, Tyskland og Jura
+ (kun første side: robots.txt spærrer sidenummeret) og Løgismoses Bourgogne (sidens egen "Vis flere"-knap).
++Vinova hentes som hele sortimentet på én side, Bichel kun som udvalgte producentsider (`BICHEL_PRODUCERS`).
++Viser en af dem et bot-tjek, springes butikken over den dag; tjekket forsøges ikke omgået.
+ Adresser, som butikkens robots.txt spærrer, hentes ikke.
+ 
+ Nye butikker giver først prisfald efter 14 dages historik og først `billigst_dk` efter 7 dage.
+diff --git a/scrape.py b/scrape.py
+index f2eeb60..f8f4975 100644
+--- a/scrape.py
++++ b/scrape.py
+@@ -1,11 +1,11 @@
+ #!/usr/bin/env python3
+-"""Dagligt snapshot af tilbud hos Supervin, Jysk Vin, Uhrskov, Laudrup, Theis Vin, Philipson Wine og Løgismose.
++"""Dagligt snapshot af tilbud hos Supervin, Jysk Vin, Uhrskov, Laudrup, Theis Vin, Philipson Wine, Løgismose, Vinova og Bichel.
+ 
+ Indlæser de offentlige lister i en headless Chromium (som en almindelig browser),
+ gemmer produkternes tekst og priser som JSON i snapshots/<dato>/ og skriver en
+ meta.json med antal og eventuelle fejl. Adresser, som butikkens robots.txt spærrer,
+ hentes ikke. watch.py læser bagefter snapshottet og finder nye reelle kup.
+-Én kørsel = ca. 175 sidevisninger fordelt på syv butikker.
++Én kørsel = ca. 180 sidevisninger fordelt på ni butikker.
+ """
+ import datetime
+ import json
+@@ -107,6 +107,18 @@ LOEGISMOSE.update({
+     "loegismose_beaujolais": "https://www.loegismose.dk/vin/omraader/beaujolais/",
+     "loegismose_loire": "https://www.loegismose.dk/vin/omraader/loire/",
+ })
++# ---------- Vinova og Bichel (dec. 2026) ----------
++# Vinova viser hele sortimentet (ca. 700 vine) på én side.
++VINOVA = "https://vinova.dk/shop/"
++# Bichel svarer med et bot-tjek på de bladrede kategorisider, så vi henter kun udvalgte
++# producentsider (én visning hver). Producentside -> gruppe-hint til watch.py.
++BICHEL_PRODUCERS = {
++    "https://bichel.dk/producenten/yannick_amirault_bourgeuil": "loire",
++    "https://bichel.dk/producenten/rossignol_trapet_bourgogne": "bourgogne",
++    "https://bichel.dk/producenten/henri_prudhon_bourgogne": "bourgogne",
++    "https://bichel.dk/producenten/machard_de_gramont_bourgogne": "bourgogne",
++    "https://bichel.dk/producenten/martin_mullen_mosel": "tysk",
++}
+ MORE_BUTTONS = ("Vis mere", "Vis flere", "Indlæs flere", "Se flere", "Hent flere")   # Løgismose: "Vis mere"
+ 
+ HOMEPAGES = {
+@@ -471,6 +483,65 @@ def scrape_jysk_page(page, path, hint):
+     return {"url": url_tpl, "count": len(items), "items": items}
+ 
+ 
++class BotCheck(Exception):
++    pass
++
++
++def goto_checked(page, url):
++    """Som goto, men giver op, hvis butikken viser et bot-tjek, der ikke forsvinder af sig selv.
++    Tjekket forsøges aldrig løst eller omgået; kilden springes bare over den dag."""
++    goto(page, url)
++    for _ in range(8):
++        if not re.search(r"(just a|one) moment", page.title(), re.I):
++            return
++        page.wait_for_timeout(2000)
++    raise BotCheck(f"butikken viser et bot-tjek: {url}")
++
++
++JS_VINOVA_CARDS = """() => [...document.querySelectorAll('a[href*="/vin/"]')]
++  .filter(a => a.querySelector('h2'))
++  .map(a => ({href: a.href.split('?')[0], name: a.querySelector('h2').innerText, text: a.innerText}))"""
++
++
++def scrape_vinova(page):
++    goto_checked(page, VINOVA)
++    page.wait_for_selector('a[href*="/vin/"] h2', timeout=20_000)
++    page.wait_for_timeout(1500)
++    m = re.search(r"Viser (?:alle )?(\d+) resultater", page.evaluate(JS_MAIN_TEXT))
++    items = page.evaluate(JS_VINOVA_CARDS)
++    return {"url": VINOVA, "total_reported": int(m.group(1)) if m else None, "count": len(items), "items": items}
++
++
++# Kortet er den største boks, der kun rummer én "Stykpris ved ..."-tekst. Anmelderpoint kan stå som
++# alt-tekst på billeder og tilføjes derfor efter teksten.
++JS_BICHEL_CARDS = """() => {
++  const re = /Stykpris ved/g, count = n => (n.textContent.match(re) || []).length;
++  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), out = new Map();
++  while (w.nextNode()) {
++    const t = w.currentNode;
++    if (!/Stykpris ved/.test(t.nodeValue) || /SCRIPT|STYLE/.test(t.parentElement.tagName)) continue;
++    let el = t.parentElement;
++    while (el.parentElement && el.parentElement !== document.body && count(el.parentElement) === 1) el = el.parentElement;
++    const a = el.querySelector('a[href*=".html"]');
++    if (!a) continue;
++    const href = a.href.split('?')[0];
++    const alts = [...el.querySelectorAll('img[alt]')].map(i => i.alt).join(' | ');
++    if (!out.has(href)) out.set(href, {href, text: el.innerText, badges: alts});
++  }
++  return [...out.values()];
++}"""
++
++
++def scrape_bichel(page):
++    items = []
++    for url, hint in BICHEL_PRODUCERS.items():
++        goto_checked(page, url)
++        page.wait_for_timeout(1500)
++        items.extend(dict(c, hint=hint) for c in page.evaluate(JS_BICHEL_CARDS))
++        page.wait_for_timeout(2000)
++    return {"url": list(BICHEL_PRODUCERS), "count": len(items), "items": items}
++
++
+ # ---------- robots.txt ----------
+ # Python's urllib.robotparser forstår ikke wildcards (*, $), som fx Shopify bruger,
+ # så reglerne matches her efter samme princip som Google: længste matchende regel vinder,
+@@ -692,6 +763,8 @@ def main():
+         "uhrskov_nebbiolo": lambda pg: scrape_magento_listing(pg, UHRSKOV_NEBBIOLO),
+         "uhrskov_tysk_hvid": lambda pg: scrape_magento_listing(pg, UHRSKOV_TYSK_HVID),
+         "laudrup": lambda pg: scrape_shopify_listing(pg, LAUDRUP),
++        "vinova": lambda pg: scrape_vinova(pg),
++        "bichel": lambda pg: scrape_bichel(pg),
+         "uhrskov_alsace": lambda pg: scrape_magento_listing(pg, UHRSKOV_ALSACE),
+     }
+     for name, (path, hint) in JYSK_PAGES.items():
+diff --git a/watch.py b/watch.py
+index 4e16a5e..b19c3a9 100644
+--- a/watch.py
++++ b/watch.py
+@@ -396,6 +396,69 @@ def items_generic(d, hint=None):
+     return out
+ 
+ 
++# Vinova: "210,00 kr. TILBUD 190 DKK v. 3 fl."  ·  "Den oprindelige pris var: 330,00 kr. ... 230,00 kr."
++# Bichel: "Stykpris ved 6 stk. 180 kr 235" (kampagnepris, enkeltpris)  ·  "Stykpris ved 1 stk. Fra 1,204 kr"
++def _with_year(href, name):
++    """Begge butikker genbruger samme adresse til nye årgange; årgangen gør nøgle og link entydige."""
++    y = re.findall(r"\b(?:19[5-9]\d|20[0-4]\d)\b", name)
++    return f"{href}#{y[-1]}" if y else href
++
++
++def items_vinova(d):
++    out = []
++    for c in d.get("items") or []:
++        t = re.sub(r"\s+", " ", c.get("text") or "")
++        name = re.sub(r"\s+", " ", c.get("name") or "").strip()
++        g, n = classify_text(name), norm(name)
++        # Vinova skriver sjældent "Riesling" ved prädikatsvinene
++        if not g and "weingut" in n and _has(n, ["vollenweider", "kabinett", "spatlese", "auslese"]) \
++                and not _has(n, ["muskateller", "rieslaner", "scheurebe", "gewurz", "burgunder", "silvaner"]):
++            g = "riesling_de"
++        kr = sorted({PX(x) for x in re.findall(NUMX + r"\s*kr", t)})
++        if not g or not kr:
++            continue
++        prices, before = {1: kr[0]}, kr[-1] if len(kr) > 1 else None
++        for p, q in re.findall(r"(\d[\d.]*(?:,\d{2})?)\s*DKK\s*v\.?\s*(\d+)\s*fl", t):
++            prices[int(q)] = P(p)
++            if int(q) <= 3:
++                before = before or prices[1]
++        url = _with_year(c["href"], name)
++        out.append({"id": url, "name": name[:140], "group": g, "rec": langdahl(g, t + " " + name),
++                    "prices": prices, "before": before, "exp": None, "url": url,
++                    "sold_out": "ikke på lager" in t.lower() or "udsolgt" in t.lower()})
++    return out
++
++
++def items_bichel(d):
++    num = r"(\d{1,3}(?:[.,]\d{3})+|\d+)"
++    out = []
++    for c in d.get("items") or []:
++        lines = [x.strip() for x in (c.get("text") or "").splitlines() if x.strip()]
++        t = " ".join(lines)
++        i = next((i for i, x in enumerate(lines) if re.search(r"\| .*\d|^Stykpris ved", x)), None)
++        if not i:
++            continue
++        year = re.match(r"(\d{4}) \|", lines[i])
++        name = lines[i - 1] + (f" {year.group(1)}" if year and year.group(1) not in lines[i - 1] else "")
++        g = classify_text(name, c.get("hint"))
++        m = re.search(r"Stykpris ved (\d+) stk\.?\s*(?:Fra\s*)?" + num + r"\s*(?:kr|DKK)\.?(?:\s*" + num + r"(?![.,]?\d))?", t)
++        if not g or not m:
++            continue
++        q, p = int(m.group(1)), float(re.sub(r"[.,]", "", m.group(2)))
++        one = float(re.sub(r"[.,]", "", m.group(3))) if m.group(3) else None
++        if p < 20:
++            continue
++        prices = {q: p}
++        if one and q > 1:
++            prices[1] = one
++        url = _with_year(c["href"], name)
++        magnum = " Magnum" if "magnum" in lines[i].lower() else ""
++        out.append({"id": url, "name": (name + magnum)[:140], "group": g,
++                    "rec": langdahl(g, f"{t} {c.get('badges') or ''}"),
++                    "prices": prices, "before": one, "exp": None, "url": url, "sold_out": "udsolgt" in t.lower()})
++    return out
++
++
+ SOURCES = {  # snapshot-fil -> (butik, parser)
+     "supervin.json": ("supervin", items_supervin),
+     "jyskvin_tilbud.json": ("jyskvin", items_jysk),
+@@ -429,6 +492,8 @@ SOURCES = {  # snapshot-fil -> (butik, parser)
+     "philipson_alsace.json": ("philipson", lambda d: items_generic(d, "alsace")),
+     "loegismose_beaujolais.json": ("loegismose", lambda d: items_generic(d, "beaujolais")),
+     "loegismose_loire.json": ("loegismose", lambda d: items_generic(d, "loire")),
++    "vinova.json": ("vinova", items_vinova),
++    "bichel.json": ("bichel", items_bichel),
+ }
+ 
+ # ---------- samme vin i flere danske butikker ----------
