@@ -1077,6 +1077,20 @@
 "first": "2026-12-22",
 "since": "2026-12-22"
 },
+"bichel|https://bichel.dk/trarbacher-ungsberg-sp-tburgunder-martin-m-llen.html#2022": {
+"shop": "bichel",
+"src": "bichel.json",
+"name": "Trarbacher Ungsberg Spätburgunder, Martin Müllen 2022",
+"group": "spatburgunder_de",
+"url": "https://bichel.dk/trarbacher-ungsberg-sp-tburgunder-martin-m-llen.html#2022",
+"ps": 429.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "bichel|https://bichel.dk/vosne-roman-e-1-cru-les-gaudichots-gramont.html#2025": {
 "shop": "bichel",
 "src": "bichel.json",
@@ -1330,7 +1344,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/barbaresco-curra-2020-2385936": {
 "shop": "jyskvin",
@@ -1374,7 +1389,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/barbaresco-fausoni-2019-2346236": {
 "shop": "jyskvin",
@@ -1388,7 +1404,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/barbaresco-fausoni-2021-2372636": {
 "shop": "jyskvin",
@@ -1444,7 +1461,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/barbaresco-pajore-2023-2398536": {
 "shop": "jyskvin",
@@ -1614,7 +1632,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/barolo-ginestra-casa-mate-2017-2336436": {
 "shop": "jyskvin",
@@ -1706,7 +1725,7 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 9 ",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 8 ",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
@@ -1863,7 +1882,7 @@
 "jyskvin|https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Bourgogne Blanc Selection 2024 P ET M. JACQUESON, FRANKRIG 239,00 DKK v/3 stk. 269,00 DKK v/1 stk. Tilbud Denne pris udløber om: 6 dage 13 t",
+"name": "Bourgogne Blanc Selection 2024 P ET M. JACQUESON, FRANKRIG 239,00 DKK v/3 stk. 269,00 DKK v/1 stk. Tilbud Denne pris udløber om: 5 dage 17 t",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136",
 "ps": 239.0,
@@ -2018,7 +2037,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/bourgogne-pinot-noir-2024-1623336": {
 "shop": "jyskvin",
@@ -2245,7 +2265,7 @@
 "jyskvin|https://www.jyskvin.dk/chablis-1er-cru-vaillons-vieilles-vignes-2023-1634536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Chablis 1er Cru, Vaillons Vieilles Vign… DOMAINE JULES BILLAUD, FRANKRIG 539,00 DKK v/1 stk. 665,00 DKK Tilbud Denne pris udløber om: 9 dage",
+"name": "Chablis 1er Cru, Vaillons Vieilles Vign… DOMAINE JULES BILLAUD, FRANKRIG 539,00 DKK v/1 stk. 665,00 DKK Tilbud Denne pris udløber om: 8 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/chablis-1er-cru-vaillons-vieilles-vignes-2023-1634536",
 "ps": 539.0,
@@ -2475,7 +2495,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/chassagne-montrachet-cuvee-heritage-2022-1567936": {
 "shop": "jyskvin",
@@ -2489,7 +2510,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/chassagne-montrachet-les-benoites-2023-1587736": {
 "shop": "jyskvin",
@@ -2561,7 +2583,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-15",
-"since": "2026-12-15"
+"since": "2026-12-15",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-nuits-st-georges-1er-cru-d-2018-1532436": {
 "shop": "jyskvin",
@@ -2647,7 +2670,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-15",
-"since": "2026-12-15"
+"since": "2026-12-15",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/christophe-violot-guillemard-volnay-1-cru-les-fremiets-2019-1526036": {
 "shop": "jyskvin",
@@ -2764,6 +2788,20 @@
 "since": "2026-12-05",
 "gone": "2026-12-22"
 },
+"jyskvin|https://www.jyskvin.dk/dom-pinot-noir-2022-4274436": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "96 point Decanter DOM Pinot Noir 2022 WEINGUT FRIES, TYSKLAND 440,00 DKK v/3 stk. 490,00 DKK v/1 stk.",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/dom-pinot-noir-2022-4274436",
+"ps": 440.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "jyskvin|https://www.jyskvin.dk/domaine-de-la-croisee-comtoise-trousseau-les-boutasses-2023-1519636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
@@ -2810,7 +2848,7 @@
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 9 dage 13 timer 2",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 8 dage 17 timer 4",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
@@ -2956,7 +2994,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin 1er Cru Les Champeaux… DOMAINE TORTOCHOT, FRANKRIG 775,00 DKK v/1 stk. 1.055,00 DKK Tilbud Denne pris udløber om: 9 dage 1",
+"name": "Gevrey Chambertin 1er Cru Les Champeaux… DOMAINE TORTOCHOT, FRANKRIG 775,00 DKK v/1 stk. 1.055,00 DKK Tilbud Denne pris udløber om: 8 dage 1",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936",
 "ps": 775.0,
@@ -3043,7 +3081,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Tilbud Denne pris udløber om: 9 dage ",
+"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Udsolgt Denne pris udløber om: 8 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736",
 "ps": 425.0,
@@ -4009,7 +4047,7 @@
 "jyskvin|https://www.jyskvin.dk/morgon-vieilles-vignes-les-delys-1926-2025-1636336": {
 "shop": "jyskvin",
 "src": "jyskvin_beaujolais.json",
-"name": "Morgon, Vieilles Vignes, Les Delys 192… DANIEL BOULAND, FRANKRIG 179,00 DKK v/2 stk. 220,00 DKK v/1 stk. Tilbud Denne pris udløber om: 9 dag",
+"name": "Morgon, Vieilles Vignes, Les Delys 192… DANIEL BOULAND, FRANKRIG 179,00 DKK v/2 stk. 220,00 DKK v/1 stk. Tilbud Denne pris udløber om: 8 dag",
 "group": "beaujolais",
 "url": "https://www.jyskvin.dk/morgon-vieilles-vignes-les-delys-1926-2025-1636336",
 "ps": 179.0,
@@ -4322,7 +4360,7 @@
 "jyskvin|https://www.jyskvin.dk/nuits-saint-georges-les-charmois-cuvee-du-fils-2023-1596736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Nuits Saint Georges, Les Charmois Cuvée… LUDOVIC MARTIN, FRANKRIG 450,00 DKK v/1 stk. 630,00 DKK Tilbud Denne pris udløber om: 9 dage 13 tim",
+"name": "Nuits Saint Georges, Les Charmois Cuvée… LUDOVIC MARTIN, FRANKRIG 450,00 DKK v/1 stk. 630,00 DKK Tilbud Denne pris udløber om: 8 dage 17 tim",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/nuits-saint-georges-les-charmois-cuvee-du-fils-2023-1596736",
 "ps": 450.0,
@@ -4417,6 +4455,20 @@
 "first": "2026-12-22",
 "since": "2026-12-22"
 },
+"jyskvin|https://www.jyskvin.dk/pinot-noir-vom-schiefer-2023-4274236": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "94 point Houlbergs Vinblog 91 point Mosel Fine Wines Vom Schiefer, Pinot Noir 2023 WEINGUT FRIES, TYSKLAND 200,00 DKK v/3 stk. 225,00 DKK v/",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/pinot-noir-vom-schiefer-2023-4274236",
+"ps": 200.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "jyskvin|https://www.jyskvin.dk/pommard-1er-cru-grands-epenots-clos-de-citeaux-2018-1363636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
@@ -4429,7 +4481,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/pommard-1er-cru-les-charmots-2021-1587136": {
 "shop": "jyskvin",
@@ -4678,7 +4731,7 @@
 "jyskvin|https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Pouilly-Fuissé Vieilles Vignes 2023 DOMAINE SEBASTIEN GIROUX, FRANKRIG 229,00 DKK v/1 stk. 299,00 DKK Tilbud Denne pris udløber om: 9 dage 1",
+"name": "Pouilly-Fuissé Vieilles Vignes 2023 DOMAINE SEBASTIEN GIROUX, FRANKRIG 229,00 DKK v/1 stk. 299,00 DKK Tilbud Denne pris udløber om: 8 dage 1",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436",
 "ps": 229.0,
@@ -4972,7 +5025,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/riesling-spatlese-2023-4266036": {
 "shop": "jyskvin",
@@ -5198,7 +5252,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/riesling-trocken-kiedrich-grafenberg-gg-2018-4241936": {
 "shop": "jyskvin",
@@ -5313,7 +5368,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/riesling-trocken-kiedrich-turmberg-2023-4266136": {
 "shop": "jyskvin",
@@ -5959,7 +6015,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/santenay-1-er-cru-rouge-clos-rousseau-2023-1588236": {
 "shop": "jyskvin",
@@ -5978,7 +6035,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay 1er Cru Beaurepaire 2022 DOMAINE SORINE, FRANKRIG 295,00 DKK v/1 stk. 410,00 DKK Tilbud Denne pris udløber om: 9 dage 13 timer 23 m",
+"name": "Santenay 1er Cru Beaurepaire 2022 DOMAINE SORINE, FRANKRIG 295,00 DKK v/1 stk. 410,00 DKK Tilbud Denne pris udløber om: 8 dage 17 timer 41 m",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536",
 "ps": 295.0,
@@ -6050,7 +6107,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 9 da",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 8 da",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
@@ -6064,7 +6121,7 @@
 "jyskvin|https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1623036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Savigny-Les-Beaune, Vieilles Vignes 2024 BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/1 stk. 329,00 DKK Tilbud Denne pris udløber om: 9 dage 13 ti",
+"name": "Savigny-Les-Beaune, Vieilles Vignes 2024 BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/1 stk. 329,00 DKK Tilbud Denne pris udløber om: 8 dage 17 ti",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1623036",
 "ps": 259.0,
@@ -6119,6 +6176,118 @@
 "since": "2026-12-05",
 "gone": "2026-12-22"
 },
+"jyskvin|https://www.jyskvin.dk/spatburgunder-2023-4273536": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "Høj genkøbsfaktor Vinexpressen Vin.connaisseur Spätburgunder 2023 SPINDLER LINDENHOF, TYSKLAND 125,00 DKK v/6 stk. 149,95 DKK v/1 stk.",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/spatburgunder-2023-4273536",
+"ps": 149.95,
+"p6": 125.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"jyskvin|https://www.jyskvin.dk/spatburgunder-achkarren-2024-4278936": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "92 point Vin.connaisseur Din Vin Guide Spätburgunder, Achkarren 2024 WEINGUT MICHEL, TYSKLAND 119,95 DKK v/6 stk. 180,00 DKK v/1 stk. Tilbud",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/spatburgunder-achkarren-2024-4278936",
+"ps": 180.0,
+"p6": 119.95,
+"p12": null,
+"before": null,
+"exp": "2026-12-31",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"jyskvin|https://www.jyskvin.dk/spatburgunder-alte-reben-2024-4281136": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "93 point Houlbergs Vinblog Spätburgunder, Alte Reben 2024 WEINGUT MICHEL, TYSKLAND 159,00 DKK v/6 stk. 229,00 DKK v/1 stk. Tilbud Denne pris",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/spatburgunder-alte-reben-2024-4281136",
+"ps": 229.0,
+"p6": 159.0,
+"p12": null,
+"before": null,
+"exp": "2027-01-04",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"jyskvin|https://www.jyskvin.dk/spatburgunder-hinter-winkeln-gg-2022-4269636": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "Fyens Amtsavis 93+ point Falstaff Spätburgunder Hinter Winkeln GG 2022 WEINGUT MICHEL, TYSKLAND 445,00 DKK v/3 stk. 495,00 DKK v/1 stk.",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/spatburgunder-hinter-winkeln-gg-2022-4269636",
+"ps": 445.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"jyskvin|https://www.jyskvin.dk/spatburgunder-hinter-winkeln-gg-2023-4276536": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "94 point James Suckling 95 point Falstaff Spätburgunder Hinter Winkeln GG 2023 WEINGUT MICHEL, TYSKLAND 445,00 DKK v/3 stk. 495,00 DKK v/1 s",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/spatburgunder-hinter-winkeln-gg-2023-4276536",
+"ps": 445.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"jyskvin|https://www.jyskvin.dk/spatburgunder-schlossberg-gg-2022-4269736": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "94 point Falstaff Spätburgunder, Schlossberg GG 2022 WEINGUT MICHEL, TYSKLAND 535,00 DKK v/3 stk. 595,00 DKK v/1 stk.",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/spatburgunder-schlossberg-gg-2022-4269736",
+"ps": 535.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"jyskvin|https://www.jyskvin.dk/spatburgunder-schlossberg-gg-2023-4276636": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "94 point Falstaff 94 point Vinum Spätburgunder, Schlossberg GG 2023 WEINGUT MICHEL, TYSKLAND 535,00 DKK v/3 stk. 595,00 DKK v/1 stk.",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/spatburgunder-schlossberg-gg-2023-4276636",
+"ps": 535.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"jyskvin|https://www.jyskvin.dk/spatburgunder-tephrit-achkarren-2022-4269536": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "92 point Falstaff Spätburgunder, Tephrit Achkarren 20… WEINGUT MICHEL, TYSKLAND 299,00 DKK v/3 stk. 335,00 DKK v/1 stk.",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/spatburgunder-tephrit-achkarren-2022-4269536",
+"ps": 299.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "jyskvin|https://www.jyskvin.dk/spindler-riesling-halbtrocken-deidesheimer-nonnenstuck-2023-4279036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
@@ -6133,6 +6302,20 @@
 "first": "2026-12-05",
 "since": "2026-12-05",
 "gone": "2026-12-22"
+},
+"jyskvin|https://www.jyskvin.dk/terrassen-pinot-noir-2023-4274336": {
+"shop": "jyskvin",
+"src": "jyskvin_tysk_roed.json",
+"name": "92+ point Mosel Fine Wines Terrassen Pinot Noir 2023 WEINGUT FRIES, TYSKLAND 265,00 DKK v/3 stk. 305,00 DKK v/1 stk.",
+"group": "spatburgunder_de",
+"url": "https://www.jyskvin.dk/terrassen-pinot-noir-2023-4274336",
+"ps": 265.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/terrassen-riesling-trocken-2023-4274136": {
 "shop": "jyskvin",
@@ -6175,7 +6358,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-30"
+"since": "2026-11-30",
+"gone": "2026-12-23"
 },
 "jyskvin|https://www.jyskvin.dk/tormenta-2023-3196236": {
 "shop": "jyskvin",
@@ -7797,6 +7981,20 @@
 "first": "2026-12-13",
 "since": "2026-12-13"
 },
+"loegismose|https://www.loegismose.dk/produkter/2025-spatburgunder/88819/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. Weingut Fritz Wassmer - 0,75l 2025 Spätburgunder 179,- 238,67 pr. l. Medlemspris 152,15 pr. stk. v/6 Læg i ku",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/2025-spatburgunder/88819/",
+"ps": 179.0,
+"p6": 152.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "loegismose|https://www.loegismose.dk/produkter/2026-beaujolais-leynes-vin-des-vendangeurs-oko/88705/": {
 "shop": "loegismose",
 "src": "loegismose_beaujolais.json",
@@ -8217,6 +8415,20 @@
 "exp": null,
 "first": "2026-12-13",
 "since": "2026-12-13"
+},
+"loegismose|https://www.loegismose.dk/produkter/bourgogne-chardonnay/88118/": {
+"shop": "loegismose",
+"src": "loegismose_bourgogne.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Maison Jessiaume - 0,75l Bourgogne Chardonnay 369,- 492,- pr. l. Medlemspris 313,65 pr. stk. v/6 Læg i",
+"group": "bourgogne",
+"url": "https://www.loegismose.dk/produkter/bourgogne-chardonnay/88118/",
+"ps": 369.0,
+"p6": 313.65,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "loegismose|https://www.loegismose.dk/produkter/bourgogne-cote-dor-chardonnay-oko/87407/": {
 "shop": "loegismose",
@@ -9818,6 +10030,20 @@
 "exp": null,
 "first": "2026-12-13",
 "since": "2026-12-13"
+},
+"loegismose|https://www.loegismose.dk/produkter/hand-in-hand-spatburgunder-trocken/88137/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Meyer-Näkel - 0,75l Hand in hand Spätburgunder Trocken 249,- 332,- pr. l. Medlemspris 211,65 p",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/hand-in-hand-spatburgunder-trocken/88137/",
+"ps": 249.0,
+"p6": 211.65,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "loegismose|https://www.loegismose.dk/produkter/hautes-cotes-de-beaune-blanc--oko/87283/": {
 "shop": "loegismose",
@@ -11654,6 +11880,258 @@
 "first": "2026-12-22",
 "since": "2026-12-22"
 },
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-ahrweiler-grauwacke-trocken/86439/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Meyer-Näkel - 0,75l Spätburgunder Ahrweiler Grauwacke Trocken 93 point Vinum Weinguide Deutsch",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-ahrweiler-grauwacke-trocken/86439/",
+"ps": 459.0,
+"p6": 390.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-alte-reben/88389/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Weingut Fritz Wassmer - 0,75l Spätburgunder Alte Reben 449,- 598,67 pr. l. Medlemspris 381,65 pr. stk.",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-alte-reben/88389/",
+"ps": 449.0,
+"p6": 381.65,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-ccl/69516/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2017 - Weingut Fritz Wassmer - 0,75l Spätburgunder CCL 92 point Falstaff Magazin 659,- 878,67 pr. l. Medlemsp",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-ccl/69516/",
+"ps": 659.0,
+"p6": 560.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-ccl/85700/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2019 - Weingut Fritz Wassmer - 0,75l Spätburgunder CCL 94 point Robert Parker - The Wine Advocate 699,- 932,-",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-ccl/85700/",
+"ps": 699.0,
+"p6": 594.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-dernauer-hardtberg-erste-lage/88135/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Meyer-Näkel - 0,75l Spätburgunder Dernauer Hardtberg Erste Lage 479,- 638,67 pr. l. Medlemspri",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-dernauer-hardtberg-erste-lage/88135/",
+"ps": 479.0,
+"p6": 407.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-johannisberg-1-lage/87935/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Weingut Bischel - 0,75l Spätburgunder Johannisberg 1. lage 459,- 612,- pr. l. Medlemspris 390,15 pr. s",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-johannisberg-1-lage/87935/",
+"ps": 459.0,
+"p6": 390.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-kaiserberg-herbolzheim/85079/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2019 - Weingut Fritz Wassmer - 0,75l Spätburgunder Kaiserberg Herbolzheim 94 point James Suckling 999,- 1.332",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-kaiserberg-herbolzheim/85079/",
+"ps": 999.0,
+"p6": 849.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-krauterberg-grosses-gewachs/86443/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Meyer-Näkel - 0,75l Spätburgunder Kräuterberg Grosses Gewächs 98 point Vinum Weinguide Deutsch",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-krauterberg-grosses-gewachs/86443/",
+"ps": 999.0,
+"p6": 849.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-m/87075/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Fritz Wassmer - 0,75l Spätburgunder M 299,- 398,67 pr. l. Medlemspris 254,15 pr. stk. v/6 Læg ",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-m/87075/",
+"ps": 299.0,
+"p6": 254.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-pfarrwingert-grosses-gewachs/86444/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Meyer-Näkel - 0,75l Spätburgunder Pfarrwingert Grosses Gewächs 95 point Vinum Weinguide Deutsc",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-pfarrwingert-grosses-gewachs/86444/",
+"ps": 899.0,
+"p6": 764.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-rosenthal-grosses-gewachs/86448/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Meyer-Näkel - 0,75l Spätburgunder Rosenthal Grosses Gewächs 95 point Vinum Weinguide Deutschla",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-rosenthal-grosses-gewachs/86448/",
+"ps": 699.0,
+"p6": 594.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-roter-berg-kenzingen/86482/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Weingut Fritz Wassmer - 0,75l Spätburgunder Roter Berg Kenzingen 97 point Decanter Magazine 699,- 932,",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-roter-berg-kenzingen/86482/",
+"ps": 699.0,
+"p6": 594.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-silberberg-grosses-gewachs/86446/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Meyer-Näkel - 0,75l Spätburgunder Silberberg Grosses Gewächs 93 point Falstaff Magazin 699,- 9",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-silberberg-grosses-gewachs/86446/",
+"ps": 699.0,
+"p6": 594.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-sonnenberg-grosses-gewachs/86447/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Meyer-Näkel - 0,75l Spätburgunder Sonnenberg Grosses Gewächs 94 point Falstaff Magazin 699,- 9",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-sonnenberg-grosses-gewachs/86447/",
+"ps": 699.0,
+"p6": 594.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-trocken--bio/84612/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Weingut Thomas Harteneck - 0,75l Spätburgunder Trocken - BIO 199,- 265,33 pr. l. Medlemspris 169,15 pr",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-trocken--bio/84612/",
+"ps": 199.0,
+"p6": 169.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-trocken-100cl/87297/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Gies-Düppel - 1,0l Spätburgunder Trocken 100cl 169,- 169,- pr. l. Medlemspris 143,65 pr. stk. ",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-trocken-100cl/87297/",
+"ps": 169.0,
+"p6": 143.65,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-trocken-oko/87252/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2022 - Weingut Mehling - 0,75l Spätburgunder Trocken ØKO 91 point Spritnyt 249,- 332,- pr. l. Medlemspris 211",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-trocken-oko/87252/",
+"ps": 249.0,
+"p6": 211.65,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"loegismose|https://www.loegismose.dk/produkter/spatburgunder-xxl/68904/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/6 stk. 2023 - Weingut Fritz Wassmer - 0,75l Spätburgunder XXL 92 point Falstaff Magazin 439,- 585,33 pr. l. Medlemsp",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/spatburgunder-xxl/68904/",
+"ps": 439.0,
+"p6": 373.15,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "loegismose|https://www.loegismose.dk/produkter/tour-de-beaujolais/87458/": {
 "shop": "loegismose",
 "src": "loegismose_beaujolais.json",
@@ -12021,16 +12499,16 @@
 "loegismose|https://www.loegismose.dk/produkter/vouvray-brut-fines-bulles-methode-traditionnelle/85875/": {
 "shop": "loegismose",
 "src": "loegismose_loire.json",
-"name": "Medlemsrabat Spar 15% v/6 stk. NV - Domaine des Aubuisières - 0,75l Vouvray Brut fines bulles Méthode Traditionnelle 92 point winedoctor by ",
+"name": "6 stk. 714,00 NV - Domaine des Aubuisières - 0,75l Vouvray Brut fines bulles Méthode Traditionnelle 92 point winedoctor by Chris Kissack 119",
 "group": "loire",
 "url": "https://www.loegismose.dk/produkter/vouvray-brut-fines-bulles-methode-traditionnelle/85875/",
 "ps": 199.0,
-"p6": 169.15,
+"p6": 119.0,
 "p12": null,
-"before": null,
+"before": 199.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "loegismose|https://www.loegismose.dk/produkter/vouvray-methode-traditionelle-brut-zero/87066/": {
 "shop": "loegismose",
@@ -12087,6 +12565,20 @@
 "exp": null,
 "first": "2026-12-22",
 "since": "2026-12-22"
+},
+"loegismose|https://www.loegismose.dk/produkter/winemakers-selection-3-riesling--3-spatburgunder/76421/": {
+"shop": "loegismose",
+"src": "loegismose_tyskland.json",
+"name": "Medlemsrabat Spar 15% v/1 stk. Weingut Dautel Winemaker’s selection 3 Riesling & 3 Spätburgunder 1.869,- Medlemspris 1.588,65 pr. stk. v/1 L",
+"group": "spatburgunder_de",
+"url": "https://www.loegismose.dk/produkter/winemakers-selection-3-riesling--3-spatburgunder/76421/",
+"ps": 1588.65,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2015-pouilly-fume-eurythmie-jonathan-didier-pabiot-magnum": {
 "shop": "philipson",
@@ -12287,6 +12779,34 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"philipson|https://philipsonwine.com/produkter/2019-assmannshauser-frankenthal-spatburgunder-erste-lage-kunstler": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "VEGANSK BÆREDYGTIG WEINGUT KÜNSTLER 2019 Assmannshäuser Frankenthal Spätburgunder Erste Lage, Künstler Tyskland Rheingau Rødvin Enkeltmarks ",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2019-assmannshauser-frankenthal-spatburgunder-erste-lage-kunstler",
+"ps": null,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2019-assmannshauser-hoellenberg-spatburgunder-gg-kunstler": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "VEGANSK BÆREDYGTIG WEINGUT KÜNSTLER 2019 Assmannshäuser Höllenberg Spätburgunder GG, Künstler Tyskland Rheingau Rødvin Stejle Höllenberg hyl",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2019-assmannshauser-hoellenberg-spatburgunder-gg-kunstler",
+"ps": 730.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2019-barolo-serio-e-battista-borgogno": {
 "shop": "philipson",
 "src": "philipson_piemonte.json",
@@ -12358,6 +12878,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"philipson|https://philipsonwine.com/produkter/2019-hochheimer-stein-spatburgunder-erste-lage-kunstler": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "VEGANSK BÆREDYGTIG WEINGUT KÜNSTLER 2019 Hochheimer Stein Spätburgunder Erste Lage, Künstler Tyskland Rheingau Rødvin Elegant dyb, mineralsk",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2019-hochheimer-stein-spatburgunder-erste-lage-kunstler",
+"ps": 360.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2019-il-baciale-barbera-monferrato-braida": {
 "shop": "philipson",
 "src": "philipson_piemonte.json",
@@ -12412,7 +12946,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2019-savagnin-ouille-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
@@ -12441,6 +12976,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/2019-schmitt-pinot-noir-pfalz-qba-schmitt-soehne": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "SCHMITT SÖHNE 2019 Schmitt Pinot Noir Pfalz QbA Schmitt Söhne Tyskland Pfalz Rødvin På Pfalz' solrige skråninger i Tyskland møder Pinot Noir",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2019-schmitt-pinot-noir-pfalz-qba-schmitt-soehne",
+"ps": null,
+"p6": 99.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2020-barbaresco-cantina-terre-del-barolo": {
 "shop": "philipson",
@@ -12496,7 +13045,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2020-gewurztraminer-cuvee-laurence-domaine-weinbach": {
 "shop": "philipson",
@@ -12510,7 +13060,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2020-grand-curoulet-chardonnay-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
@@ -12566,7 +13117,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2020-riesling-cuvee-theo-domaine-weinbach": {
 "shop": "philipson",
@@ -12694,6 +13246,48 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"philipson|https://philipsonwine.com/produkter/2020-spatburgunder-gimmeldinger-biengarten-erstes-gewachs-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2020 Spätburgunder Gimmeldinger Biengarten Erstes Gewächs Weingut Christmann Tyskland Pfalz Rødvin 1,1 hektar kalkstensho",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2020-spatburgunder-gimmeldinger-biengarten-erstes-gewachs-weingut-christmann",
+"ps": null,
+"p6": 540.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2020-spatburgunder-idig-koenigsbach-grosse-lage-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2020 Spätburgunder Idig Königsbach Grosse Lage Weingut Christmann Tyskland Pfalz Rødvin 0,8 Hektar plot i toppen af den b",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2020-spatburgunder-idig-koenigsbach-grosse-lage-weingut-christmann",
+"ps": 840.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2020-spatburgunder-koenigsbacher-oelberg-erstes-gewachs-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2020 Spätburgunder Königsbacher Ölberg Erstes Gewächs Weingut Christmann Tyskland Pfalz Rødvin En mini parcel på 0,5 hekt",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2020-spatburgunder-koenigsbacher-oelberg-erstes-gewachs-weingut-christmann",
+"ps": null,
+"p6": 500.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2021-barbaresco-luigi-einaudi": {
 "shop": "philipson",
 "src": "philipson_piemonte.json",
@@ -12778,6 +13372,20 @@
 "exp": null,
 "first": "2026-12-22",
 "since": "2026-12-22"
+},
+"philipson|https://philipsonwine.com/produkter/2021-h-j-kreuzberg-spatburgunder-devonschiefer-ahr": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT H. J. KREUZBERG 2021 H. J. Kreuzberg Spätburgunder Devonschiefer Ahr Tyskland AHR Rødvin Mineralsk og kraftfuld Spätburgunder sammen",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2021-h-j-kreuzberg-spatburgunder-devonschiefer-ahr",
+"ps": null,
+"p6": 350.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2021-horigine-pinot-gris-gewurztraminer-domaine-loberger": {
 "shop": "philipson",
@@ -12904,6 +13512,34 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/2021-spatburgunder-idig-koenigsbach-grosse-lage-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2021 Spätburgunder Idig Königsbach Grosse Lage Weingut Christmann Tyskland Pfalz Rødvin 0,8 Hektar plot i toppen af den b",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2021-spatburgunder-idig-koenigsbach-grosse-lage-weingut-christmann",
+"ps": 900.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2021-spatburgunder-koenigsbacher-oelberg-erstes-gewachs-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2021 Spätburgunder Königsbacher Ölberg Erstes Gewächs Weingut Christmann Tyskland Pfalz Rødvin En mini parcel på 0,5 hekt",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2021-spatburgunder-koenigsbacher-oelberg-erstes-gewachs-weingut-christmann",
+"ps": null,
+"p6": 560.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2022-barbera-dalba-tra-produttori": {
 "shop": "philipson",
@@ -13143,6 +13779,48 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"philipson|https://philipsonwine.com/produkter/2022-h-j-kreuzberg-spatburgunder-devonschiefer-ahr": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT H. J. KREUZBERG 2022 H. J. Kreuzberg Spätburgunder Devonschiefer Ahr Tyskland AHR Rødvin Mineralsk og kraftfuld Spätburgunder sammen",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2022-h-j-kreuzberg-spatburgunder-devonschiefer-ahr",
+"ps": null,
+"p6": 360.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2022-h-j-kreuzberg-spatburgunder-neuenahrer-ahr": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT H. J. KREUZBERG 2022 H. J. Kreuzberg Spätburgunder Neuenahrer Ahr Tyskland AHR Rødvin Kødfuld og saftig Spätburgunder med lang efter",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2022-h-j-kreuzberg-spatburgunder-neuenahrer-ahr",
+"ps": null,
+"p6": 290.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2022-h-j-kreuzberg-spatburgunder-silberberg-gg-ahr": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT H. J. KREUZBERG 2022 H. J. Kreuzberg Spätburgunder Silberberg GG Ahr Tyskland AHR Rødvin Generøs Grosses Gewächs Spätburgunder rig p",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2022-h-j-kreuzberg-spatburgunder-silberberg-gg-ahr",
+"ps": null,
+"p6": 599.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2022-imagine-pinot-gris-domaine-loberger": {
 "shop": "philipson",
 "src": "philipson_alsace.json",
@@ -13225,7 +13903,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2022-pinot-gris-clos-des-capucins-domaine-weinbach": {
 "shop": "philipson",
@@ -13310,6 +13989,76 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/2022-schlatter-maltesergarten-spatburgunder-baden-wassmer": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "VEGANSK BÆREDYGTIG WEINGUT WASSMER 2022 Schlatter Maltesergarten Spätburgunder Baden Wassmer Tyskland Baden Rødvin Flot enkeltmarksvin fra S",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2022-schlatter-maltesergarten-spatburgunder-baden-wassmer",
+"ps": null,
+"p6": 270.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2022-spatburgunder-aus-den-lagen-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "VEGANSK ØKOLOGISK WEINGUT CHRISTMANN 2022 Spätburgunder Aus den Lagen, Weingut Christmann Tyskland Pfalz Rødvin Forførende kølig Pinot Noir ",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2022-spatburgunder-aus-den-lagen-weingut-christmann",
+"ps": null,
+"p6": 310.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2022-spatburgunder-gimmeldinger-schloessel-erste-lage-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2022 Spätburgunder Gimmeldinger Schlössel Erste Lage Weingut Christmann Tyskland Pfalz Rødvin Vinum Wine Guide 2021: \"Er ",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2022-spatburgunder-gimmeldinger-schloessel-erste-lage-weingut-christmann",
+"ps": null,
+"p6": 470.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2022-spatburgunder-idig-koenigsbach-grosse-lage-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2022 Spätburgunder Idig Königsbach Grosse Lage Weingut Christmann Tyskland Pfalz Rødvin 0,8 Hektar plot i toppen af den b",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2022-spatburgunder-idig-koenigsbach-grosse-lage-weingut-christmann",
+"ps": null,
+"p6": 1000.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2022-spatburgunder-koenigsbacher-oelberg-erstes-gewachs-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2022 Spätburgunder Königsbacher Ölberg Erstes Gewächs Weingut Christmann Tyskland Pfalz Rødvin En mini parcel på 0,5 hekt",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2022-spatburgunder-koenigsbacher-oelberg-erstes-gewachs-weingut-christmann",
+"ps": null,
+"p6": 610.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2022-sylvaner-domaine-weinbach": {
 "shop": "philipson",
@@ -13536,6 +14285,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/2023-hochheimer-stein-spatburgunder-erste-lage-kunstler": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "VEGANSK BÆREDYGTIG WEINGUT KÜNSTLER 2023 Hochheimer Stein Spätburgunder Erste Lage, Künstler Tyskland Rheingau Rødvin Elegant dyb, mineralsk",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2023-hochheimer-stein-spatburgunder-erste-lage-kunstler",
+"ps": null,
+"p6": 399.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2023-hommage-a-luise-riesling-pfalz-dr-burklin-wolf": {
 "shop": "philipson",
@@ -13859,6 +14622,62 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"philipson|https://philipsonwine.com/produkter/2023-spatburgunder-aus-den-lagen-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "SPAR 36% VEGANSK ØKOLOGISK WEINGUT CHRISTMANN 2023 Spätburgunder Aus den Lagen, Weingut Christmann Tyskland Pfalz Rødvin “Nøj, en lækker duf",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2023-spatburgunder-aus-den-lagen-weingut-christmann",
+"ps": null,
+"p6": 229.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2023-spatburgunder-gimmeldinger-biengarten-erstes-gewachs-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT CHRISTMANN 2023 Spätburgunder Gimmeldinger Biengarten Erstes Gewächs Weingut Christmann Tyskland Pfalz Rødvin 1,1 hektar kalkstensho",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2023-spatburgunder-gimmeldinger-biengarten-erstes-gewachs-weingut-christmann",
+"ps": null,
+"p6": 699.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2023-spatburgunder-gimmeldinger-schloessel-erste-lage-weingut-christmann": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "ØKOLOGISK WEINGUT CHRISTMANN 2023 Spätburgunder Gimmeldinger Schlössel Erste Lage Weingut Christmann Tyskland Pfalz Rødvin Vinum Wine Guide ",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2023-spatburgunder-gimmeldinger-schloessel-erste-lage-weingut-christmann",
+"ps": null,
+"p6": 459.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2023-spatburgunder-tradition-kunstler": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "VEGANSK BÆREDYGTIG WEINGUT KÜNSTLER 2023 Spätburgunder Tradition, Künstler Tyskland Rheingau Rødvin En Pinot Noir med fine, modne kirsebær o",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2023-spatburgunder-tradition-kunstler",
+"ps": null,
+"p6": 209.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2024-barbera-dalba-serio-e-battista-borgogno": {
 "shop": "philipson",
 "src": "philipson_piemonte.json",
@@ -13902,6 +14721,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11",
 "gone": "2026-12-16"
+},
+"philipson|https://philipsonwine.com/produkter/2024-bourgogne-chardonnay-emotions-minerales-la-chablisienne": {
+"shop": "philipson",
+"src": "philipson_bourgogne.json",
+"name": "LA CHABLISIENNE 2024 Bourgogne Chardonnay Émotions Minérales La Chablisienne Frankrig Bourgogne Hvidvin Forførende hvid Bourgogne fra La Cha",
+"group": "bourgogne",
+"url": "https://philipsonwine.com/produkter/2024-bourgogne-chardonnay-emotions-minerales-la-chablisienne",
+"ps": null,
+"p6": 129.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2024-chardonnay-arbois-jura-domaine-du-pelican": {
 "shop": "philipson",
@@ -13973,6 +14806,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/2024-h-j-kreuzberg-spatburgunder-ahr": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "WEINGUT H. J. KREUZBERG 2024 H. J. Kreuzberg Spätburgunder Ahr Tyskland AHR Rødvin Mellemfyldig og blød Spätburgunder fra rødvinsparadiset A",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2024-h-j-kreuzberg-spatburgunder-ahr",
+"ps": null,
+"p6": 179.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2024-la-graveliere-sancerre-joseph-mellot": {
 "shop": "philipson",
@@ -14114,6 +14961,20 @@
 "first": "2026-12-19",
 "since": "2026-12-19"
 },
+"philipson|https://philipsonwine.com/produkter/2024-les-vignes-du-precheur-domaine-weinbach": {
+"shop": "philipson",
+"src": "philipson_alsace.json",
+"name": "DOMAINE WEINBACH 2024 Les Vignes du Precheur Domaine Weinbach Frankrig Alsace Hvidvin Præstens vinmark! Unik vin sammensat af forskellige dr",
+"group": "alsace",
+"url": "https://philipsonwine.com/produkter/2024-les-vignes-du-precheur-domaine-weinbach",
+"ps": null,
+"p6": 259.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2024-macon-village-chardonnay-blasons-de-bourgogne": {
 "shop": "philipson",
 "src": "philipson_bourgogne.json",
@@ -14184,6 +15045,20 @@
 "first": "2026-12-22",
 "since": "2026-12-22"
 },
+"philipson|https://philipsonwine.com/produkter/2024-pinot-blanc-domaine-weinbach": {
+"shop": "philipson",
+"src": "philipson_alsace.json",
+"name": "ØKOLOGISK DOMAINE WEINBACH 2024 Pinot Blanc Domaine Weinbach Frankrig Alsace Hvidvin Aromatisk Øko-Pinot Blanc, der er lavet efter biodynami",
+"group": "alsace",
+"url": "https://philipsonwine.com/produkter/2024-pinot-blanc-domaine-weinbach",
+"ps": null,
+"p6": 279.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2024-pinot-blanc-reserve-alsace-jean-geiler": {
 "shop": "philipson",
 "src": "philipson_alsace.json",
@@ -14211,6 +15086,34 @@
 "exp": null,
 "first": "2026-12-22",
 "since": "2026-12-22"
+},
+"philipson|https://philipsonwine.com/produkter/2024-pinot-gris-clos-des-capucins-domaine-weinbach": {
+"shop": "philipson",
+"src": "philipson_alsace.json",
+"name": "ØKOLOGISK DOMAINE WEINBACH 2024 Pinot Gris Clos des Capucins Domaine Weinbach Frankrig Alsace Hvidvin Økologisk single vineyard Pinot Gris f",
+"group": "alsace",
+"url": "https://philipsonwine.com/produkter/2024-pinot-gris-clos-des-capucins-domaine-weinbach",
+"ps": null,
+"p6": 289.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2024-pouilly-fume-aubaine-domaine-jonathan-didier-pabiot": {
+"shop": "philipson",
+"src": "philipson_loire_hvid.json",
+"name": "DOMAINE JONATHAN DIDIER PABIOT 2024 Pouilly Fumé Aubaine Domaine Jonathan Didier Pabiot Frankrig Loire Hvidvin Domaine Jonathan Didier Pabio",
+"group": "loire",
+"url": "https://philipsonwine.com/produkter/2024-pouilly-fume-aubaine-domaine-jonathan-didier-pabiot",
+"ps": null,
+"p6": 349.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2024-pouilly-fume-elisa-domaine-jonathan-didier-pabiot": {
 "shop": "philipson",
@@ -14481,6 +15384,34 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/2024-spatburgunder-tradition-kunstler": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "VEGANSK BÆREDYGTIG WEINGUT KÜNSTLER 2024 Spätburgunder Tradition, Künstler Tyskland Rheingau Rødvin En Pinot Noir med fine, modne kirsebær o",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2024-spatburgunder-tradition-kunstler",
+"ps": null,
+"p6": 219.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2024-sylvaner-domaine-weinbach": {
+"shop": "philipson",
+"src": "philipson_alsace.json",
+"name": "ØKOLOGISK DOMAINE WEINBACH 2024 Sylvaner Domaine Weinbach Frankrig Alsace Hvidvin Økologisk Sylvaner fra Weinbachs monopolmark, Clos des Cap",
+"group": "alsace",
+"url": "https://philipsonwine.com/produkter/2024-sylvaner-domaine-weinbach",
+"ps": null,
+"p6": 279.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/2024-vino-rosso-dogliani-trediberri": {
 "shop": "philipson",
@@ -14819,6 +15750,34 @@
 "first": "2026-12-22",
 "since": "2026-12-22"
 },
+"philipson|https://philipsonwine.com/produkter/2025-pouilly-fume-elisa-domaine-jonathan-didier-pabiot": {
+"shop": "philipson",
+"src": "philipson_loire_hvid.json",
+"name": "DOMAINE JONATHAN DIDIER PABIOT 2025 Pouilly Fumé Élisa Domaine Jonathan Didier Pabiot Frankrig Loire Hvidvin Domaine Jonathan Didier Pabiot ",
+"group": "loire",
+"url": "https://philipsonwine.com/produkter/2025-pouilly-fume-elisa-domaine-jonathan-didier-pabiot",
+"ps": null,
+"p6": 249.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"philipson|https://philipsonwine.com/produkter/2025-pouilly-fume-leon-domaine-jonathan-didier-pabiot": {
+"shop": "philipson",
+"src": "philipson_loire_hvid.json",
+"name": "DOMAINE JONATHAN DIDIER PABIOT 2025 Pouilly Fumé Léon Domaine Jonathan Didier Pabiot Frankrig Loire Hvidvin Klart, præcist, rent og aromatis",
+"group": "loire",
+"url": "https://philipsonwine.com/produkter/2025-pouilly-fume-leon-domaine-jonathan-didier-pabiot",
+"ps": null,
+"p6": 269.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2025-pundericher-kabinett-mosel-clemens-busch": {
 "shop": "philipson",
 "src": "philipson_tyskland.json",
@@ -15029,6 +15988,20 @@
 "first": "2026-12-22",
 "since": "2026-12-22"
 },
+"philipson|https://philipsonwine.com/produkter/2025-spatburgunder-vulkangewachs-oberrotweiler-winzerverein": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "OBERROTWEILER WINZERVEREIN EG 2025 Spätburgunder, Vulkangewächs, Oberrotweiler Winzerverein Tyskland Baden Rødvin Kompleks duft af brombær, ",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/2025-spatburgunder-vulkangewachs-oberrotweiler-winzerverein",
+"ps": null,
+"p6": 119.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "philipson|https://philipsonwine.com/produkter/2025-villa-burklin-riesling-pfalz-dr-burklin-wolf": {
 "shop": "philipson",
 "src": "philipson_tyskland.json",
@@ -15098,6 +16071,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"philipson|https://philipsonwine.com/produkter/oscar-haussmann-oh01-pinot-noir-dry": {
+"shop": "philipson",
+"src": "philipson_tysk_roed.json",
+"name": "OSCAR HAUSSMANN Oscar Haussmann OH01 Pinot Noir Dry Tyskland Tyskland Rødvin Oscar Haussmann OH01 Pinot Noir er en elegant og let drikkelig ",
+"group": "spatburgunder_de",
+"url": "https://philipsonwine.com/produkter/oscar-haussmann-oh01-pinot-noir-dry",
+"ps": null,
+"p6": 79.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "philipson|https://philipsonwine.com/produkter/oscar-haussmann-oh01-riesling-dry": {
 "shop": "philipson",
@@ -15352,6 +16339,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"supervin|axel-pauly-spatburgunder-reserve-trocken-2023": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Axel Pauly Spätburgunder Reserve 2023",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/axel-pauly-spatburgunder-reserve-trocken-2023",
+"ps": 409.95,
+"p6": 254.95,
+"p12": null,
+"before": 409.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "supervin|axel-pauly-steinerd-feinherb-mosel-riesling-2024": {
 "shop": "supervin",
 "src": "supervin.json",
@@ -15434,7 +16435,8 @@
 "before": 349.95,
 "exp": "2027-01-06",
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "supervin|barmes-buecher-alsace-riesling-2024": {
 "shop": "supervin",
@@ -16147,7 +17149,7 @@
 "p6": 179.95,
 "p12": null,
 "before": 399.95,
-"exp": "2027-01-06",
+"exp": "2027-01-24",
 "first": "2026-11-24",
 "since": "2026-12-11"
 },
@@ -18329,8 +19331,7 @@
 "before": 609.95,
 "exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-11-24",
-"gone": "2026-12-16"
+"since": "2026-12-23"
 },
 "supervin|giodo-nerello-mascalese-alberelli-di-giodo-2024": {
 "shop": "supervin",
@@ -19177,7 +20178,7 @@
 "p6": 249.95,
 "p12": null,
 "before": 559.95,
-"exp": "2027-01-06",
+"exp": "2027-01-24",
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
@@ -19271,13 +20272,13 @@
 "name": "Marcel Meyer Alsace Riesling 2024",
 "group": "alsace",
 "url": "https://www.supervin.dk/marcel-meyer-alsace-riesling-2024",
-"ps": 139.95,
-"p6": 59.95,
+"ps": 59.95,
+"p6": null,
 "p12": null,
 "before": 139.95,
-"exp": "2027-01-06",
+"exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "supervin|marcel-meyer-alsace-sylvaner-2024": {
 "shop": "supervin",
@@ -20946,6 +21947,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"supervin|rudi-ruttger-neuleininger-sonnenberg-spatburgunder-reserve-pfalz-2022": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Rudi Rüttger Neuleininger Sonnenberg Spätburgunder Réserve Pfalz 2022",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/rudi-ruttger-neuleininger-sonnenberg-spatburgunder-reserve-pfalz-2022",
+"ps": 189.95,
+"p6": 99.95,
+"p12": null,
+"before": 189.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "supervin|rudi-ruttger-riesling-kabinett-trocken-pfalz-2024-1-liter": {
 "shop": "supervin",
 "src": "supervin.json",
@@ -20987,6 +22002,20 @@
 "exp": "2027-01-06",
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"supervin|rudi-ruttger-spatburgunder-vom-kalkboden-pfalz-2024": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Rudi Rüttger Spätburgunder Vom Kalkboden Pfalz 2024",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/rudi-ruttger-spatburgunder-vom-kalkboden-pfalz-2024",
+"ps": 139.95,
+"p6": 64.95,
+"p12": null,
+"before": 139.95,
+"exp": "2027-03-31",
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "supervin|schlumberger-gewurztraminer-grand-cru-kessler-2021": {
 "shop": "supervin",
@@ -21141,6 +22170,20 @@
 "exp": "2027-01-06",
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"supervin|spatburgunder-smagekasse": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Spätburgunder Smagekasse",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/spatburgunder-smagekasse",
+"ps": 799.95,
+"p6": null,
+"p12": null,
+"before": 1529.7,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "supervin|stephane-brocard-closerie-des-alisiers-chablis-vieilles-vignes-2025": {
 "shop": "supervin",
@@ -21321,12 +22364,12 @@
 "group": "nebbiolo",
 "url": "https://www.supervin.dk/terzetto-barbaresco-2023",
 "ps": 209.95,
-"p6": 79.95,
+"p6": 99.95,
 "p12": null,
 "before": 209.95,
 "exp": "2027-03-31",
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-23"
 },
 "supervin|terzetto-barolo-2022": {
 "shop": "supervin",
@@ -21352,9 +22395,23 @@
 "p6": 54.95,
 "p12": null,
 "before": 159.95,
-"exp": "2027-01-06",
+"exp": "2027-01-10",
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"supervin|tesch-deep-blue-trocken-nahe-2024": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Tesch Deep Blue trocken Nahe 2024",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/tesch-deep-blue-trocken-nahe-2024",
+"ps": 249.95,
+"p6": 99.95,
+"p12": null,
+"before": 249.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "supervin|tesch-riesling-auslese-sonne-nahe-2023-250-ml-new": {
 "shop": "supervin",
@@ -21418,14 +22475,14 @@
 "name": "Tesch Riesling Krone Nahe 2024",
 "group": "riesling_de",
 "url": "https://www.supervin.dk/tesch-riesling-krone-nahe-2024",
-"ps": 259.95,
-"p6": 99.95,
+"ps": 99.95,
+"p6": null,
 "p12": null,
 "before": 259.95,
-"exp": "2027-01-06",
+"exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24",
-"gone": "2026-12-22"
+"since": "2026-12-23",
+"flag": 99.95
 },
 "supervin|tesch-riesling-lohrer-berg-nahe-2021": {
 "shop": "supervin",
@@ -21625,6 +22682,146 @@
 "exp": "2026-12-31",
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"supervin|weingut-ziereisen-jaspis-10-4-spatburgunder-2017-i-traekasse": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen Jaspis 10-4 Spätburgunder 2017 i trækasse",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-jaspis-10-4-spatburgunder-2017-i-traekasse",
+"ps": 1605.95,
+"p6": 1154.95,
+"p12": null,
+"before": 1605.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-jaspis-10-4-spatburgunder-2018": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen Jaspis 10-4 Spätburgunder 2018",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-jaspis-10-4-spatburgunder-2018",
+"ps": 1204.95,
+"p6": null,
+"p12": null,
+"before": 1605.95,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-jaspis-10-4-spatburgunder-2021": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen Jaspis 10-4 Spätburgunder 2021",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-jaspis-10-4-spatburgunder-2021",
+"ps": 1605,
+"p6": 1285,
+"p12": null,
+"before": 1605,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-jaspis-104-spatburgunder-2019": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen Jaspis 10-4 Spätburgunder 2019",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-jaspis-104-spatburgunder-2019",
+"ps": 1605,
+"p6": 1149.95,
+"p12": null,
+"before": 1605,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-jaspis-burgin-spatburgunder-2021": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen Jaspis Bürgin Spätburgunder 2021",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-jaspis-burgin-spatburgunder-2021",
+"ps": 909.95,
+"p6": 549.95,
+"p12": null,
+"before": 909.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-jaspis-hermann-spatburgunder-2023": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen Jaspis Hermann Spätburgunder 2023",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-jaspis-hermann-spatburgunder-2023",
+"ps": 709.95,
+"p6": 499.95,
+"p12": null,
+"before": 709.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-rh-rhini-pinot-noir-2023": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen RH (Rhini) Pinot Noir 2023",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-rh-rhini-pinot-noir-2023",
+"ps": 509.95,
+"p6": 275,
+"p12": null,
+"before": 509.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-s-schulen-blauer-spatburgunder-2023": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen S (Schulen) Blauer Spätburgunder 2023",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-s-schulen-blauer-spatburgunder-2023",
+"ps": 409.95,
+"p6": 179.95,
+"p12": null,
+"before": 409.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-tal-talrain-spatburgunder-2023": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen TAL (Talrain) Spätburgunder 2023",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-tal-talrain-spatburgunder-2023",
+"ps": 309.95,
+"p6": 149.95,
+"p12": null,
+"before": 309.95,
+"exp": "2027-03-31",
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"supervin|weingut-ziereisen-ts-tschuppen-blauer-spatburgunder-2023": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Weingut Ziereisen TS (Tschuppen) Blauer Spätburgunder 2023",
+"group": "spatburgunder_de",
+"url": "https://www.supervin.dk/weingut-ziereisen-ts-tschuppen-blauer-spatburgunder-2023",
+"ps": 249.95,
+"p6": 114.95,
+"p12": null,
+"before": 249.95,
+"exp": "2027-01-06",
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "theis|https://www.theis-vine.dk/products/100-hugel-riesling-trocken-rheinhessen-weingut-wittmann": {
 "shop": "theis",
@@ -22500,7 +23697,7 @@
 "theis|https://www.theis-vine.dk/products/chambolle-musigny-domaine-georges-glantenay-fils": {
 "shop": "theis",
 "src": "theis_bourgogne.json",
-"name": "Rødvin Chambolle Musigny 2023 Domaine Georges Glantenay & Fils 89-91 p. Allan Meadows - Burghound 90-92 p. Jasper Morris - Inside Burgundy P",
+"name": "Rødvin Chambolle-Musigny 2023 Domaine Georges Glantenay & Fils 89-91 p. Allan Meadows - Burghound 90-92 p. Jasper Morris - Inside Burgundy P",
 "group": "bourgogne",
 "url": "https://www.theis-vine.dk/products/chambolle-musigny-domaine-georges-glantenay-fils",
 "ps": 759.95,
@@ -22509,8 +23706,7 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11",
-"gone": "2026-12-18"
+"since": "2026-12-23"
 },
 "theis|https://www.theis-vine.dk/products/chambolle-musigny-domaine-taupenot-merme": {
 "shop": "theis",
@@ -22890,7 +24086,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11"
+"since": "2026-12-11",
+"gone": "2026-12-23"
 },
 "theis|https://www.theis-vine.dk/products/echezeaux-grand-cru-du-dessus-domaine-des-perdrix": {
 "shop": "theis",
@@ -23144,6 +24341,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"theis|https://www.theis-vine.dk/products/heerweg-spatburgunder-adamswein": {
+"shop": "theis",
+"src": "theis_tyskland.json",
+"name": "Rødvin Heerweg Spätburgunder 2022 AdamsWein 93 p. Falstaff Magazin 94 p. James Suckling Pris v. 1 stk. 389,95 kr 6 stk. 349,95 kr Spar 240,-",
+"group": "spatburgunder_de",
+"url": "https://www.theis-vine.dk/products/heerweg-spatburgunder-adamswein",
+"ps": 389.95,
+"p6": 349.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "theis|https://www.theis-vine.dk/products/hommage-a-francoise-potel-beaune-rouge-1-cru-domaine-de-bellene": {
 "shop": "theis",
 "src": "theis_bourgogne.json",
@@ -23157,6 +24368,34 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"theis|https://www.theis-vine.dk/products/horn-spatburgunder-adamswein": {
+"shop": "theis",
+"src": "theis_tyskland.json",
+"name": "Rødvin Horn Spätburgunder 2023 AdamsWein 93+ p. Robert Parker 95 p. Vinous Pris v. 1 stk. 889,95 kr",
+"group": "spatburgunder_de",
+"url": "https://www.theis-vine.dk/products/horn-spatburgunder-adamswein",
+"ps": 889.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"theis|https://www.theis-vine.dk/products/ingelheim-spatburgunder-rheinhessen-adamswein": {
+"shop": "theis",
+"src": "theis_tyskland.json",
+"name": "Rødvin Ingelheim Spätburgunder Rheinhessen 2023 AdamsWein 92 p. Robert Parker 90 p. Vinous Pris v. 1 stk. 239,95 kr",
+"group": "spatburgunder_de",
+"url": "https://www.theis-vine.dk/products/ingelheim-spatburgunder-rheinhessen-adamswein",
+"ps": 239.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "theis|https://www.theis-vine.dk/products/la-borne-alte-reben-riesling-trocken-rheinhessen-weingut-wittmann": {
 "shop": "theis",
@@ -24041,8 +25280,7 @@
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-11",
-"gone": "2026-12-18"
+"since": "2026-12-23"
 },
 "theis|https://www.theis-vine.dk/products/o-gran-mein-blanco-ribeiro-vina-mein": {
 "shop": "theis",
@@ -24113,6 +25351,20 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"theis|https://www.theis-vine.dk/products/pares-spatburgunder-adamswein": {
+"shop": "theis",
+"src": "theis_tyskland.json",
+"name": "Rødvin Pares Spätburgunder 2023 AdamsWein 95 p. Robert Parker 96 p. Vinous Pris v. 1 stk. 1.239,95 kr",
+"group": "spatburgunder_de",
+"url": "https://www.theis-vine.dk/products/pares-spatburgunder-adamswein",
+"ps": 1239.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "theis|https://www.theis-vine.dk/products/petalos-bierzo-do-alvaro-palacios": {
 "shop": "theis",
@@ -25181,11 +26433,25 @@
 "first": "2026-12-18",
 "since": "2026-12-18"
 },
+"theis|https://www.theis-vine.dk/products/spatburgunder-pfalz-weingut-reichsrat-von-buhl": {
+"shop": "theis",
+"src": "theis_tyskland.json",
+"name": "Rødvin Spätburgunder Pfalz 2024 Weingut Reichsrat von Buhl Saftig og elegant Spätburgunder. Pinot Noir når det er allermest saftigt, spændst",
+"group": "spatburgunder_de",
+"url": "https://www.theis-vine.dk/products/spatburgunder-pfalz-weingut-reichsrat-von-buhl",
+"ps": 209.95,
+"p6": 189.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "theis|https://www.theis-vine.dk/products/spatburgunder-rheinhessen-auf-dem-haun-adamswein": {
 "shop": "theis",
-"src": "theis_tilbud.json",
+"src": "theis_tyskland.json",
 "name": "SPAR 31% Rødvin Spätburgunder Rheinhessen Auf dem Haun 2019 AdamsWein 93+ p. Falstaff Magazin 91+ p. Robert Parker Pris v. 1 stk. 579,95 kr ",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://www.theis-vine.dk/products/spatburgunder-rheinhessen-auf-dem-haun-adamswein",
 "ps": 399.95,
 "p6": null,
@@ -25194,6 +26460,48 @@
 "exp": null,
 "first": "2026-12-11",
 "since": "2026-12-11"
+},
+"theis|https://www.theis-vine.dk/products/spatburgunder-rheinhessen-horn-adamswein": {
+"shop": "theis",
+"src": "theis_tyskland.json",
+"name": "Rødvin Spätburgunder Rheinhessen Horn 2021 AdamsWein 94 p. Falstaff Magazin 94 p. Robert Parker Pris v. 1 stk. 789,95 kr 6 stk. 709,95 kr Sp",
+"group": "spatburgunder_de",
+"url": "https://www.theis-vine.dk/products/spatburgunder-rheinhessen-horn-adamswein",
+"ps": 789.95,
+"p6": 709.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"theis|https://www.theis-vine.dk/products/spatburgunder-rheinhessen-pares-adamswein": {
+"shop": "theis",
+"src": "theis_tyskland.json",
+"name": "Rødvin Spätburgunder Rheinhessen Pares 2021 AdamsWein 94 p. Falstaff Magazin 95 p. Robert Parker Pris v. 1 stk. 1.119,95 kr 3 stk. 1.009,95 ",
+"group": "spatburgunder_de",
+"url": "https://www.theis-vine.dk/products/spatburgunder-rheinhessen-pares-adamswein",
+"ps": 1009.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"theis|https://www.theis-vine.dk/products/spatburgunder-trocken-rheinhessen-weingut-wittmann": {
+"shop": "theis",
+"src": "theis_tyskland.json",
+"name": "ØKOLOGISK Rødvin Spätburgunder Trocken Rheinhessen 2024 Weingut Wittmann Røde bær og underskov - her er der velsmag for alle pengene! Pris v",
+"group": "spatburgunder_de",
+"url": "https://www.theis-vine.dk/products/spatburgunder-trocken-rheinhessen-weingut-wittmann",
+"ps": 239.95,
+"p6": 219.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "theis|https://www.theis-vine.dk/products/terre-de-gres-anjou-blanc-chateau-bois-brincon": {
 "shop": "theis",
@@ -25686,6 +26994,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/achkarren-spatburgunder-2023-franz-keller": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Franz Keller Franz Keller 2023 Achkarren Spätburgunder, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/achkarren-spatburgunder-2023-franz-keller",
+"ps": 399.0,
+"p6": 349.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/albert-sounit-2023-rully-blanc-la-pucelle-1-er-cru": {
 "shop": "uhrskov",
@@ -27582,6 +28904,34 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/biebelnheimer-loss-pinot-noir-schonhals-2022": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Schönhals Biebelnheimer LÖSS Pinot Noir Trocken 2022 Weingut Schönhals, Rheinhessen ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/biebelnheimer-loss-pinot-noir-schonhals-2022",
+"ps": 199.0,
+"p6": 179.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/biebelnheimer-pilgerstein-pinot-noir-trocken-2020": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Schönhals Biebelnheimer Pilgerstein Pinot Noir Trocken 2020 Weingut Schönhals, Rheinhessen ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/biebelnheimer-pilgerstein-pinot-noir-trocken-2020",
+"ps": 259.0,
+"p6": 199.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/bonnes-mares-2018-grand-cru-comte-de-vogue": {
 "shop": "uhrskov",
@@ -31426,6 +32776,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/der-hund-pinot-noir-2021-roots-pfalz-oko": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Roots Der Hund Pinot Noir 2021 Roots, Pfalz ØKO ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/der-hund-pinot-noir-2021-roots-pfalz-oko",
+"ps": 155.0,
+"p6": 99.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "uhrskov|https://www.uhrskov-vine.dk/domaine-pinson-chablis-2022": {
 "shop": "uhrskov",
 "src": "uhrskov_hvid.json",
@@ -32056,6 +33420,34 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/franz-keller-2023-oberrotweil-spatburgunder-baden": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Franz Keller Franz Keller 2023 Oberrotweil Spätburgunder, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/franz-keller-2023-oberrotweil-spatburgunder-baden",
+"ps": 399.0,
+"p6": 349.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/franz-keller-2023-vom-loss-spatburgunder-baden": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Franz Keller Franz Keller 2023 Vom Löss Spätburgunder, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/franz-keller-2023-vom-loss-spatburgunder-baden",
+"ps": 249.0,
+"p6": 199.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "uhrskov|https://www.uhrskov-vine.dk/gaja-sperss-2018-barolo-angelo-gaja": {
 "shop": "uhrskov",
 "src": "uhrskov_nebbiolo.json",
@@ -32097,6 +33489,62 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/geils-2023-fruhwerk-spatburgunder": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Geils Geils 2023 Fruhwerk Spätburgunder Trocken Weingut Geils, Rheinhessen ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/geils-2023-fruhwerk-spatburgunder",
+"ps": 225.0,
+"p6": 199.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/geils-2023-fruhwerk-spatburgunder-1": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Geils Geils 2023 Fruhwerk Spätburgunder Trocken Weingut Geils, Rheinhessen ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/geils-2023-fruhwerk-spatburgunder-1",
+"ps": 225.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/geils-2023-spatburgunder": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Geils Geils 2023 Spätburgunder Trocken Weingut Geils, Rheinhessen ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/geils-2023-spatburgunder",
+"ps": 159.0,
+"p6": 109.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/geils-2024-spatburgunder-1": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Geils Geils 2024 Spätburgunder Trocken Weingut Geils, Rheinhessen ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/geils-2024-spatburgunder-1",
+"ps": 159.0,
+"p6": 109.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/geils-frauenberg-riesling-2021-geils-rheinhessen": {
 "shop": "uhrskov",
@@ -33008,6 +34456,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/grosses-holzfass-2022-weingut-knab": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Knab Spätburgunder 2022 Grosses Holzfass Weingut Knab, Kaiserstuhl, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/grosses-holzfass-2022-weingut-knab",
+"ps": 165.0,
+"p6": 135.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "uhrskov|https://www.uhrskov-vine.dk/hautes-cotes-de-nuit-2020-huguettes-rion": {
 "shop": "uhrskov",
 "src": "uhrskov.json",
@@ -33133,6 +34595,104 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/hohenflug-2022-sp-spatburgunder-weingut-thomas-hensel-pfalz": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Höhenflug 2022 SP Spätburgunder Weingut Thomas Hensel, Pfalz ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/hohenflug-2022-sp-spatburgunder-weingut-thomas-hensel-pfalz",
+"ps": 239.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/holger-koch-pinot-noir-2021-selection-kaiserstuhl": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Holger Koch Holger Koch Pinot Noir * Selection 2021 Kaiserstuhl, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/holger-koch-pinot-noir-2021-selection-kaiserstuhl",
+"ps": 279.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/holger-koch-pinot-noir-2023-herrenstuck-baden": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Holger Koch Holger Koch Pinot Noir Herrenstück 2023, Kaiserstuhl, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/holger-koch-pinot-noir-2023-herrenstuck-baden",
+"ps": 229.0,
+"p6": 159.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/holger-koch-pinot-noir-drei-sterne-2021-kaiserstuhl": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Holger Koch Holger Koch Pinot Noir *** Selection 2021 Kaiserstuhl, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/holger-koch-pinot-noir-drei-sterne-2021-kaiserstuhl",
+"ps": 449.0,
+"p6": 325.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/holger-koch-pinot-noir-reserve-2020-kaiserstuhl": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Holger Koch Holger Koch Pinot Noir RESERVE 2020 Kaiserstuhl, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/holger-koch-pinot-noir-reserve-2020-kaiserstuhl",
+"ps": 499.0,
+"p6": 449.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/holger-koch-pinot-noir-sf-2022-kaiserstuhl-baden": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Holger Koch Holger Koch Pinot Noir SF * 2022, Kaiserstuhl, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/holger-koch-pinot-noir-sf-2022-kaiserstuhl-baden",
+"ps": 299.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/holger-koch-pinot-noir-steinfelsen-reserve-2018-kaiserstuhl-baden": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Holger Koch Holger Koch Pinot Noir Steinfelsen RESERVE 2018, Kaiserstuhl, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/holger-koch-pinot-noir-steinfelsen-reserve-2018-kaiserstuhl-baden",
+"ps": 649.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/ilbesheim-riesling-trocken-2025-weingut-kranz-pfalz": {
 "shop": "uhrskov",
@@ -35154,6 +36714,34 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/matthais-gaul-pinot-noir-2023": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Matthias Gaul Matthias Gaul 2023 Pinot Noir ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/matthais-gaul-pinot-noir-2023",
+"ps": 165.0,
+"p6": 120.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/matthais-gaul-pinot-noir-2024": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Matthias Gaul Matthias Gaul 2024 Pinot Noir ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/matthais-gaul-pinot-noir-2024",
+"ps": 165.0,
+"p6": 120.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "uhrskov|https://www.uhrskov-vine.dk/mauro-veglio-barolo-castelletto-2021": {
 "shop": "uhrskov",
 "src": "uhrskov_nebbiolo.json",
@@ -35223,6 +36811,48 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/mayschoss-laascherberg-pinot-noir-2020-weingut-marc-josten": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Marc Josten Mayschoss Laascherberg Pinot Noir 2020 Weingut Marc Josten, Ahr ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/mayschoss-laascherberg-pinot-noir-2020-weingut-marc-josten",
+"ps": 459.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/mayschoss-monchberg-pinot-noir-2020-weingut-marc-josten-ahr": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Marc Josten Mayschoss Mönchberg Pinot Noir 2020 Weingut Marc Josten, Ahr ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/mayschoss-monchberg-pinot-noir-2020-weingut-marc-josten-ahr",
+"ps": 549.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/mayschoss-pinot-noir-2020-weingut-marc-josten-ahr": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Marc Josten Mayschoss Pinot Noir 2020 Weingut Marc Josten, Ahr ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/mayschoss-pinot-noir-2020-weingut-marc-josten-ahr",
+"ps": 279.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/mercurey-1-cru-2022-clos-du-chateau-de-montaigu-meix-foulot": {
 "shop": "uhrskov",
@@ -35342,13 +36972,14 @@
 "name": "Domaine Tupinier-Bautista Mercurey 1er Cru Les Vellées BLANC 2024 Domaine Tupinier-Bautista ",
 "group": "bourgogne",
 "url": "https://www.uhrskov-vine.dk/mercurey-1er-cru-les-vellees-blanc-2024-tupinier-bautista",
-"ps": 499.0,
-"p6": 399.0,
+"ps": 349.0,
+"p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-12-23",
+"flag": 349.0
 },
 "uhrskov|https://www.uhrskov-vine.dk/mercurey-1er-cru-les-vellees-tupinier-bautista": {
 "shop": "uhrskov",
@@ -36836,6 +38467,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/nik-weis-2020-pinot-noir-mosel": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Nik Weis Nik Weis 2020 Pinot Noir, Mosel ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/nik-weis-2020-pinot-noir-mosel",
+"ps": 225.0,
+"p6": 189.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "uhrskov|https://www.uhrskov-vine.dk/nik-weis-2024-schiefer-riesling-mosel": {
 "shop": "uhrskov",
 "src": "uhrskov_tysk_hvid.json",
@@ -37605,6 +39250,34 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/pinot-noir-steinrassel-2022-matthias-gaul": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Matthias Gaul Steinrassel 2022 Pinot Noir, Matthias Gaul Før: ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/pinot-noir-steinrassel-2022-matthias-gaul",
+"ps": 275.0,
+"p6": null,
+"p12": null,
+"before": 350.0,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/pinot-noir-steinrassel-2024-matthias-gaul": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Matthias Gaul Pinot Noir Steinrassel 2024 Matthias Gaul Før: ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/pinot-noir-steinrassel-2024-matthias-gaul",
+"ps": 275.0,
+"p6": null,
+"p12": null,
+"before": 295.0,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/pio-cesare-2016-barolo-docg": {
 "shop": "uhrskov",
@@ -39684,6 +41357,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/schiefer-pinot-noir-2023-weingut-marc-josten-ahr": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Marc Josten Schiefer Pinot Noir 2023 Weingut Marc Josten, Ahr ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/schiefer-pinot-noir-2023-weingut-marc-josten-ahr",
+"ps": 199.0,
+"p6": 179.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "uhrskov|https://www.uhrskov-vine.dk/schieferspiel-riesling-2020-weingut-huls-mosel": {
 "shop": "uhrskov",
 "src": "uhrskov_tysk_hvid.json",
@@ -39992,6 +41679,90 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/sp-spatburgunder-aufwind-2023-hensel-pfalz": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Spätburgunder SP Aufwind 2023 Weingut Thomas Hensel, Pfalz ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/sp-spatburgunder-aufwind-2023-hensel-pfalz",
+"ps": 145.0,
+"p6": 129.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/spatburgunder-2024-weingut-rieger-baden": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Rieger Spätburgunder 2024 Weingut Rieger, Baden ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/spatburgunder-2024-weingut-rieger-baden",
+"ps": 139.0,
+"p6": 99.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/spatburgunder-ahrweiler-2020-maibachfarm": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Spätburgunder Ahrweiler 2020 Maibachfarm ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/spatburgunder-ahrweiler-2020-maibachfarm",
+"ps": 249.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/spatburgunder-alte-reben-2023-weingut-knab": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Knab Spätburgunder Alte Reben 2023 Endinger Engelsberg, Weingut Knab, Kaiserstuhl ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/spatburgunder-alte-reben-2023-weingut-knab",
+"ps": 249.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/spatburgunder-gutswein-2022-maibachfarm": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Spätburgunder Gutswein 2022 Maibachfarm ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/spatburgunder-gutswein-2022-maibachfarm",
+"ps": 179.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/spatburgunder-trocken-schonhals-rheinhessen-2099": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Weingut Schönhals Spätburgunder Trocken 2022 Weingut Schönhals, Rheinhessen ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/spatburgunder-trocken-schonhals-rheinhessen-2099",
+"ps": 149.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "uhrskov|https://www.uhrskov-vine.dk/steinberg-2019-riesling-spatlese": {
 "shop": "uhrskov",
 "src": "uhrskov_tysk_hvid.json",
@@ -40005,6 +41776,48 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/stodden-j-spatburgunder-2022-ahr-bonn": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Jean Stodden J 2022 Spätburgunder, Ahr ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/stodden-j-spatburgunder-2022-ahr-bonn",
+"ps": 269.0,
+"p6": 229.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/stodden-spatburgunder-2022-ahr-bonn": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Jean Stodden 2022 Gutswein Spätburgunder, Ahr ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/stodden-spatburgunder-2022-ahr-bonn",
+"ps": 199.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/stodden-spatburgunder-2023-ahr-bonn-1": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Jean Stodden 2023 Gutswein Spätburgunder, Ahr ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/stodden-spatburgunder-2023-ahr-bonn-1",
+"ps": 199.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/trabener-wurzgarten-riesling-kabinett-feinherb-2022-martin-mullen": {
 "shop": "uhrskov",
@@ -40173,6 +41986,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/villa-wolf-pinot-noir-2024-weingut-j-l-wolf-pfalz": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Villa Wolf Villa Wolf Pinot Noir 2024 Weingut J L Wolf, Pfalz ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/villa-wolf-pinot-noir-2024-weingut-j-l-wolf-pfalz",
+"ps": 119.0,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/vire-clesse-epinet-2022-domaine-tourterelles": {
 "shop": "uhrskov",
@@ -41043,6 +42870,34 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"uhrskov|https://www.uhrskov-vine.dk/wagner-stempel-2021-pinot-noir-trocken-rheinhessen": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Wagner Stempel Wagner Stempel 2021 Pinot Noir Trocken, Rheinhessen ØKO ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/wagner-stempel-2021-pinot-noir-trocken-rheinhessen",
+"ps": 200.0,
+"p6": 170.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
+"uhrskov|https://www.uhrskov-vine.dk/wagner-stempel-2021-siefers-heim-pinot-noir-rheinhessen": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Wagner Stempel Wagner Stempel 2021 \"Siefersheim\" Pinot Noir, Rheinhessen ØKO ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/wagner-stempel-2021-siefers-heim-pinot-noir-rheinhessen",
+"ps": 280.0,
+"p6": 250.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
+},
 "uhrskov|https://www.uhrskov-vine.dk/wagner-stempel-2022-heerkretz-riesling-gg-rheinhessen": {
 "shop": "uhrskov",
 "src": "uhrskov_tysk_hvid.json",
@@ -41127,6 +42982,20 @@
 "exp": null,
 "first": "2026-11-24",
 "since": "2026-11-24"
+},
+"uhrskov|https://www.uhrskov-vine.dk/wagner-stempel-pinot-noir-2020": {
+"shop": "uhrskov",
+"src": "uhrskov_tysk_roed.json",
+"name": "Wagner Stempel Wagner Stempel 2020 Pinot Noir Trocken, Rheinhessen ØKO ",
+"group": "spatburgunder_de",
+"url": "https://www.uhrskov-vine.dk/wagner-stempel-pinot-noir-2020",
+"ps": 199.0,
+"p6": 169.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "uhrskov|https://www.uhrskov-vine.dk/weingut-huls-2019-schieferspiel-riesling": {
 "shop": "uhrskov",
@@ -43372,7 +45241,7 @@
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Pfannebecker, Spätburgunder 2022",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/pfannebecker-spatburgunder-2022/#2022",
 "ps": 155.0,
 "p6": null,
@@ -43548,21 +45417,22 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-eichberg-gg-spatburgunder-2023/#2023": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Salwey, Eichberg GG, Spätburgunder 2023",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/salwey-eichberg-gg-spatburgunder-2023/#2023",
-"ps": 585.0,
+"ps": 525.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 585.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-grauburgunder-2023/#2024": {
 "shop": "vinova",
@@ -43576,7 +45446,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-grauburgunder-oberrotweil-rs-2023/#2023": {
 "shop": "vinova",
@@ -43590,21 +45461,22 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-henkenberg-gg-spatburgunder-2023/#2023": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Salwey, Henkenberg GG, Spätburgunder 2023",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/salwey-henkenberg-gg-spatburgunder-2023/#2023",
-"ps": 465.0,
+"ps": 385.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 465.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-kaslerberg-2022/#2022": {
 "shop": "vinova",
@@ -43618,21 +45490,22 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-kirchberg-gg-spatburgunder-2021/#2023": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Salwey, Kirchberg GG, Spätburgunder 2023",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/salwey-kirchberg-gg-spatburgunder-2021/#2023",
-"ps": 685.0,
+"ps": 598.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 685.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-kirchberg-gg-weissburgunder-2022/#2022": {
 "shop": "vinova",
@@ -43646,7 +45519,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-oberrotweil-grauburgunder-rs-2020/#2021": {
 "shop": "vinova",
@@ -43660,7 +45534,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-rose-vom-spatburgunder-2025/#2025": {
 "shop": "vinova",
@@ -43674,35 +45549,36 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-spatburgunder-eichberg-gg-2018-kopier/#2020": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Salwey, Henkenberg GG, Spätburgunder 2020",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/salwey-spatburgunder-eichberg-gg-2018-kopier/#2020",
-"ps": 440.0,
+"ps": 380.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 440.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-spatburgunder-eichberg-gg-2022-kopier/#2022": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Salwey, Eichberg GG, Spätburgunder 2022",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/salwey-spatburgunder-eichberg-gg-2022-kopier/#2022",
-"ps": 585.0,
+"ps": 498.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 585.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-spatburgunder-henkenberg-gg-2022/#2022": {
 "shop": "vinova",
@@ -43716,21 +45592,22 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-spatburgunder-kaiserstuhl-2023/#2023": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Salwey, Spätburgunder Kaiserstuhl 2023",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/salwey-spatburgunder-kaiserstuhl-2023/#2023",
 "ps": 202.5,
-"p6": null,
+"p6": 170.0,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-spatburgunder-kaslerberg-1g-spatburgunder-2022/#2022": {
 "shop": "vinova",
@@ -43744,35 +45621,36 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-spatburgunder-kirchberg-gg-2017-kopier/#2022": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Salwey, Kirchberg GG, Spätburgunder 2022",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/salwey-spatburgunder-kirchberg-gg-2017-kopier/#2022",
-"ps": 685.0,
+"ps": 598.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 685.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-spatburgunder-oberrotweil-rs-2020/#2022": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Salwey, Spätburgunder, Oberrotweil 2022",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/salwey-spatburgunder-oberrotweil-rs-2020/#2022",
-"ps": 310.0,
+"ps": 255.0,
 "p6": null,
 "p12": null,
-"before": null,
+"before": 310.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-steingrubenberg-gg-weissburgunder-2022-kopier/#2022": {
 "shop": "vinova",
@@ -43786,7 +45664,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-weissburgunder-2025/#2025": {
 "shop": "vinova",
@@ -43800,7 +45679,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-weissburgunder-kirchberg-gg-2023/#2023": {
 "shop": "vinova",
@@ -43814,7 +45694,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-weissburgunder-oberrotweil-rs-2020/#2022": {
 "shop": "vinova",
@@ -43828,7 +45709,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/salwey-weissburgunder-rs-2018-kopier/#2023": {
 "shop": "vinova",
@@ -43842,7 +45724,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/sandro-fay-valtellina-superiore-ca-morei-2018/#2018": {
 "shop": "vinova",
@@ -44128,7 +46011,7 @@
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Weingut Klumpp, Gipskeuper Spätburgunder 2023",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/weingut-klumpp-gipskeuper-spatburgunder-2023/#2023",
 "ps": 185.0,
 "p6": null,
@@ -44150,7 +46033,8 @@
 "before": 215.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/weingut-klumpp-grauburgunder-2023/#2023": {
 "shop": "vinova",
@@ -44164,7 +46048,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/weingut-klumpp-rothenberg-grauburgunder-2020/#2023": {
 "shop": "vinova",
@@ -44178,13 +46063,14 @@
 "before": 380.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/weingut-klumpp-rothenberg-spatburgunder-2021/#2021": {
 "shop": "vinova",
 "src": "vinova.json",
 "name": "Weingut Klumpp, Rothenberg Spätburgunder 2021",
-"group": "bourgogne",
+"group": "spatburgunder_de",
 "url": "https://vinova.dk/vin/weingut-klumpp-rothenberg-spatburgunder-2021/#2021",
 "ps": 405.0,
 "p6": null,
@@ -44193,6 +46079,20 @@
 "exp": null,
 "first": "2026-12-22",
 "since": "2026-12-22"
+},
+"vinova|https://vinova.dk/vin/weingut-klumpp-weiherberg-pinot-noir-2022/#2022": {
+"shop": "vinova",
+"src": "vinova.json",
+"name": "Weingut Klumpp, Weiherberg Pinot Noir 2022",
+"group": "spatburgunder_de",
+"url": "https://vinova.dk/vin/weingut-klumpp-weiherberg-pinot-noir-2022/#2022",
+"ps": 405.0,
+"p6": 250.0,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-23",
+"since": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/weingut-klumpp-weissburgunder-2022/#2024": {
 "shop": "vinova",
@@ -44206,7 +46106,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/weingut-neumeister-weissburgunder-ried-klausen-1stk-2020-2/#2020": {
 "shop": "vinova",
@@ -44220,7 +46121,8 @@
 "before": 255.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/weingut-neumeister-weissburgunder-straden-2022/#2025": {
 "shop": "vinova",
@@ -44234,7 +46136,8 @@
 "before": 200.0,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-23"
 },
 "vinova|https://vinova.dk/vin/weingut-vollenweider-wolfer-goldgrube-auslese-2025/#2025": {
 "shop": "vinova",
