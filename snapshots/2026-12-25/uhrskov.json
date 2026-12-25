@@ -1,21 +1,16 @@
 {
  "url": "https://www.uhrskov-vine.dk/produkter/vin/roedvin/frankrig-roedvin/bourgogne-roedvin?p={p}",
- "total_reported": 429,
- "count": 429,
+ "total_reported": 432,
+ "count": 432,
  "items": [
   {
-   "text": "Domaine Frédéric Esmonin\n\nBourgogne Pinot Noir 2024 Les Genévrières, Domaine Frédéric Esmonin\n\n279,00 DKK ved 1 stk.\n\n149,00 DKK\nved 6 stk.\nSpar i alt 780,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/bourgogne-pinot-noir-2024-les-genevrieres-frederic-esmonin",
+   "text": "Machard de Gramont\n\nBourgogne Rouge 2025 Vierge Romaine, Marchard De Gramont\n\n220,00 DKK ved 1 stk.\n\n180,00 DKK\nved 6 stk.\nSpar i alt 240,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-2025-vierge-romaine-gramont",
    "page": 1
   },
   {
-   "text": "Morgon Le Plateau 2021, Chateau Grange Cochard\n\n279,00 DKK ved 1 stk.\n\n199,00 DKK\nved 6 stk.\nSpar i alt 480,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "text": "Morgon Le Plateau 2021, Chateau Grange Cochard\n\n279,00 DKK ved 1 stk.\n\n199,00 DKK\nved 6 stk.\nSpar i alt 480,00\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
    "href": "https://www.uhrskov-vine.dk/morgon-le-plateau-2021-chateau-grange-cochard",
-   "page": 1
-  },
-  {
-   "text": "Louis Jadot\n\nCote De Beaune-Villages 2020 Louis Jadot, Bourgogne\n\n315,00 DKK ved 1 stk.\n\n279,00 DKK\nved 6 stk.\nSpar i alt 216,00\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
-   "href": "https://www.uhrskov-vine.dk/cote-de-beaune-villages-2020-louis-jadot",
    "page": 1
   },
   {
@@ -69,7 +64,7 @@
    "page": 1
   },
   {
-   "text": "Louis Jadot\n\nCôte De Py 2021 Morgon Chateau Des Jaques, Louis Jadot\n\n339,00 DKK ved 1 stk.\n\n279,00 DKK\nved 6 stk.\nSpar i alt 360,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "text": "Louis Jadot\n\nCôte De Py 2021 Morgon Chateau Des Jaques, Louis Jadot\n\n339,00 DKK ved 1 stk.\n\n279,00 DKK\nved 6 stk.\nSpar i alt 360,00\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
    "href": "https://www.uhrskov-vine.dk/cote-du-py-morgon-2021-chateau-des-jacques",
    "page": 1
   },
@@ -114,23 +109,28 @@
    "page": 1
   },
   {
+   "text": "Christophe Buisson\n\nSaint-Romain Rouge 2020 Christophe Buisson, Bourgogne\n\n359,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 2-4 hverdage",
+   "href": "https://www.uhrskov-vine.dk/saint-romain-rouge-2020-christophe-buisson-bourgogne",
+   "page": 1
+  },
+  {
    "text": "Domaine Bachey-Legros\n\nSantenay 2023 1er Cru Clos Rousseau, Vielles Vignes, Bachey-Legros\n\n629,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/santenay-2023-cru-clos-rousseau-bachey-legros",
    "page": 1
   },
   {
-   "text": "Domaine Meix Foulot\n\nMercurey Rouge 2020 Domaine Du Meix-Foulot\n\n379,00 DKK ved 1 stk.\n\n279,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/mercurey-domaine-du-meix-foulot-2020",
+   "text": "Domaine Chofflet\n\nGivry 1er Cru 2022 Clos Jus, Domaine Chofflet\n\n489,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/givry-1er-cru-2022-clos-jus-domaine-chofflet",
    "page": 1
   },
   {
-   "text": "Christophe Buisson\n\nSaint-Romain Rouge 2020 Christophe Buisson, Bourgogne\n\n359,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 2-4 hverdage",
-   "href": "https://www.uhrskov-vine.dk/saint-romain-rouge-2020-christophe-buisson-bourgogne",
+   "text": "Domaine Meix Foulot\n\nMercurey Rouge 2020 Domaine Du Meix-Foulot\n\n379,00 DKK ved 1 stk.\n\n279,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/mercurey-domaine-du-meix-foulot-2020",
    "page": 2
   },
   {
-   "text": "Domaine Chofflet\n\nGivry 1er Cru 2022 Clos Jus, Domaine Chofflet\n\n489,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/givry-1er-cru-2022-clos-jus-domaine-chofflet",
+   "text": "Machard de Gramont\n\nVosne-Romanée 1er CRU Les Gaudichots 2025, Machard De Gramont\n\n1.300,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/vosne-romanee-les-gaudichots-gramont-2025-1",
    "page": 2
   },
   {
@@ -149,13 +149,13 @@
    "page": 2
   },
   {
-   "text": "Domaine Jean Grivot\n\nCoteaux Bourguignons 2021 Domaine Jean Grivot\n\n289,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/bourguignons-2021-domaine-jean-grivot",
+   "text": "Maison Champy\n\nMaison Champy Beaune 2019 Vieilles Vignes (ØKO)\n\n399,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 8-14 hverdage",
+   "href": "https://www.uhrskov-vine.dk/maison-champy-beaune-2019-pinot-noir",
    "page": 2
   },
   {
-   "text": "Maison Champy\n\nMaison Champy Beaune 2019 Vieilles Vignes (ØKO)\n\n399,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 8-14 hverdage",
-   "href": "https://www.uhrskov-vine.dk/maison-champy-beaune-2019-pinot-noir",
+   "text": "Domaine Jean Grivot\n\nCoteaux Bourguignons 2021 Domaine Jean Grivot\n\n289,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/bourguignons-2021-domaine-jean-grivot",
    "page": 2
   },
   {
@@ -164,28 +164,18 @@
    "page": 2
   },
   {
-   "text": "Domaine Bachey-Legros\n\nSantenay 2022 Les Champs Claudes Vielles Vignes, Domaine Bachey-Legros\n\n429,00 DKK ved 1 stk.\n\n329,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
-   "href": "https://www.uhrskov-vine.dk/santenay-2022-champs-claudes-vielles-vignes-bachey-legros",
-   "page": 2
-  },
-  {
-   "text": "Givry 1er La Brulée 2019 Domaine Francois Lumpp\n\n459,00 DKK ved 1 stk.\n\n379,00 DKK\nved 6 stk.\nSpar i alt 480,00\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
-   "href": "https://www.uhrskov-vine.dk/givry-1er-la-brulee-2019-domaine-francois-lumpp",
-   "page": 2
-  },
-  {
    "text": "Lucien Le Moine\n\nGevrey-Chambertin 1er Cru \"Lavaut Saint-Jacques\" 2021 Lucien Le Moine\n\n2.400,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-1er-cru-lavaut-saint-jacques-lucien-le-moine-2021",
    "page": 2
   },
   {
-   "text": "Domaine Lupé-Cholet\n\nAloxe-Corton 1er Cru 2017 Fournières, Domaine Lupé-Cholet\n\n559,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/aloxe-corton-1er-cru-2017-fournieres-domaine-lupe-cholet",
+   "text": "Domaine Sylvain Morey\n\nSantenay 2019 1er Cru Grand Clos Rousseau, Domaine Sylvain Morey\n\n439,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/santenay-2019-1er-cru-clos-rousseau-sylvain-morey",
    "page": 2
   },
   {
-   "text": "Domaine Sylvain Morey\n\nSantenay 2019 1er Cru Grand Clos Rousseau, Domaine Sylvain Morey\n\n439,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/santenay-2019-1er-cru-clos-rousseau-sylvain-morey",
+   "text": "Givry 1er La Brulée 2019 Domaine Francois Lumpp\n\n459,00 DKK ved 1 stk.\n\n379,00 DKK\nved 6 stk.\nSpar i alt 480,00\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
+   "href": "https://www.uhrskov-vine.dk/givry-1er-la-brulee-2019-domaine-francois-lumpp",
    "page": 2
   },
   {
@@ -214,11 +204,6 @@
    "page": 2
   },
   {
-   "text": "Georges Lignier\n\nGevrey-Chambertin 2021, Domaine Georges Lignier\n\n699,00 DKK ved 1 stk.\n\n599,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2021-domaine-georges-lignier",
-   "page": 2
-  },
-  {
    "text": "Domaine de la Pousse d'Or\n\nLa Pousse d´Or 2019 Volnay 1er CRU Clos de La Bousse D´Or BIO\n\n849,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/la-pousse-2019-volnay-clos-de-la-bousse",
    "page": 2
@@ -229,8 +214,13 @@
    "page": 2
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nNuits-Saint-Georges 1. CRU Aux Murgers 2020 Domaine Méo-Camuzet\n\n1.499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-1er-cru-aux-murgers-2020-meo-camuzet",
+   "text": "Georges Lignier\n\nGevrey-Chambertin 2021, Domaine Georges Lignier\n\n699,00 DKK ved 1 stk.\n\n599,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2021-domaine-georges-lignier",
+   "page": 2
+  },
+  {
+   "text": "Domaine Berthelemot\n\nGevrey-Chambertin 2022, Domaine Berthelemot ØKO\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2022-berthelemot",
    "page": 2
   },
   {
@@ -244,23 +234,18 @@
    "page": 2
   },
   {
-   "text": "Domaine Berthelemot\n\nGevrey-Chambertin 2022, Domaine Berthelemot ØKO\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2022-berthelemot",
-   "page": 3
+   "text": "Domaine Méo-Camuzet\n\nNuits-Saint-Georges 1. CRU Aux Murgers 2020 Domaine Méo-Camuzet\n\n1.499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-1er-cru-aux-murgers-2020-meo-camuzet",
+   "page": 2
   },
   {
    "text": "Domaine Lupé-Cholet\n\nMorey Saint Denis 1er Cru 2017 Les Sorbets, Domaine Lupé-Cholet\n\n649,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
    "href": "https://www.uhrskov-vine.dk/morey-saint-denis-premier-cru-2017-les-sorbets-lupe-cholet",
-   "page": 3
+   "page": 2
   },
   {
-   "text": "Domaine Lucien Muzard\n\nBourgogne Rouge 2023 Domaine Lucien Muzard\n\n249,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "text": "Domaine Lucien Muzard\n\nBourgogne Rouge 2023 Domaine Lucien Muzard\n\n249,00 DKK ved 1 stk.\n\n199,00 DKK\nved 6 stk.\nSpar i alt 300,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-2023-domaine-lucien-muzard",
-   "page": 3
-  },
-  {
-   "text": "Domaine Tupinier-Bautista\n\nMercurey Vielles Vignes 2023 Domaine Tupinier-Bautista\n\n379,00 DKK ved 1 stk.\n\n299,00 DKK\nved 2 stk.\nSpar i alt 160,00\nLæg i kurv\nIkke på Lager | Lev. 8-14 hverdage",
-   "href": "https://www.uhrskov-vine.dk/mercurey-vielles-vignes-2023-tupinier-bautista",
    "page": 3
   },
   {
@@ -274,8 +259,13 @@
    "page": 3
   },
   {
-   "text": "Domaine Lucien Muzard\n\nSantenay 2022 Clos de Tavannes Premier Cru, Domaine Lucien Muzard\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/santenay-2022-clos-de-tavannes-premier-cru-lucien-muzard",
+   "text": "Domaine Lucien Muzard\n\nSantenay 2023 Vieilles Vignes, Domaine Lucien Muzard\n\nFør: 349,00 DKK\n\n279,00 DKK\nved 1 stk.\nSpar 70,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/santenay-2023-vielles-vignes-lucien-muzard",
+   "page": 3
+  },
+  {
+   "text": "Domaine Méo-Camuzet\n\nVosne-Romanée 1. Cru Les Chaumes 2021 Domaine Méo-Camuzet\n\n1.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/vosne-romanee-meo-camuzet-1er-cru-les-chaumes-2021",
    "page": 3
   },
   {
@@ -284,13 +274,8 @@
    "page": 3
   },
   {
-   "text": "Domaine Lucien Muzard\n\nSantenay 2023 Vieilles Vignes, Domaine Lucien Muzard\n\nFør: 349,00 DKK\n\n279,00 DKK\nved 1 stk.\nSpar 70,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/santenay-2023-vielles-vignes-lucien-muzard",
-   "page": 3
-  },
-  {
-   "text": "Domaine Méo-Camuzet\n\nVosne-Romanée 1. Cru Les Chaumes 2021 Domaine Méo-Camuzet\n\n1.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/vosne-romanee-meo-camuzet-1er-cru-les-chaumes-2021",
+   "text": "Domaine Lucien Muzard\n\nSantenay 2022 Clos de Tavannes Premier Cru, Domaine Lucien Muzard\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/santenay-2022-clos-de-tavannes-premier-cru-lucien-muzard",
    "page": 3
   },
   {
@@ -309,16 +294,6 @@
    "page": 3
   },
   {
-   "text": "Domaine Ghislaine Barthod\n\nAux Beaux Bruns 1er CRU 2022 Chambolle-Musigny, Domaine Ghislaine Barthod\n\n1.695,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/aux-beaux-bruns-1er-cru-chambolle-musigny-2022-ghislaine-barthod",
-   "page": 3
-  },
-  {
-   "text": "Givry 1er Cru A Vigne Rouge 2020, Domaine Francois Lumpp\n\n549,00 DKK ved 1 stk.\n\n449,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/givry-1er-la-brulee-2020-domaine-francois-lumpp",
-   "page": 3
-  },
-  {
    "text": "Jean Chauvenet\n\nLes Perriers 1er CRU 2022 Nuits-Saint-Georges, Domaine Jean Chauvenet\n\n1.049,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
    "href": "https://www.uhrskov-vine.dk/jean-chauvenet-2022-nuits-saint-georgers-1er-cru-les-perrieres",
    "page": 3
@@ -329,13 +304,18 @@
    "page": 3
   },
   {
+   "text": "Domaine Albert Sounit\n\nMercurey 2021 Vieilles Vignes, Albert Sounit\n\n499,00 DKK ved 1 stk.\n\n425,00 DKK\nved 6 stk.\nSpar i alt 444,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/mercurey-2021-vieilles-vignes-albert-sounit",
+   "page": 3
+  },
+  {
    "text": "Chateau De Monthelie\n\nMonthelie 1er Cru Cuvée Indéfiniment 2019 Château de Monthelie, Domaine Eric de Suremain\n\n389,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/monhelie-infidement-2019-chateau-monthelie",
    "page": 3
   },
   {
-   "text": "Domaine Albert Sounit\n\nMercurey 2021 Vieilles Vignes, Albert Sounit\n\n499,00 DKK ved 1 stk.\n\n425,00 DKK\nved 6 stk.\nSpar i alt 444,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/mercurey-2021-vieilles-vignes-albert-sounit",
+   "text": "Givry 1er Cru A Vigne Rouge 2020, Domaine Francois Lumpp\n\n549,00 DKK ved 1 stk.\n\n449,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/givry-1er-la-brulee-2020-domaine-francois-lumpp",
    "page": 3
   },
   {
@@ -366,22 +346,22 @@
   {
    "text": "Nuits-Saint-Georges Premier CRU Clos de la Marechale 2020 Domaine Jacques-Frederic Mugnier\n\n1.695,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-marechale-premier-cru-2020-mugnier",
-   "page": 4
+   "page": 3
   },
   {
    "text": "Chambolle-Musigny 2023 Domaine Lecheneaut\n\n669,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/chambolle-musigny-2023-lecheneaut",
-   "page": 4
-  },
-  {
-   "text": "Domaine Méo-Camuzet\n\nVosne-Romanée 1. Cru Aux Brulées 2021 Domaine Méo-Camuzet\n\n7.200,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/vosne-romanee-1er-cru-aux-brulees-2021-meo-camuzet",
-   "page": 4
+   "page": 3
   },
   {
    "text": "Lucien Le Moine\n\nGevrey-Chambertin 1er Cru \"Les Cazetiers\" 2022 Lucien Le Moine\n\n2.798,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-1er-cru-cazetiers-lucien-le-moine-2022",
-   "page": 4
+   "page": 3
+  },
+  {
+   "text": "Domaine Méo-Camuzet\n\nRichebourg Grand Cru 2021 Domaine Méo-Camuzet\n\n19.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/richebourg-grand-cru-2021-domaine-meo-camuzet",
+   "page": 3
   },
   {
    "text": "Domaine Chofflet\n\nGivry 2020 La Piecé, Domaine Chofflet\n\n349,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
@@ -404,8 +384,8 @@
    "page": 4
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nRichebourg Grand Cru 2021 Domaine Méo-Camuzet\n\n19.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/richebourg-grand-cru-2021-domaine-meo-camuzet",
+   "text": "Domaine Méo-Camuzet\n\nVosne-Romanée 1. Cru Aux Brulées 2021 Domaine Méo-Camuzet\n\n7.200,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/vosne-romanee-1er-cru-aux-brulees-2021-meo-camuzet",
    "page": 4
   },
   {
@@ -426,11 +406,6 @@
   {
    "text": "Domaine Jean Grivot\n\nBourgogne Rouge 2022 Domaine Jean Grivot\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-jean-grivot-2022",
-   "page": 4
-  },
-  {
-   "text": "Domaine Jean Grivot\n\nChambolle-Musigny La Combe d'Orveau 2022 Domaine Jean Grivot\n\n999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-la-combe-d-orveau-2022-jean-grivot",
    "page": 4
   },
   {
@@ -459,7 +434,7 @@
    "page": 4
   },
   {
-   "text": "Maison Champy\n\nMaison Champy Beaune 2020 Vieilles Vignes (ØKO)\n\n449,00 DKK ved 1 stk.\n\n379,00 DKK\nved 6 stk.\nSpar i alt 420,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "text": "Maison Champy\n\nMaison Champy Beaune 2020 Vieilles Vignes (ØKO)\n\n449,00 DKK ved 1 stk.\n\n379,00 DKK\nved 6 stk.\nSpar i alt 420,00\nLæg i kurv\nIkke på Lager | Lev. 8-14 hverdage",
    "href": "https://www.uhrskov-vine.dk/maison-champy-beaune-2020-pinot-noir",
    "page": 4
   },
@@ -486,27 +461,27 @@
   {
    "text": "Domaine Forey\n\nMorey-Saint-Denis 2023 Domaine FOREY\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/morey-saint-denis-2023-domaine-forey",
-   "page": 5
+   "page": 4
   },
   {
    "text": "Domaine Jean Grivot\n\nCoteaux Bourguignons 2022 Domaine Jean Grivot\n\n289,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/bourguignons-2022-domaine-jean-grivot",
-   "page": 5
+   "page": 4
   },
   {
    "text": "Domaine Jean Grivot\n\nBourgogne Rouge 2023 Domaine Jean Grivot\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-jean-grivot-2023",
-   "page": 5
+   "page": 4
   },
   {
    "text": "Domaine Jean Grivot\n\nVosne-Romanée 2023 Domaine Jean Grivot\n\n849,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/vosne-romanee-jean-grivot-2023",
-   "page": 5
+   "page": 4
   },
   {
    "text": "Domaine Jean Grivot\n\nVosne-Romanée 1er Cru Les Rouges 2023 Domaine Jean Grivot\n\n1.599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/vosne-romanee-1er-cru-les-rouges-jean-grivot-2023",
-   "page": 5
+   "page": 4
   },
   {
    "text": "Domaine Jean Grivot\n\nNuits-Saint-Georges 2023 1er Cru Roncieres Domaine Jean Grivot\n\n1.449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -524,43 +499,43 @@
    "page": 5
   },
   {
-   "text": "Domaine de la Pousse d'Or\n\nLa Pousse d´Or 2018 Volnay 1er CRU Clos des 60 Ouvrees Monopole\n\n899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/la-pousse-2018-volnay-clos-60-ouvrees",
+   "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2019 Armand Rousseau\n\n45.000,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/chamertin-clos-de-beze-grand-cru-2019-armand-rousseau",
    "page": 5
   },
   {
-   "text": "Louis Jadot\n\nMusigny 2018 Grand Cru, Domaine Georges Comte Georges de Vogue\n\n8.499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/musigny-2018-grand-cru-comte-de-vogue",
+   "text": "Domaine Armand Rousseau\n\nCharmes-Chambertin Grand Cru 2020 Armand Rousseau\n\n11.000,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/charmes-chambertin-grand-cru-2020-domaine-armand-rousseau",
    "page": 5
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nCorton Grand CRU 2021 Clos Rognet Domaine Méo-Camuzet\n\n3.600,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/corton-grand-cru-2021-clos-rognet-meo-camuzet",
+   "text": "Domaine Armand Rousseau\n\nClos De La Roche Grand Cru 2021 Armand Rousseau\n\n11.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/clos-de-la-roche-grand-cru-2021-domaine-armand-rousseau",
    "page": 5
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nClos De Vougeot Grand Cru 2020 Domaine Méo-Camuzet\n\n3.400,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/clos-de-vougeot-grand-cru-2020-meo-camuzet",
+   "text": "Domaine Armand Rousseau\n\nGevrey-Chambertin 1.Cru Clos St. Jacques 2021, Armand Rousseau\n\n9.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-1er-cru-clos-st-jacques-2021-armand-rousseau",
    "page": 5
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nEchezeaux Grand Cru 2020 Domaine Méo-Camuzet\n\n6.000,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/eschezeaux-grand-cru-2020-meo-camuzet",
+   "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2013 Armand Rousseau\n\n34.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/chamertin-clos-de-beze-grand-cru-2013-armand-rousseau",
    "page": 5
   },
   {
-   "text": "Lucien Le Moine\n\nChambolle-Musigny 1. Cru Les Baudes 2022 Lucien Le Moine\n\n2.798,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-1-cru-les-baudes-le-moine",
+   "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2014 Armand Rousseau\n\n25.000,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/chamertin-clos-de-beze-grand-cru-2014-armand-rousseau",
    "page": 5
   },
   {
-   "text": "Domaine Armand Rousseau\n\nGevrey-Chambertin 1.Cru Clos St. Jacques 2018, Armand Rousseau\n\n13.500,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-1er-cru-clos-st-jacques-2018-armand-rousseau",
+   "text": "Domaine Armand Rousseau\n\nLavaux St. Jacques 1.CRU 2021 Gevrey-Chambertin, Armand Rousseau\n\n7.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/lavaux-st-jacques-2021-gevrey-chambertin-armand-rousseau",
    "page": 5
   },
   {
-   "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2018 Armand Rousseau\n\n34.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/chambertin-clos-de-beze-grand-cru-2018-armand-rousseau",
+   "text": "Christophe Buisson\n\nSavigny-les-Beaune Rouge 2020 Christophe Buisson, Bourgogne\n\n359,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 2-4 hverdage",
+   "href": "https://www.uhrskov-vine.dk/savigny-les-beaune-rouge-2020-christophe-buisson-bourgogne",
    "page": 5
   },
   {
@@ -569,39 +544,124 @@
    "page": 5
   },
   {
+   "text": "Domaine de la Pousse d'Or\n\nLa Pousse d´Or 2018 Volnay 1er CRU Clos des 60 Ouvrees Monopole\n\n899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/la-pousse-2018-volnay-clos-60-ouvrees",
+   "page": 5
+  },
+  {
+   "text": "Domaine Bachey-Legros\n\nSantenay 2020 1er Cru Clos Rousseau, Vielles Vignes, Bachey-Legros\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
+   "href": "https://www.uhrskov-vine.dk/santenay-1er-cru-clos-rousseau-vieilles-vignes-legros",
+   "page": 5
+  },
+  {
+   "text": "Domaine Lucien Muzard\n\nSantenay 2023 Clos Faubard Premier Cru, Domaine Lucien Muzard\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/santenay-2023-clos-faubard-premier-cru-muzard",
+   "page": 5
+  },
+  {
+   "text": "Domaine Lucien Muzard\n\nSantenay 2022 Clos Faubard Premier Cru, Domaine Lucien Muzard\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/santenay-2022-clos-de-mouches-muzard",
+   "page": 5
+  },
+  {
+   "text": "Domaine Armand Rousseau\n\nCharmes-Chambertin Grand Cru 2021 Armand Rousseau\n\n9.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/charmes-chambertin-grand-cru-2021-domaine-armand-rousseau",
+   "page": 5
+  },
+  {
+   "text": "Domaine Méo-Camuzet\n\nClos De Vougeot Grand Cru 2021 Domaine Méo-Camuzet\n\n3.500,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/clos-de-vougeot-grand-cru-2021-meo-camuzet",
+   "page": 5
+  },
+  {
+   "text": "Domaine Méo-Camuzet\n\nEchezeaux Grand Cru 2021 Domaine Méo-Camuzet\n\n5.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/eschezeaux-grand-cru-2021-meo-camuzet",
+   "page": 5
+  },
+  {
+   "text": "Lucien Le Moine\n\nChambolle Musigny 1. Cru \"Les Haut Doix\" 2021 Lucien Le Moine\n\n2.600,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-1-cru-les-haut-doix-2021-lucien-le-moine",
+   "page": 5
+  },
+  {
+   "text": "Lucien Le Moine\n\nVougeot 1. Cru 2021 Petit Vougeot, Lucien Le Moine\n\n2.200,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/vougeot-1-cru-2021-petit-vougeot-lucien-le-moine",
+   "page": 5
+  },
+  {
+   "text": "Lucien Le Moine\n\nVosne-Romanée 1. Cru 2021 Les Chaumes, Lucien Le Moine\n\n2.800,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/vosne-romanee-1-cru-2021-les-chaumes-le-moine",
+   "page": 5
+  },
+  {
+   "text": "Lucien Le Moine\n\nCorton Les Chaumes Grand Cru 2021, Lucien Le Moine\n\n2.200,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/corton-grand-cru-2021-les-chaumes-lucien-le-moine",
+   "page": 5
+  },
+  {
+   "text": "Domaine Edmond Cornu & Fils\n\nLadoix Vieilles Vignes 2022 Domaine Edmond Cornu\n\n399,00 DKK ved 1 stk.\n\n349,00 DKK\nved 6 stk.\nSpar i alt 300,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/ladoix-vielles-vignes-2022-edmond-cornu",
+   "page": 5
+  },
+  {
+   "text": "Domaine Christian Clerget\n\nVougeot 1er Cru Les Petits Vougeots 2021 Domaine Christian Clerget\n\n1.295,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
+   "href": "https://www.uhrskov-vine.dk/vougeot-les-petits-vougeots-2021-christian-clerget",
+   "page": 6
+  },
+  {
+   "text": "Domaine Christian Clerget\n\nChambolle-Musigny 2022 1er CRU Les Charmes, Domaine Christian Clerget\n\n1.295,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-2022-1er-cru-les-charmes-clerget",
+   "page": 6
+  },
+  {
+   "text": "Christian Clerget\n\nVosne-Romanée Les Violettes 2022 Domaine Christian Clerget\n\n1.095,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/vosne-romanee-les-violettes-2022-christian-clerget",
+   "page": 6
+  },
+  {
+   "text": "Domaine de la Pousse d'Or\n\nLa Pousse d´Or 2019 Volnay 1er CRU Clos des 60 Ouvrees Monopole\n\n899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/la-pousse-2019-volnay-clos-60-ouvrees",
+   "page": 6
+  },
+  {
+   "text": "Lucien Le Moine\n\nMAGNUM Morgon Rouge 2019 Lucien Le Moine\n\n1.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/magnum-morgon-rouge-2019-lucien-le-moine",
+   "page": 6
+  },
+  {
    "text": "Christian Clerget\n\nChambolle-Musigny 2020 Domaine Christian Clerget\n\n799,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
    "href": "https://www.uhrskov-vine.dk/chambolle-musigny-2020-clerget",
-   "page": 5
+   "page": 6
   },
   {
    "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2020 Armand Rousseau\n\n38.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/chamertin-clos-de-beze-grand-cru-2020-armand-rousseau",
-   "page": 5
+   "page": 6
   },
   {
    "text": "Domaine Humbert Freres\n\nBourgogne Cote d'Or Rouge 2018 Domaine Humbert Freres\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/bourgogne-cote-d-or-rouge-2018-domaine-humbert-freres",
-   "page": 5
+   "page": 6
   },
   {
    "text": "Domaine Chofflet\n\nGivry 1er Cru 2023 Clos Jus, Domaine Chofflet\n\n479,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
    "href": "https://www.uhrskov-vine.dk/givry-1er-cru-2023-clos-jus-domaine-chofflet",
-   "page": 5
+   "page": 6
   },
   {
    "text": "Domaine Chofflet\n\nGivry 2023 La Piecé, Domaine Chofflet\n\n349,00 DKK ved 1 stk.\n\n319,00 DKK\nved 6 stk.\nSpar i alt 180,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/givry-2023-la-piece-domaine-chofflet",
-   "page": 5
+   "page": 6
   },
   {
    "text": "Domaine Chofflet\n\nGivry 1er Cru 2021 En Choué, Domaine Chofflet\n\n439,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
    "href": "https://www.uhrskov-vine.dk/givry-1er-cru-2021-en-choue-domaine-chofflet",
-   "page": 5
+   "page": 6
   },
   {
    "text": "Lucien Le Moine\n\nVolnay 1. Cru Les Caillerets 2020, Lucien Le Moine\n\n1.600,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/volnay-premier-cru-les-caillerets-2020-lucien-le-moine",
-   "page": 5
+   "page": 6
   },
   {
    "text": "Lucien Le Moine\n\nChambertin Clos de Beze Grand Cru 2020 Lucien Le Moine\n\n6.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -664,138 +724,53 @@
    "page": 6
   },
   {
-   "text": "Domaine de la Pousse d'Or\n\nLa Pousse d´Or 2019 Volnay 1er CRU Clos des 60 Ouvrees Monopole\n\n899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/la-pousse-2019-volnay-clos-60-ouvrees",
-   "page": 6
-  },
-  {
    "text": "Louis Jadot\n\nChambolle-Musigny Les Amoureuses 2012, Louis Jadot\n\n2.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/chambolle-musigny-les-amoureuses-2012-luis-jadot",
-   "page": 6
+   "page": 7
   },
   {
    "text": "Louis Jadot\n\nChambolle-Musigny 2006 Les Amoureuses, Louis Jadot\n\n3.495,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/chambolle-musigny-2006-les-amoureuses-louis-jadot",
-   "page": 6
+   "page": 7
   },
   {
    "text": "Louis Jadot\n\nRichebourg 2006 Grand CRU, Louis Jadot\n\n9.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/richebourg-2006-grand-cru-louis-jadot",
-   "page": 6
-  },
-  {
-   "text": "Lucien Le Moine\n\nMAGNUM Morgon Rouge 2019 Lucien Le Moine\n\n1.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/magnum-morgon-rouge-2019-lucien-le-moine",
-   "page": 6
-  },
-  {
-   "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2019 Armand Rousseau\n\n45.000,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/chamertin-clos-de-beze-grand-cru-2019-armand-rousseau",
-   "page": 6
-  },
-  {
-   "text": "Domaine Armand Rousseau\n\nCharmes-Chambertin Grand Cru 2020 Armand Rousseau\n\n11.000,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/charmes-chambertin-grand-cru-2020-domaine-armand-rousseau",
-   "page": 6
-  },
-  {
-   "text": "Domaine Armand Rousseau\n\nClos De La Roche Grand Cru 2021 Armand Rousseau\n\n11.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/clos-de-la-roche-grand-cru-2021-domaine-armand-rousseau",
-   "page": 6
-  },
-  {
-   "text": "Domaine Armand Rousseau\n\nGevrey-Chambertin 1.Cru Clos St. Jacques 2021, Armand Rousseau\n\n9.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-1er-cru-clos-st-jacques-2021-armand-rousseau",
-   "page": 6
-  },
-  {
-   "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2013 Armand Rousseau\n\n34.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/chamertin-clos-de-beze-grand-cru-2013-armand-rousseau",
-   "page": 6
-  },
-  {
-   "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2014 Armand Rousseau\n\n25.000,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/chamertin-clos-de-beze-grand-cru-2014-armand-rousseau",
-   "page": 6
-  },
-  {
-   "text": "Domaine Armand Rousseau\n\nLavaux St. Jacques 1.CRU 2021 Gevrey-Chambertin, Armand Rousseau\n\n7.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/lavaux-st-jacques-2021-gevrey-chambertin-armand-rousseau",
-   "page": 6
-  },
-  {
-   "text": "Christophe Buisson\n\nSavigny-les-Beaune Rouge 2020 Christophe Buisson, Bourgogne\n\n359,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 2-4 hverdage",
-   "href": "https://www.uhrskov-vine.dk/savigny-les-beaune-rouge-2020-christophe-buisson-bourgogne",
    "page": 7
   },
   {
-   "text": "Domaine Bachey-Legros\n\nSantenay 2020 1er Cru Clos Rousseau, Vielles Vignes, Bachey-Legros\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
-   "href": "https://www.uhrskov-vine.dk/santenay-1er-cru-clos-rousseau-vieilles-vignes-legros",
+   "text": "Louis Jadot\n\nMusigny 2018 Grand Cru, Domaine Georges Comte Georges de Vogue\n\n8.499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/musigny-2018-grand-cru-comte-de-vogue",
    "page": 7
   },
   {
-   "text": "Domaine Lucien Muzard\n\nSantenay 2023 Clos Faubard Premier Cru, Domaine Lucien Muzard\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/santenay-2023-clos-faubard-premier-cru-muzard",
+   "text": "Domaine Méo-Camuzet\n\nCorton Grand CRU 2021 Clos Rognet Domaine Méo-Camuzet\n\n3.600,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/corton-grand-cru-2021-clos-rognet-meo-camuzet",
    "page": 7
   },
   {
-   "text": "Domaine Lucien Muzard\n\nSantenay 2022 Clos Faubard Premier Cru, Domaine Lucien Muzard\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/santenay-2022-clos-de-mouches-muzard",
+   "text": "Domaine Méo-Camuzet\n\nClos De Vougeot Grand Cru 2020 Domaine Méo-Camuzet\n\n3.400,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/clos-de-vougeot-grand-cru-2020-meo-camuzet",
    "page": 7
   },
   {
-   "text": "Domaine Armand Rousseau\n\nCharmes-Chambertin Grand Cru 2021 Armand Rousseau\n\n9.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/charmes-chambertin-grand-cru-2021-domaine-armand-rousseau",
+   "text": "Domaine Méo-Camuzet\n\nEchezeaux Grand Cru 2020 Domaine Méo-Camuzet\n\n6.000,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/eschezeaux-grand-cru-2020-meo-camuzet",
    "page": 7
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nClos De Vougeot Grand Cru 2021 Domaine Méo-Camuzet\n\n3.500,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/clos-de-vougeot-grand-cru-2021-meo-camuzet",
+   "text": "Lucien Le Moine\n\nChambolle-Musigny 1. Cru Les Baudes 2022 Lucien Le Moine\n\n2.798,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-1-cru-les-baudes-le-moine",
    "page": 7
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nEchezeaux Grand Cru 2021 Domaine Méo-Camuzet\n\n5.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/eschezeaux-grand-cru-2021-meo-camuzet",
+   "text": "Domaine Armand Rousseau\n\nGevrey-Chambertin 1.Cru Clos St. Jacques 2018, Armand Rousseau\n\n13.500,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-1er-cru-clos-st-jacques-2018-armand-rousseau",
    "page": 7
   },
   {
-   "text": "Lucien Le Moine\n\nChambolle Musigny 1. Cru \"Les Haut Doix\" 2021 Lucien Le Moine\n\n2.600,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-1-cru-les-haut-doix-2021-lucien-le-moine",
-   "page": 7
-  },
-  {
-   "text": "Lucien Le Moine\n\nVougeot 1. Cru 2021 Petit Vougeot, Lucien Le Moine\n\n2.200,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/vougeot-1-cru-2021-petit-vougeot-lucien-le-moine",
-   "page": 7
-  },
-  {
-   "text": "Lucien Le Moine\n\nVosne-Romanée 1. Cru 2021 Les Chaumes, Lucien Le Moine\n\n2.800,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/vosne-romanee-1-cru-2021-les-chaumes-le-moine",
-   "page": 7
-  },
-  {
-   "text": "Lucien Le Moine\n\nCorton Les Chaumes Grand Cru 2021, Lucien Le Moine\n\n2.200,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/corton-grand-cru-2021-les-chaumes-lucien-le-moine",
-   "page": 7
-  },
-  {
-   "text": "Domaine Edmond Cornu & Fils\n\nLadoix Vieilles Vignes 2022 Domaine Edmond Cornu\n\n399,00 DKK ved 1 stk.\n\n349,00 DKK\nved 6 stk.\nSpar i alt 300,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/ladoix-vielles-vignes-2022-edmond-cornu",
-   "page": 7
-  },
-  {
-   "text": "Domaine Christian Clerget\n\nVougeot 1er Cru Les Petits Vougeots 2021 Domaine Christian Clerget\n\n1.295,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 3-5 hverdage",
-   "href": "https://www.uhrskov-vine.dk/vougeot-les-petits-vougeots-2021-christian-clerget",
-   "page": 7
-  },
-  {
-   "text": "Domaine Christian Clerget\n\nChambolle-Musigny 2022 1er CRU Les Charmes, Domaine Christian Clerget\n\n1.295,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-2022-1er-cru-les-charmes-clerget",
-   "page": 7
-  },
-  {
-   "text": "Christian Clerget\n\nVosne-Romanée Les Violettes 2022 Domaine Christian Clerget\n\n1.095,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/vosne-romanee-les-violettes-2022-christian-clerget",
+   "text": "Domaine Armand Rousseau\n\nChambertin Clos De Beze Grand Cru 2018 Armand Rousseau\n\n34.995,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/chambertin-clos-de-beze-grand-cru-2018-armand-rousseau",
    "page": 7
   },
   {
@@ -846,27 +821,27 @@
   {
    "text": "Bourgogne Cote d'Or Rouge 2022 Domaine Huguenot\n\n399,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/bourgogne-cote-d-or-rouge-2022-domaine-huguenot",
-   "page": 8
+   "page": 7
   },
   {
    "text": "Edouard Delaunay\n\nNuits-Saint-Georges Vieilles Vignes 2019 Le Village, Edouard Delaunay\n\n699,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-vieilles-vignes-2019-le-village-delaunay",
-   "page": 8
+   "page": 7
   },
   {
    "text": "Edouard Delaunay\n\nCotes de Nuits Villages 2021 Les Combes, Edouard Delaunay\n\n499,00 DKK ved 1 stk.\n\n399,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/cotes-de-nuits-villages-2021-edouard-delaunay",
-   "page": 8
+   "page": 7
   },
   {
    "text": "Domaine Philippe Bouzereau\n\nBeaune 1er Cru Rouge 2021 Les Teurons, Domaine Philippe Bouzereau\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
    "href": "https://www.uhrskov-vine.dk/beaune-1-cru-2021-les-teurons-philippe-bouzereau",
-   "page": 8
+   "page": 7
   },
   {
    "text": "Domaine Philippe Bouzereau\n\nPommard 2021 Domaine Philippe Bouzereau\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/pommard-2021-domaine-philippe-bouzereau",
-   "page": 8
+   "page": 7
   },
   {
    "text": "Domaine Jean Grivot\n\nVosne-Romanée 1er Cru Les Rouges 2022 Domaine Jean Grivot\n\n1.599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -906,6 +881,11 @@
   {
    "text": "Domaine Jean Grivot\n\nNuits-Saint-Georges 1er Cru Aux Boudots 2022 Domaine Jean Grivot\n\n1.899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-1er-cru-aux-boudots-2022-jean-grivot",
+   "page": 8
+  },
+  {
+   "text": "Francois Gaunoux\n\nPommard 2022 Les Tavannes, Domaine Francois Gaunoux\n\n499,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/pommard-2022-les-tavannes-fracois-gaunoux",
    "page": 8
   },
   {
@@ -966,22 +946,22 @@
   {
    "text": "Maison Champy\n\nPernand-Vergelesses Rouge 1er Cru Ile de Vergelesses 2020, Maison Champy\n\n599,00 DKK ved 1 stk.\n\n549,00 DKK\nved 6 stk.\nSpar i alt 300,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/pernand-vergelesses-rouge-ile-de-vergelesses-1-er-cru-champy",
-   "page": 9
+   "page": 8
   },
   {
    "text": "Domaine Forey\n\nNuits-Saint-Georges 1er CRU Les Perrieres 2022 Domaine FOREY\n\n729,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-1er-cru-perrieres-2022-domaine-forey",
-   "page": 9
+   "page": 8
   },
   {
    "text": "Domaine Forey\n\nClos Vougeot Grand Cru 2022 Domaine FOREY\n\n1.599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/clos-vougeot-grand-cru-2022-domaine-forey",
-   "page": 9
+   "page": 8
   },
   {
    "text": "Domaine Bruno Clavelier\n\nLes Hautes Maizieres 2022 Vosne Romanee, Domaine Bruno Clavelier\n\n1.295,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/les-hautes-maizieres-2022-vosne-romanee-clavelier-15533",
-   "page": 9
+   "page": 8
   },
   {
    "text": "Domaine Lucien Muzard\n\nSantenay 2023 Clos de Mouches Premier Cru, Domaine Lucien Muzard\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -1086,27 +1066,22 @@
   {
    "text": "Georges Lignier\n\nGevrey-Chambertin 2023 Domaine Georges Lignier\n\n749,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 2-4 hverdage",
    "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2023-domaine-georges-lignier",
-   "page": 10
+   "page": 9
   },
   {
    "text": "Georges Lignier\n\nGevrey-Chambertin 1er Cru 2023 Les Combottes, Georges Lignier\n\n1.749,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-1-cru-2023-les-combottes-lignier",
-   "page": 10
+   "page": 9
   },
   {
    "text": "Domaine Odoul-Coquard\n\nMorey-Saint-Denis 2022 Aux Cheseaux, Domaine Odoul-Coquard\n\n669,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 5-8 hverdage",
    "href": "https://www.uhrskov-vine.dk/morey-saint-denis-2022-aux-cheseaux-odoul-coquard",
-   "page": 10
+   "page": 9
   },
   {
    "text": "Domaine Bachey-Legros\n\nMAGNUM Santenay 2023 1er Cru Clos Rousseau, Vielles Vignes, Bachey-Legros 150CL\n\n1.195,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/magnum-santenay-1er-cru-clos-rousseau-legros-2023",
-   "page": 10
-  },
-  {
-   "text": "Domaine Tupinier-Bautista\n\nMercurey 1er Cru Les Vellées 2023 Domaine Tupinier-Bautista\n\n499,00 DKK ved 1 stk.\n\n379,00 DKK\nved 2 stk.\nSpar i alt 240,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/mercurey-1er-cru-les-vellees-tupinier-bautista",
-   "page": 10
+   "page": 9
   },
   {
    "text": "Domaine Edmond Cornu & Fils\n\nSavigny-les-Beaune 2022 Domaine Edmond Cornu\n\n429,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -1206,27 +1181,27 @@
   {
    "text": "Domaine Jean Grivot\n\nVosne-Romanée 1er Cru Les Chaumes 2023 Domaine Jean Grivot\n\n1.599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/vosne-romanee-1er-cru-les-chaumes-jean-grivot-2023",
-   "page": 11
+   "page": 10
   },
   {
    "text": "Domaine Jean Grivot\n\nNuits-Saint-Georges 1er Cru Aux Boudots 2023 Domaine Jean Grivot\n\n1.899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-1er-cru-aux-boudots-2023-jean-grivot",
-   "page": 11
+   "page": 10
   },
   {
    "text": "Domaine Jean Grivot\n\nNuits-Saint-Georges Aux Lavieres 2023 Domaine Jean Grivot\n\n749,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-aux-lavieres-2023-jean-grivot",
-   "page": 11
+   "page": 10
   },
   {
    "text": "Domaine Jean Grivot\n\nNuits-Saint-Georges Les Charmois 2023 Domaine Jean Grivot\n\n749,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-les-charmois-2023-jean-grivot",
-   "page": 11
+   "page": 10
   },
   {
    "text": "La Combe Orveaux 2023 Chambolle-Musigny, Domaine Jean Grivot\n\n1.098,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/la-combe-orveaux-2023-chambolle-musigny-jean-grivot",
-   "page": 11
+   "page": 10
   },
   {
    "text": "Domaine Bruno Clavelier\n\nBourgogne Passetoutgrain 2023 Domaine Bruno Clavelier\n\n299,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -1304,11 +1279,6 @@
    "page": 11
   },
   {
-   "text": "Domaine Arnoux-Lachaux\n\nNuits-Saint-Georges 1er CRU Clos Des Corvees Pagets 2022 Domaine Arnoux-Lachaux\n\n4.980,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-1er-cru-clos-des-corees-pagets-2022-arnoux-lachaux",
-   "page": 11
-  },
-  {
    "text": "Domaine Arnoux-Lachaux\n\nVosne-Romanee 1er CRU Les Chaumes 2022 Domaine Arnoux-Lachaux\n\n4.980,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/vosne-romanee-1er-cru-les-chaumes-2022-arnoux-lachaux",
    "page": 11
@@ -1326,32 +1296,32 @@
   {
    "text": "Domaine Ghislaine Barthod\n\nLes Cras 1er CRU 2020 Chambolle-Musigny, Domaine Ghislaine Barthod\n\n2.195,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/les-cras-1er-cru-chambolle-musigny-2020-ghislaine-barthod-15987",
-   "page": 12
+   "page": 11
   },
   {
    "text": "Domaine Ghislaine Barthod\n\nLes Baudes 1er CRU 2022 Chambolle-Musigny, Domaine Ghislaine Barthod\n\n1.495,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/les-baudes-1er-cru-chambolle-musigny-2022-ghislaine-barthod",
-   "page": 12
+   "page": 11
   },
   {
    "text": "Domaine Louis Boillot\n\nGevrey-Chambertin 2022, Domaine Louis Boillot\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2022-domaine-louis-boillot",
-   "page": 12
+   "page": 11
   },
   {
    "text": "Domaine Louis Boillot\n\nGevrey-Chambertin Evocelles 2022, Domaine Louis Boillot\n\n799,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-evocelles-2022-domaine-louis-boillot",
-   "page": 12
+   "page": 11
   },
   {
    "text": "Domaine Louis Boillot\n\nNuits-Saint-Georges 1er CRU Les Pruliers 2022, Domaine Louis Boillot\n\n899,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-1er-cru-les-pruliers-2022-louis-boillot",
-   "page": 12
+   "page": 11
   },
   {
    "text": "Domaine Louis Boillot\n\nVolnay 1er CRU Les Angles 2022, Domaine Louis Boillot\n\n699,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/volnay-1er-cru-les-angles-2022-louis-boillot",
-   "page": 12
+   "page": 11
   },
   {
    "text": "Lucien Le Moine\n\nGevrey-Chambertin 1er Cru \"Lavaut Saint-Jacques\" 2023 Lucien Le Moine\n\n2.500,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -1446,32 +1416,32 @@
   {
    "text": "Domaine Denis Mortet\n\nLavaux Saint-Jacques 1. CRU 2024 Gevrey-Chambertin, Domaine Denis Mortet\n\n3.350,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/lavaux-saint-jacques-1er-cru-2024-gevrey-chambertin-denis-mortet",
-   "page": 13
+   "page": 12
   },
   {
    "text": "Bourgogne Cote D'Or 2023 Auguste & Maurice\n\n299,00 DKK ved 1 stk.\n\n249,00 DKK\nved 6 stk.\nSpar i alt 300,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/bourgogne-cote-d-or-2023-august-maurice",
-   "page": 13
+   "page": 12
   },
   {
    "text": "Domaine Gerard Mugneret\n\nNuits-Saint-Georges 2023 1er Cru Aux Cras, Gerard Mugneret\n\n1.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-aux-cras-premier-cru-2023-mugneret",
-   "page": 13
+   "page": 12
   },
   {
    "text": "Domaine Gerard Mugneret\n\nVosne-Romanée 2023 1er Cru Les Suchots, Gerard Mugneret\n\n1.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/vosne-romanee-les-suchots-premier-cru-2023-mugneret",
-   "page": 13
+   "page": 12
   },
   {
    "text": "Domaine Gerard Mugneret\n\nChambolle-Musigny 2023 1er Cru Les Charmes, Gerard Mugneret\n\n1.999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/chambolle-musigny-les-charmes-premier-cru-2023-mugneret",
-   "page": 13
+   "page": 12
   },
   {
    "text": "Domaine Gerard Mugneret\n\nVosne-Romanée 2023 Aux Vigneux, Gerard Mugneret\n\n869,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/vosne-romanee-aux-vigneux-2023-mugneret",
-   "page": 13
+   "page": 12
   },
   {
    "text": "Domaine Gerard Mugneret\n\nVosne-Romanée 2023 Cuvée Quatrain, Gerard Mugneret\n\n749,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -1566,32 +1536,32 @@
   {
    "text": "Domaine Odoul-Coquard\n\nMorey-Saint-Denis 2023 Les Crais Gillon, Domaine Odoul-Coquard\n\n699,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/morey-saint-denis-2023-les-crais-gillon-odoul-coquard",
-   "page": 14
+   "page": 13
   },
   {
    "text": "Domaine Odoul-Coquard\n\nChambolle-Musigny 2023 Vielles Vignes, Domaine Odoul-Coquard\n\n799,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/chambolle-musigny-2023-vielles-vignes-odoul-coquard",
-   "page": 14
+   "page": 13
   },
   {
    "text": "Pernand-Vergelesses Les Belles Filles 2023 Domaine Rapet\n\n605,00 DKK ved 1 stk.\n\n489,00 DKK\nved 6 stk.\nSpar i alt 696,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/pernand-vergelesses-les-belles-filles-2023-rapet",
-   "page": 14
+   "page": 13
   },
   {
    "text": "Chorey-Les-Beaune Vieilles Vignes 2022 Domaine Rapet\n\n559,00 DKK ved 1 stk.\n\n419,00 DKK\nved 6 stk.\nSpar i alt 840,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/chorey-les-beaune-vieilles-vignes-2022-rapet",
-   "page": 14
+   "page": 13
   },
   {
    "text": "Maison Champy\n\nMaison Champy Pommard 2020 (ØKO)\n\n699,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/maison-champy-pommard-2020-oko",
-   "page": 14
+   "page": 13
   },
   {
    "text": "Cote de Nuits Villages 2023 Aux Fauques, Domaine Jean-Charles Rion\n\n449,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/cote-de-nuits-villages-2023-domaine-jean-charles-rion",
-   "page": 14
+   "page": 13
   },
   {
    "text": "Vosne Romanée 2023 Hauts Beaux Monts, Domaine Jean-Charles Rion\n\n999,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
@@ -1616,11 +1586,6 @@
   {
    "text": "Domaine Michel Lafarge\n\nVolnay 1er CRU Les Mitans 2023 Domaine Michel Lafarge\n\n1.099,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/volnay-1er-cru-les-mitans-2023-domaine-michel-lafarge",
-   "page": 14
-  },
-  {
-   "text": "Domaine de Bellene\n\nBourgogne Pinot Noir Vieilles Vignes 2023 Maison Dieu, Domaine de Bellene\n\n339,00 DKK ved 1 stk.\n\n135,00 DKK\nved 12 stk.\nSpar i alt 2448,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/bourgogne-pinot-noir-vieilles-vignes-2023-maison-dieu-bellene",
    "page": 14
   },
   {
@@ -1686,36 +1651,76 @@
   {
    "text": "La Combe Orveaux 2024 Chambolle-Musigny, Domaine Jean Grivot\n\n1.099,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/la-combe-orveaux-2024-chambolle-musigny-jean-grivot",
-   "page": 15
+   "page": 14
   },
   {
    "text": "Chambolle-Musigny 2024 Domaine Lecheneaut\n\n669,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/chambolle-musigny-2024-lecheneaut",
-   "page": 15
+   "page": 14
   },
   {
-   "text": "Francois Gaunoux\n\nPommard 2020 1er CRU Les Rugiens, Domaine Francois Gaunoux\n\n1.199,00 DKK\nved 1 stk.\nLæg i kurv\nIkke på Lager | Lev. 8-14 hverdage",
+   "text": "Francois Gaunoux\n\nPommard 2020 1er CRU Les Rugiens, Domaine Francois Gaunoux\n\n1.199,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/pommard-2020-les-rugiens-1er-cru-fracois-gaunoux",
-   "page": 15
+   "page": 14
   },
   {
-   "text": "Domaine Chavy-Chouet\n\nBourgogne Rouge 2025 La Taupe Domaine Chavy-Chouet\n\n339,00 DKK ved 1 stk.\n\n199,00 DKK\nved 6 stk.\nSpar i alt 840,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "text": "Domaine Chavy-Chouet\n\nBourgogne Rouge 2025 La Taupe Domaine Chavy-Chouet\n\n339,00 DKK ved 1 stk.\n\n225,00 DKK\nved 6 stk.\nSpar i alt 684,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-2025-la-taupe-domaine-chavy-chouet",
-   "page": 15
+   "page": 14
   },
   {
-   "text": "Domaine Chavy-Chouet\n\nMaranges Rouge 2025 Les Plantes Domaine Chavy-Chouet\n\n399,00 DKK ved 1 stk.\n\n249,00 DKK\nved 6 stk.\nSpar i alt 900,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "text": "Domaine Chavy-Chouet\n\nMaranges Rouge 2025 Les Plantes Domaine Chavy-Chouet\n\n399,00 DKK ved 1 stk.\n\n299,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/maranges-rouge-2025-les-plantes-domaine-chavy-chouet-2",
-   "page": 15
+   "page": 14
   },
   {
-   "text": "Domaine Chavy-Chouet\n\nMaranges Blanc 2024 Les Meurees Domaine Chavy-Chouet\n\n399,00 DKK ved 1 stk.\n\n249,00 DKK\nved 6 stk.\nSpar i alt 900,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "text": "Domaine Chavy-Chouet\n\nMaranges Blanc 2024 Les Meurees Domaine Chavy-Chouet\n\n399,00 DKK ved 1 stk.\n\n299,00 DKK\nved 6 stk.\nSpar i alt 600,00\nLæg i kurv\nLevering 1-3 hverdage",
    "href": "https://www.uhrskov-vine.dk/maranges-blanc-2024-les-meurees-domaine-chavy-chouet",
+   "page": 14
+  },
+  {
+   "text": "Domaine Chavy-Chouet\n\nPommard 2025 1er Cru Les Chanlins Domaine Chavy-Chouet\n\n999,00 DKK ved 1 stk.\n\n749,00 DKK\nved 6 stk.\nSpar i alt 1500,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/pommard-2025-1er-cru-les-chanlins-domaine-chavy-chouet",
+   "page": 14
+  },
+  {
+   "text": "Machard de Gramont\n\nNuits-Saint-Georges Les Damodes 2025 Machard De Gramont\n\n630,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/nsg-les-damodes-2025-gramont",
    "page": 15
   },
   {
-   "text": "Domaine Chavy-Chouet\n\nPommard 2025 1er Cru Les Chanlins Domaine Chavy-Chouet\n\n999,00 DKK ved 1 stk.\n\n625,00 DKK\nved 6 stk.\nSpar i alt 2244,00\nLæg i kurv\nLevering 1-3 hverdage",
-   "href": "https://www.uhrskov-vine.dk/pommard-2025-1er-cru-les-chanlins-domaine-chavy-chouet",
+   "text": "Francois Gaunoux\n\nPommard 2018 1er CRU Les Rugiens, Domaine Francois Gaunoux\n\n1.199,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/pommard-2018-les-rugiens-1er-cru-fracois-gaunoux",
+   "page": 15
+  },
+  {
+   "text": "Francois Gaunoux\n\nPommard 2016 1er CRU Les Rugiens, Domaine Francois Gaunoux\n\n1.199,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/pommard-2016-les-rugiens-1er-cru-fracois-gaunoux-1",
+   "page": 15
+  },
+  {
+   "text": "Francois Gaunoux\n\nBeaune 2016 1er CRU Clos des Mouches, Domaine Francois Gaunoux\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/beaune-2016-1er-cru-clos-des-mouches-fracois-gaunoux",
+   "page": 15
+  },
+  {
+   "text": "Machard de Gramont\n\nBourgogne Le Chapitre 2025 Vierge Romaine, Marchard De Gramont\n\n230,00 DKK ved 1 stk.\n\n175,00 DKK\nved 6 stk.\nSpar i alt 330,00\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/bourgogne-le-chapitre-2025-vierge-romaine-gramont-1",
+   "page": 15
+  },
+  {
+   "text": "Machard de Gramont\n\nGevrey-Chambertin Pressonier 2025, Machard De Gramont\n\n430,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-presonnier-gramont-2025-1",
+   "page": 15
+  },
+  {
+   "text": "Machard de Gramont\n\nChambolle-Musigny Les Nazoires 2025, Machard De Gramont\n\n599,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-les-nazoires-gramont-2025-1-1",
+   "page": 15
+  },
+  {
+   "text": "Savigny-Les-Beaune 2024 Benjamin Leroux\n\n430,00 DKK\nved 1 stk.\nLæg i kurv\nLevering 1-3 hverdage",
+   "href": "https://www.uhrskov-vine.dk/savigny-les-beaune-2024-benjamin-leroux",
    "page": 15
   },
   {
@@ -1734,23 +1739,18 @@
    "page": 15
   },
   {
-   "text": "Machard de Gramont\n\nBourgogne Rouge 2024 Vierge Romaine, Gramont\n\n220,00 DKK ved 1 stk.\n\n180,00 DKK\nved 6 stk.\nSpar i alt 240,00\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-2024-vierge-romaine-gramont",
-   "page": 15
-  },
-  {
    "text": "Piron\n\nBeaujolais-Villages 2022 Dominique Piron\n\n139,00 DKK ved 1 stk.\n\n99,00 DKK\nved 6 stk.\nSpar i alt 240,00\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/beaujolais-villages-dominique-piron-2022",
    "page": 15
   },
   {
-   "text": "Domaine Lupé-Cholet\n\nGevrey-Chambertin 2015 Domaine Lupé-Cholet\n\n499,00 DKK ved 1 stk.\n\n379,00 DKK\nved 6 stk.\nSpar i alt 720,00\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2015-domaine-lupe-cholet",
+   "text": "Louis Jadot\n\nCote De Beaune-Villages 2023 Louis Jadot, Bourgogne\n\n329,00 DKK ved 1 stk.\n\n299,00 DKK\nved 6 stk.\nSpar i alt 180,00\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/cote-de-beaune-villages-2020-louis-jadot",
    "page": 15
   },
   {
-   "text": "Francois Gaunoux\n\nPommard 2019 1er CRU Les Epenots, Domaine Francois Gaunoux\n\n599,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/pommard-2019-1er-cru-les-epenots-fracois-gaunoux",
+   "text": "Domaine Lupé-Cholet\n\nGevrey-Chambertin 2015 Domaine Lupé-Cholet\n\n499,00 DKK ved 1 stk.\n\n379,00 DKK\nved 6 stk.\nSpar i alt 720,00\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2015-domaine-lupe-cholet",
    "page": 15
   },
   {
@@ -1789,24 +1789,19 @@
    "page": 15
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nBourgogne Rouge Cote D´Or 2020 Cuvee Hemisphere Nord, Domaine Méo-Camuzet\n\n499,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-cuvee-hemisphere-nord-2020-meo-camuzet",
+   "text": "Domaine Lupé-Cholet\n\nPommard Clos Bizot 2017 Domaine Lupé-Cholet\n\nFør: 599,00 DKK\n\n499,00 DKK\nved 1 stk.\nSpar 100,00\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/pommard-clos-bizot-2017-domaine-lupe-cholet",
    "page": 15
   },
   {
-   "text": "Domaine Lupé-Cholet\n\nPommard Clos Bizot 2017 Domaine Lupé-Cholet\n\nFør: 599,00 DKK\n\n499,00 DKK\nved 1 stk.\nSpar 100,00\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/pommard-clos-bizot-2017-domaine-lupe-cholet",
+   "text": "Domaine Méo-Camuzet\n\nBourgogne Rouge Cote D´Or 2020 Cuvee Hemisphere Nord, Domaine Méo-Camuzet\n\n499,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-cuvee-hemisphere-nord-2020-meo-camuzet",
    "page": 15
   },
   {
    "text": "Faiveley Bourgogne 2021 Pinot Noir, Domaine Faiveley\n\n299,00 DKK ved 1 stk.\n\n249,00 DKK\nved 6 stk.\nSpar i alt 300,00\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/faiveley-bourgogne-2021-pinot-noir",
    "page": 15
-  },
-  {
-   "text": "Machard de Gramont\n\nVosne-Romanée 1er CRU Les Gaudichots 2024, Machard De Gramont\n\n1.095,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/vosne-romanee-les-gaudichots-gramont-2024",
-   "page": 16
   },
   {
    "text": "Domaine de la Pousse d'Or\n\nLa Pousse d´Or 2019 Volnay 1er CRU Les Caillerets\n\n699,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
@@ -1834,6 +1829,11 @@
    "page": 16
   },
   {
+   "text": "Domaine Lupé-Cholet\n\nAloxe-Corton 1er Cru 2017 Fournières, Domaine Lupé-Cholet\n\n559,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/aloxe-corton-1er-cru-2017-fournieres-domaine-lupe-cholet",
+   "page": 16
+  },
+  {
    "text": "Domaine Méo-Camuzet\n\nMarsannay 2019 Domaine Méo-Camuzet\n\n499,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/marsannay-2019-domaine-meo-camuzet",
    "page": 16
@@ -1854,11 +1854,6 @@
    "page": 16
   },
   {
-   "text": "Lucien Le Moine\n\nVolnay 1. Cru Les Caillerets 2018, Lucien Le Moine\n\n999,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/volnay-1er-cru-caillerets-lucien-le-moine-2018",
-   "page": 16
-  },
-  {
    "text": "Francois Gaunoux\n\nVolnay 2018 1er Cru Le Clos des Chenes, Domaine Francois Gaunoux\n\n549,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/volnay-1er-cru-clos-des-chenes-gaunoux-2018",
    "page": 16
@@ -1871,6 +1866,11 @@
   {
    "text": "Domaine Méo-Camuzet\n\nFixin 2021 Domaine Méo-Camuzet\n\n599,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/fixin-2021-meo-camuzet",
+   "page": 16
+  },
+  {
+   "text": "Lucien Le Moine\n\nVolnay 1. Cru Les Caillerets 2018, Lucien Le Moine\n\n999,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/volnay-1er-cru-caillerets-lucien-le-moine-2018",
    "page": 16
   },
   {
@@ -1914,6 +1914,11 @@
    "page": 16
   },
   {
+   "text": "Domaine Ghislaine Barthod\n\nAux Beaux Bruns 1er CRU 2022 Chambolle-Musigny, Domaine Ghislaine Barthod\n\n1.695,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/aux-beaux-bruns-1er-cru-chambolle-musigny-2022-ghislaine-barthod",
+   "page": 16
+  },
+  {
    "text": "Jean Chauvenet\n\nNuits-Saint-Georges 1er Cru, Les Perriéres 2022 Jean Chauvenet\n\n1.099,00 DKK ved 1 stk.\n\n849,00 DKK\nved 6 stk.\nSpar i alt 1500,00\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/les-perrieres-2022-chauvenet",
    "page": 16
@@ -1921,7 +1926,7 @@
   {
    "text": "Domaine Jean Grivot\n\nVosne-Romanée \"Bossiéres\" 2019 Domaine Jean Grivot\n\n895,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/vosne-romanee-bossieres-jean-grivot-2019",
-   "page": 16
+   "page": 17
   },
   {
    "text": "Gevrey-Chambertin Coeur de Roy Trés Vieilles Vignes 2020 Domaine Dugat-Py\n\n1.649,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
@@ -1929,18 +1934,13 @@
    "page": 17
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nNuits-Saint-Georges 2021 Domaine Méo-Camuzet\n\n900,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-2021-meo-camuzet",
+   "text": "Domaine Méo-Camuzet\n\nMarsannay 2021 Domaine Méo-Camuzet\n\n599,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/marsannay-2021-domaine-meo-camuzet",
    "page": 17
   },
   {
-   "text": "Domaine Armand Rousseau\n\nGevrey-Chambertin 2018 Domaine Armand Rousseau\n\n4.350,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2018-domaine-armand-rousseau",
-   "page": 17
-  },
-  {
-   "text": "Domaine Méo-Camuzet\n\nFixin 1er CRU Clos du Chapitre 2020 Domaine Méo-Camuzet\n\n849,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/fixin-1er-cru-clos-du-2020-domaine-meo-caumzet",
+   "text": "Lucien Le Moine\n\nPommard 1er Cru \"Les Grands Epenots\" 2021 Lucien Le Moine\n\n1.579,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/pommard-1er-cru-les-grands-epenots-2021-moine",
    "page": 17
   },
   {
@@ -1959,33 +1959,28 @@
    "page": 17
   },
   {
-   "text": "Domaine Méo-Camuzet\n\nMarsannay 2021 Domaine Méo-Camuzet\n\n599,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/marsannay-2021-domaine-meo-camuzet",
+   "text": "Domaine Méo-Camuzet\n\nFixin 1er CRU Clos du Chapitre 2020 Domaine Méo-Camuzet\n\n849,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/fixin-1er-cru-clos-du-2020-domaine-meo-caumzet",
    "page": 17
   },
   {
-   "text": "Lucien Le Moine\n\nPommard 1er Cru \"Les Grands Epenots\" 2021 Lucien Le Moine\n\n1.579,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/pommard-1er-cru-les-grands-epenots-2021-moine",
+   "text": "Domaine Méo-Camuzet\n\nNuits-Saint-Georges 2021 Domaine Méo-Camuzet\n\n900,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-2021-meo-camuzet",
+   "page": 17
+  },
+  {
+   "text": "Domaine Armand Rousseau\n\nGevrey-Chambertin 2018 Domaine Armand Rousseau\n\n4.350,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/gevrey-chambertin-2018-domaine-armand-rousseau",
+   "page": 17
+  },
+  {
+   "text": "Domaine Jean Grivot\n\nChambolle-Musigny La Combe d'Orveau 2022 Domaine Jean Grivot\n\n999,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/chambolle-musigny-la-combe-d-orveau-2022-jean-grivot",
    "page": 17
   },
   {
    "text": "Domaine Ghislaine Barthod\n\nChambolle-Musigny 2022 Domaine Ghislaine Barthod\n\n799,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/chambolle-musigny-2022-domaine-ghislaine-barthod",
-   "page": 17
-  },
-  {
-   "text": "Domaine de la Pousse d'Or\n\nLa Pousse d´Or 2018 Volnay 1er CRU Clos de La Bousse D´Or\n\n799,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/la-pousse-2018-volnay-clos-de-la-bousse",
-   "page": 17
-  },
-  {
-   "text": "Louis Jadot\n\nBonnes-Mares 2018 Grand Cru, Domaine Comte Georges de Vogue\n\n5.799,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/bonnes-mares-2018-grand-cru-comte-de-vogue",
-   "page": 17
-  },
-  {
-   "text": "Domaine Méo-Camuzet\n\nMarsannay 2018 Domaine Méo-Camuzet\n\n499,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/marsannay-2018-meo-camuzet",
    "page": 17
   },
   {
@@ -1999,23 +1994,8 @@
    "page": 17
   },
   {
-   "text": "Domaine Jean Grivot\n\nVosne-Romanée \"Bossiéres\" 2022 Domaine Jean Grivot\n\n979,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/vosne-romanee-bossieres-jean-grivot-2022",
-   "page": 17
-  },
-  {
-   "text": "Musigny 2019 Domaine Comte Georges de Vogue\n\n8.699,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/musigny-2019-domaine-comte-georges-de-vogue",
-   "page": 17
-  },
-  {
-   "text": "Bonnes-Mares 2019 Domaine Comte Georges de Vogue\n\n5.799,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/bonnes-mares-2019-domaine-comte-georges-de-vogue",
-   "page": 17
-  },
-  {
-   "text": "Louis Jadot\n\nMusigny 2006 Grand CRU, Louis Jadot\n\n4.500,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/musigny-2006-grand-cru-louis-jadot",
+   "text": "Domaine de la Pousse d'Or\n\nLa Pousse d´Or 2018 Volnay 1er CRU Clos de La Bousse D´Or\n\n799,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/la-pousse-2018-volnay-clos-de-la-bousse",
    "page": 17
   },
   {
@@ -2034,14 +2014,44 @@
    "page": 17
   },
   {
+   "text": "Musigny 2019 Domaine Comte Georges de Vogue\n\n8.699,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/musigny-2019-domaine-comte-georges-de-vogue",
+   "page": 17
+  },
+  {
+   "text": "Bonnes-Mares 2019 Domaine Comte Georges de Vogue\n\n5.799,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/bonnes-mares-2019-domaine-comte-georges-de-vogue",
+   "page": 17
+  },
+  {
+   "text": "Domaine Jean Grivot\n\nVosne-Romanée \"Bossiéres\" 2022 Domaine Jean Grivot\n\n979,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/vosne-romanee-bossieres-jean-grivot-2022",
+   "page": 17
+  },
+  {
+   "text": "Louis Jadot\n\nMusigny 2006 Grand CRU, Louis Jadot\n\n4.500,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/musigny-2006-grand-cru-louis-jadot",
+   "page": 17
+  },
+  {
+   "text": "Louis Jadot\n\nBonnes-Mares 2018 Grand Cru, Domaine Comte Georges de Vogue\n\n5.799,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/bonnes-mares-2018-grand-cru-comte-de-vogue",
+   "page": 17
+  },
+  {
+   "text": "Domaine Méo-Camuzet\n\nMarsannay 2018 Domaine Méo-Camuzet\n\n499,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/marsannay-2018-meo-camuzet",
+   "page": 17
+  },
+  {
    "text": "Bourgogne Rouge 2021 Domaine Remoriquet\n\n199,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/bourgogne-rouge-2021-domaine-remoriquet",
-   "page": 17
+   "page": 18
   },
   {
    "text": "Domaine Edmond Cornu & Fils\n\nLadoix 2021 1er Cru Le Bois Roussot, Edmond Cornu\n\n479,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/ladoix-2021-cru-le-bois-roussot-edmond-cornu",
-   "page": 17
+   "page": 18
   },
   {
    "text": "Edouard Delaunay\n\nHautes-Cotes de Nuits Rouge 2020 Les Rouards Selection Parcellaire, Edouard Delaunay\n\n349,00 DKK ved 1 stk.\n\n279,00 DKK\nved 6 stk.\nSpar i alt 420,00\nUdsolgt\nUdsolgt",
@@ -2061,11 +2071,6 @@
   {
    "text": "Domaine Jean Grivot\n\nVosne-Romanée 1er Cru Les Suchots 2022 Domaine Jean Grivot\n\n3.449,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/vosne-romanee-1er-cru-les-suchots-jean-grivot-2022",
-   "page": 18
-  },
-  {
-   "text": "Francois Gaunoux\n\nPommard 2021 Les Tavannes, Domaine Francois Gaunoux\n\n499,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
-   "href": "https://www.uhrskov-vine.dk/pommard-2021-les-tavannes-fracois-gaunoux",
    "page": 18
   },
   {
@@ -2119,6 +2124,11 @@
    "page": 18
   },
   {
+   "text": "Domaine Arnoux-Lachaux\n\nNuits-Saint-Georges 1er CRU Clos Des Corvees Pagets 2022 Domaine Arnoux-Lachaux\n\n4.980,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/nuits-saint-georges-1er-cru-clos-des-corees-pagets-2022-arnoux-lachaux",
+   "page": 18
+  },
+  {
    "text": "Lucien Le Moine\n\nPommard 1er Cru \"La Chanière\" 2023 Lucien Le Moine\n\n1.199,00 DKK\nved 1 stk.\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/pommard-1-cru-la-chaniere-moine",
    "page": 18
@@ -2136,6 +2146,11 @@
   {
    "text": "Domaine de Bellene\n\nCôte de Nuits-Villages Vieilles Vignes 2023 Domaine de Bellene\n\n399,00 DKK ved 1 stk.\n\n179,00 DKK\nved 6 stk.\nSpar i alt 1320,00\nUdsolgt\nUdsolgt",
    "href": "https://www.uhrskov-vine.dk/cote-de-nuits-villages-2023-bellene",
+   "page": 18
+  },
+  {
+   "text": "Domaine de Bellene\n\nBourgogne Pinot Noir Vieilles Vignes 2023 Maison Dieu, Domaine de Bellene\n\n339,00 DKK ved 1 stk.\n\n135,00 DKK\nved 12 stk.\nSpar i alt 2448,00\nUdsolgt\nUdsolgt",
+   "href": "https://www.uhrskov-vine.dk/bourgogne-pinot-noir-vieilles-vignes-2023-maison-dieu-bellene",
    "page": 18
   },
   {
