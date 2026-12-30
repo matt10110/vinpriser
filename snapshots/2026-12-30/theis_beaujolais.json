@@ -1,0 +1,28 @@
+{
+ "url": "https://www.theis-vine.dk/collections/beaujolais?page={p}",
+ "total_reported": null,
+ "count": 4,
+ "items": [
+  {
+   "href": "https://www.theis-vine.dk/products/beaujolais-villages-maison-stephane-aviron",
+   "text": "Rødvin Beaujolais Villages 2023 Maison Stephane-Aviron Saftig og lækker rødvin bliver ikke bedre end med Beaujolais fra Stephane Aviron. Pris v. 1 stk. 154,95 kr 6 stk. 139,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vieilles-vignes-julienas-maison-stephane-aviron",
+   "text": "Rødvin Vieilles Vignes Juliénas 2022 Maison Stephane-Aviron Sublim og smuk Beaujolais fra Stepane Aviron med stor intensitet, dybde og friskhed. Pris v. 1 stk. 194,95 kr 6 stk. 179,95 kr Spar 90,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/vieilles-vignes-morgon-cote-du-py-maison-stephane-aviron",
+   "text": "Rødvin Vieilles Vignes Morgon Côte du Py 2021 Maison Stephane-Aviron 91 p. DinVinGuide 93 p. Jyllands Posten Pris v. 1 stk. 229,95 kr 6 stk. 209,95 kr Spar 120,-",
+   "page": 1
+  },
+  {
+   "href": "https://www.theis-vine.dk/products/domaine-de-la-madriere-vieilles-vignes-fleurie-maison-stephane-aviron",
+   "text": "Rødvin Domaine de la Madrière Vieilles Vignes Fleurie 2023 Maison Stephane-Aviron Super elegant og lækker Beaujolais fra Fleurie. Pris v. 1 stk. 219,95 kr 6 stk. 199,95 kr Spar 120,-",
+   "page": 1
+  }
+ ],
+ "robots_skipped": []
+}
