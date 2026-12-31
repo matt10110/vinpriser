@@ -1725,7 +1725,7 @@
 "jyskvin|https://www.jyskvin.dk/barolo-neirane-2021-2392436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 1 ",
+"name": "94 point Vinous Gastro Barolo, Neirane 2021 BOSCO AGOSTINO, ITALIEN 275,00 DKK v/2 stk. 365,00 DKK v/1 stk. Tilbud Denne pris udløber om: 0 ",
 "group": "nebbiolo",
 "url": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
 "ps": 275.0,
@@ -1868,7 +1868,7 @@
 "jyskvin|https://www.jyskvin.dk/bourgogne-blanc-selection-2025-1648736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Bourgogne Blanc Selection 2025 P ET M. JACQUESON, FRANKRIG 189,00 DKK v/1 stk. 269,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 ",
+"name": "Bourgogne Blanc Selection 2025 P ET M. JACQUESON, FRANKRIG 189,00 DKK v/1 stk. 269,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/bourgogne-blanc-selection-2025-1648736",
 "ps": 189.0,
@@ -1883,7 +1883,7 @@
 "jyskvin|https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Bourgogne Blanc Selection 2024 P ET M. JACQUESON, FRANKRIG 189,00 DKK v/1 stk. 269,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 ",
+"name": "Bourgogne Blanc Selection 2024 P ET M. JACQUESON, FRANKRIG 189,00 DKK v/1 stk. 269,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136",
 "ps": 189.0,
@@ -2267,7 +2267,7 @@
 "jyskvin|https://www.jyskvin.dk/chablis-1er-cru-vaillons-vieilles-vignes-2023-1634536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Chablis 1er Cru, Vaillons Vieilles Vign… DOMAINE JULES BILLAUD, FRANKRIG 539,00 DKK v/1 stk. 665,00 DKK Tilbud Denne pris udløber om: 1 dage",
+"name": "Chablis 1er Cru, Vaillons Vieilles Vign… DOMAINE JULES BILLAUD, FRANKRIG 539,00 DKK v/1 stk. 665,00 DKK Tilbud Denne pris udløber om: 0 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/chablis-1er-cru-vaillons-vieilles-vignes-2023-1634536",
 "ps": 539.0,
@@ -2311,7 +2311,7 @@
 "jyskvin|https://www.jyskvin.dk/chablis-2025-1640836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Chablis 2025 DOMAINE JOËLLE VRIGNAUD, FRANKRIG 185,00 DKK v/3 stk. 249,00 DKK v/1 stk. Tilbud Denne pris udløber om: 11 dage 17 timer 41 min",
+"name": "Chablis 2025 DOMAINE JOËLLE VRIGNAUD, FRANKRIG 185,00 DKK v/3 stk. 249,00 DKK v/1 stk. Tilbud Denne pris udløber om: 10 dage 17 timer 41 min",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/chablis-2025-1640836",
 "ps": 185.0,
@@ -2325,7 +2325,7 @@
 "jyskvin|https://www.jyskvin.dk/chablis-magnum-2023-1599344": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Din Vin Guide Houlbergs Vinblog Chablis, Magnum 2023 DOMAINE JOËLLE VRIGNAUD, FRANKRIG 499,00 DKK v/3 stk. 555,00 DKK v/1 stk. Udsolgt",
+"name": "Din Vin Guide Houlbergs Vinblog Chablis, Magnum 2023 DOMAINE JOËLLE VRIGNAUD, FRANKRIG 499,00 DKK v/3 stk. 555,00 DKK v/1 stk.",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/chablis-magnum-2023-1599344",
 "ps": 499.0,
@@ -2850,7 +2850,7 @@
 "jyskvin|https://www.jyskvin.dk/fixin-la-place-2024-1536836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 1 dage 17 timer 4",
+"name": "Fixin, La Place 2024 DOMAINE GÉRARD SEGUIN, FRANKRIG 355,00 DKK v/2 stk. 445,00 DKK v/1 stk. Tilbud Denne pris udløber om: 0 dage 17 timer 4",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
 "ps": 355.0,
@@ -2996,7 +2996,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin 1er Cru Les Champeaux… DOMAINE TORTOCHOT, FRANKRIG 775,00 DKK v/1 stk. 1.055,00 DKK Tilbud Denne pris udløber om: 1 dage 1",
+"name": "Gevrey Chambertin 1er Cru Les Champeaux… DOMAINE TORTOCHOT, FRANKRIG 775,00 DKK v/1 stk. 1.055,00 DKK Tilbud Denne pris udløber om: 0 dage 1",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936",
 "ps": 775.0,
@@ -3083,7 +3083,7 @@
 "jyskvin|https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Udsolgt Denne pris udløber om: 1 dage",
+"name": "Gevrey Chambertin, Vieilles Vignes 2023 DOMAINE GÉRARD SEGUIN, FRANKRIG 425,00 DKK v/1 stk. 575,00 DKK Udsolgt Denne pris udløber om: 0 dage",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736",
 "ps": 425.0,
@@ -3702,7 +3702,7 @@
 "jyskvin|https://www.jyskvin.dk/mercurey-2024-1647936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Mercurey 2024 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 min. 36 sek.",
+"name": "Mercurey 2024 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 min. 15 sek.",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/mercurey-2024-1647936",
 "ps": 249.0,
@@ -3716,7 +3716,7 @@
 "jyskvin|https://www.jyskvin.dk/mercurey-premier-cru-les-naugues-2024-1628036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Mercurey Premier Cru, Les Naugues 2024 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 13 dage 17 t",
+"name": "Mercurey Premier Cru, Les Naugues 2024 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 12 dage 17 t",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/mercurey-premier-cru-les-naugues-2024-1628036",
 "ps": 299.0,
@@ -3730,7 +3730,7 @@
 "jyskvin|https://www.jyskvin.dk/mercurey-premier-cru-les-naugues-2025-1648536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Mercurey Premier Cru, Les Naugues 2025 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 13 dage 17 t",
+"name": "Mercurey Premier Cru, Les Naugues 2025 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 12 dage 17 t",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/mercurey-premier-cru-les-naugues-2025-1648536",
 "ps": 299.0,
@@ -3759,7 +3759,7 @@
 "jyskvin|https://www.jyskvin.dk/mercurey-premier-cru-les-velley-2025-1648636": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Mercurey Premier Cru, Les Velley 2025 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 13 dage 17 ti",
+"name": "Mercurey Premier Cru, Les Velley 2025 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 12 dage 17 ti",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/mercurey-premier-cru-les-velley-2025-1648636",
 "ps": 299.0,
@@ -4049,7 +4049,7 @@
 "jyskvin|https://www.jyskvin.dk/morgon-vieilles-vignes-les-delys-1926-2025-1636336": {
 "shop": "jyskvin",
 "src": "jyskvin_beaujolais.json",
-"name": "Morgon, Vieilles Vignes, Les Delys 192… DANIEL BOULAND, FRANKRIG 179,00 DKK v/2 stk. 220,00 DKK v/1 stk. Tilbud Denne pris udløber om: 1 dag",
+"name": "Morgon, Vieilles Vignes, Les Delys 192… DANIEL BOULAND, FRANKRIG 179,00 DKK v/2 stk. 220,00 DKK v/1 stk. Tilbud Denne pris udløber om: 0 dag",
 "group": "beaujolais",
 "url": "https://www.jyskvin.dk/morgon-vieilles-vignes-les-delys-1926-2025-1636336",
 "ps": 179.0,
@@ -4362,7 +4362,7 @@
 "jyskvin|https://www.jyskvin.dk/nuits-saint-georges-les-charmois-cuvee-du-fils-2023-1596736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Nuits Saint Georges, Les Charmois Cuvée… LUDOVIC MARTIN, FRANKRIG 450,00 DKK v/1 stk. 630,00 DKK Tilbud Denne pris udløber om: 1 dage 17 tim",
+"name": "Nuits Saint Georges, Les Charmois Cuvée… LUDOVIC MARTIN, FRANKRIG 450,00 DKK v/1 stk. 630,00 DKK Tilbud Denne pris udløber om: 0 dage 17 tim",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/nuits-saint-georges-les-charmois-cuvee-du-fils-2023-1596736",
 "ps": 450.0,
@@ -4733,7 +4733,7 @@
 "jyskvin|https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Pouilly-Fuissé Vieilles Vignes 2023 DOMAINE SEBASTIEN GIROUX, FRANKRIG 229,00 DKK v/1 stk. 299,00 DKK Tilbud Denne pris udløber om: 1 dage 1",
+"name": "Pouilly-Fuissé Vieilles Vignes 2023 DOMAINE SEBASTIEN GIROUX, FRANKRIG 229,00 DKK v/1 stk. 299,00 DKK Tilbud Denne pris udløber om: 0 dage 1",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436",
 "ps": 229.0,
@@ -5620,7 +5620,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-blanc-2025-1648836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully Blanc 2025 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 min. 36 sek.",
+"name": "Rully Blanc 2025 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 min. 15 sek.",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-blanc-2025-1648836",
 "ps": 249.0,
@@ -5634,7 +5634,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-la-barre-2023-1589336": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully 'La Barre' 2023 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 min. 36 s",
+"name": "Rully 'La Barre' 2023 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 min. 15 s",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-la-barre-2023-1589336",
 "ps": 249.0,
@@ -5648,7 +5648,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-la-barre-2025-1648236": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully 'La Barre' 2025 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 min. 36 s",
+"name": "Rully 'La Barre' 2025 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 min. 15 s",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-la-barre-2025-1648236",
 "ps": 249.0,
@@ -5676,7 +5676,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-les-chaponnieres-2025-1648136": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully, Les Chaponnières 2025 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 mi",
+"name": "Rully, Les Chaponnières 2025 P ET M. JACQUESON, FRANKRIG 249,00 DKK v/1 stk. 325,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 mi",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-les-chaponnieres-2025-1648136",
 "ps": 249.0,
@@ -5705,7 +5705,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-premier-cru-2024-1648036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully Premier Cru 2024 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 min. 36 ",
+"name": "Rully Premier Cru 2024 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 min. 15 ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-premier-cru-2024-1648036",
 "ps": 299.0,
@@ -5719,7 +5719,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-premier-cru-clos-de-renarde-monopole-2024-1647836": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully Premier Cru 'Clos de Renarde' Mo… P ET M. JACQUESON, FRANKRIG 395,00 DKK v/1 stk. 485,00 DKK Tilbud Denne pris udløber om: 13 dage 17 ",
+"name": "Rully Premier Cru 'Clos de Renarde' Mo… P ET M. JACQUESON, FRANKRIG 395,00 DKK v/1 stk. 485,00 DKK Tilbud Denne pris udløber om: 12 dage 17 ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-premier-cru-clos-de-renarde-monopole-2024-1647836",
 "ps": 395.0,
@@ -5748,7 +5748,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-premier-cru-les-cloux-2025-1648336": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully Premier Cru, Les Cloux 2025 P ET M. JACQUESON, FRANKRIG 315,00 DKK v/1 stk. 380,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer ",
+"name": "Rully Premier Cru, Les Cloux 2025 P ET M. JACQUESON, FRANKRIG 315,00 DKK v/1 stk. 380,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-premier-cru-les-cloux-2025-1648336",
 "ps": 315.0,
@@ -5777,7 +5777,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-premier-cru-les-gresigny-2024-1647736": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully, Premier Cru, Les Gresigny 2024 P ET M. JACQUESON, FRANKRIG 349,00 DKK v/1 stk. 435,00 DKK Udsolgt Denne pris udløber om: 13 dage 17 t",
+"name": "Rully, Premier Cru, Les Gresigny 2024 P ET M. JACQUESON, FRANKRIG 349,00 DKK v/1 stk. 435,00 DKK Udsolgt Denne pris udløber om: 12 dage 17 t",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-premier-cru-les-gresigny-2024-1647736",
 "ps": 349.0,
@@ -5806,7 +5806,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-premier-cru-rouge-preaux-2025-1648436": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully Premier Cru Rouge Preaux 2025 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 13 dage 17 time",
+"name": "Rully Premier Cru Rouge Preaux 2025 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 12 dage 17 time",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-premier-cru-rouge-preaux-2025-1648436",
 "ps": 299.0,
@@ -5820,7 +5820,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-premier-cru-vauvry-2025-1648936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully Premier Cru, Vauvry 2025 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 ",
+"name": "Rully Premier Cru, Vauvry 2025 P ET M. JACQUESON, FRANKRIG 299,00 DKK v/1 stk. 369,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-premier-cru-vauvry-2025-1648936",
 "ps": 299.0,
@@ -5834,7 +5834,7 @@
 "jyskvin|https://www.jyskvin.dk/rully-rouge-2024-1627936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Rully Rouge 2024 P ET M. JACQUESON, FRANKRIG 235,00 DKK v/1 stk. 319,00 DKK Tilbud Denne pris udløber om: 13 dage 17 timer 41 min. 36 sek.",
+"name": "Rully Rouge 2024 P ET M. JACQUESON, FRANKRIG 235,00 DKK v/1 stk. 319,00 DKK Tilbud Denne pris udløber om: 12 dage 17 timer 41 min. 15 sek.",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/rully-rouge-2024-1627936",
 "ps": 235.0,
@@ -6036,7 +6036,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay 1er Cru Beaurepaire 2022 DOMAINE SORINE, FRANKRIG 295,00 DKK v/1 stk. 410,00 DKK Tilbud Denne pris udløber om: 1 dage 17 timer 41 m",
+"name": "Santenay 1er Cru Beaurepaire 2022 DOMAINE SORINE, FRANKRIG 295,00 DKK v/1 stk. 410,00 DKK Udsolgt Denne pris udløber om: 0 dage 17 timer 41 ",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536",
 "ps": 295.0,
@@ -6108,7 +6108,7 @@
 "jyskvin|https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 1 da",
+"name": "Santenay Villages Blanc, Les Champs Cl… BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/2 stk. 329,00 DKK v/1 stk. Tilbud Denne pris udløber om: 0 da",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
 "ps": 259.0,
@@ -6122,7 +6122,7 @@
 "jyskvin|https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1623036": {
 "shop": "jyskvin",
 "src": "jyskvin_tilbud.json",
-"name": "Savigny-Les-Beaune, Vieilles Vignes 2024 BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/1 stk. 329,00 DKK Tilbud Denne pris udløber om: 1 dage 17 ti",
+"name": "Savigny-Les-Beaune, Vieilles Vignes 2024 BENOIT GIRARDIN, FRANKRIG 259,00 DKK v/1 stk. 329,00 DKK Tilbud Denne pris udløber om: 0 dage 17 ti",
 "group": "bourgogne",
 "url": "https://www.jyskvin.dk/savigny-les-beaune-vieilles-vignes-2024-1623036",
 "ps": 259.0,
@@ -7149,7 +7149,7 @@
 "laudrup|https://laudrup.dk/products/p-hardi-cote-dor-blanc-clos-de-la-chaise-dieu-monopole-magnum-oko-bio": {
 "shop": "laudrup",
 "src": "laudrup.json",
-"name": "SPAR 41% SPAR 41% Frankrig | Bourgogne | Chardonnay 2024 Philippe le Hardi Côte d'or Blanc 'Clos de la Chaise Dieu' Monopole Magnum 419,00 k",
+"name": "UDSOLGT UDSOLGT Frankrig | Bourgogne | Chardonnay 2024 Philippe le Hardi Côte d'or Blanc 'Clos de la Chaise Dieu' Monopole Magnum 419,00 kr.",
 "group": "bourgogne",
 "url": "https://laudrup.dk/products/p-hardi-cote-dor-blanc-clos-de-la-chaise-dieu-monopole-magnum-oko-bio",
 "ps": 419.0,
@@ -10523,7 +10523,8 @@
 "before": 1599.0,
 "exp": null,
 "first": "2026-12-12",
-"since": "2026-12-25"
+"since": "2026-12-25",
+"gone": "2026-12-31"
 },
 "loegismose|https://www.loegismose.dk/produkter/meursault-oko/87408/": {
 "shop": "loegismose",
@@ -13109,7 +13110,8 @@
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-22"
+"since": "2026-12-22",
+"gone": "2026-12-31"
 },
 "philipson|https://philipsonwine.com/produkter/2020-riesling-cuvee-colette-domaine-weinbach": {
 "shop": "philipson",
@@ -15811,6 +15813,20 @@
 "exp": null,
 "first": "2026-12-22",
 "since": "2026-12-22"
+},
+"philipson|https://philipsonwine.com/produkter/2025-riesling-clos-des-capucins-domaine-weinbach": {
+"shop": "philipson",
+"src": "philipson_alsace.json",
+"name": "DOMAINE WEINBACH 2025 Riesling Clos des Capucins Domaine Weinbach Frankrig Alsace Hvidvin 319,95 DKK Pr. fl. v/ 6 (75 cl.) 1 2 3 4 5 6 12 18",
+"group": "alsace",
+"url": "https://philipsonwine.com/produkter/2025-riesling-clos-des-capucins-domaine-weinbach",
+"ps": null,
+"p6": 319.95,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-31",
+"since": "2026-12-31"
 },
 "philipson|https://philipsonwine.com/produkter/2025-riesling-pfalz-dr-burklin-wolf": {
 "shop": "philipson",
@@ -18709,6 +18725,20 @@
 "first": "2026-11-24",
 "since": "2026-11-24"
 },
+"supervin|domaine-louis-lequin-et-fils-santenay-vieilles-vignes-2022": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Domaine Louis Lequin et Fils Santenay Vieilles Vignes 2022",
+"group": "bourgogne",
+"url": "https://www.supervin.dk/domaine-louis-lequin-et-fils-santenay-vieilles-vignes-2022",
+"ps": 349.95,
+"p6": 179.95,
+"p12": null,
+"before": 349.95,
+"exp": "2027-01-06",
+"first": "2026-12-31",
+"since": "2026-12-31"
+},
 "supervin|domaine-louis-lequin-santenay-clos-genet-2018": {
 "shop": "supervin",
 "src": "supervin.json",
@@ -20622,7 +20652,8 @@
 "before": 699.95,
 "exp": "2027-01-06",
 "first": "2026-11-24",
-"since": "2026-12-24"
+"since": "2026-12-24",
+"gone": "2026-12-31"
 },
 "supervin|meursault-les-chevalieres-2022": {
 "shop": "supervin",
@@ -22288,6 +22319,20 @@
 "first": "2026-12-11",
 "since": "2026-12-11"
 },
+"supervin|stephane-brocard-closerie-des-alisiers-pouilly-fuisse-triologie-de-terroirs-2024": {
+"shop": "supervin",
+"src": "supervin.json",
+"name": "Stéphane Brocard Closerie des Alisiers Pouilly-Fuisse Triologie de Terroirs 2024",
+"group": "bourgogne",
+"url": "https://www.supervin.dk/stephane-brocard-closerie-des-alisiers-pouilly-fuisse-triologie-de-terroirs-2024",
+"ps": 309.95,
+"p6": 159.95,
+"p12": null,
+"before": 309.95,
+"exp": "2027-01-06",
+"first": "2026-12-31",
+"since": "2026-12-31"
+},
 "supervin|stephane-brocard-closerie-des-alisiers-pouilly-fuisse-triologie-de-terroirs-2025": {
 "shop": "supervin",
 "src": "supervin.json",
@@ -23416,6 +23461,20 @@
 "first": "2026-12-19",
 "since": "2026-12-19"
 },
+"theis|https://www.theis-vine.dk/products/barolo-le-rocche-magnum-bruno-giacosa": {
+"shop": "theis",
+"src": "theis_piemonte.json",
+"name": "Rødvin Barolo Le Rocche Magnum 2022 Bruno Giacosa 98 p. James Suckling 97 p. Jeb Dunnuck Pris v. 1 stk. 8.199,95 kr 3 stk. 7.359,95 kr Spar ",
+"group": "nebbiolo",
+"url": "https://www.theis-vine.dk/products/barolo-le-rocche-magnum-bruno-giacosa",
+"ps": 7359.95,
+"p6": null,
+"p12": null,
+"before": null,
+"exp": null,
+"first": "2026-12-31",
+"since": "2026-12-31"
+},
 "theis|https://www.theis-vine.dk/products/barolo-mauro-molino": {
 "shop": "theis",
 "src": "theis_piemonte.json",
@@ -23475,16 +23534,16 @@
 "theis|https://www.theis-vine.dk/products/blanco-ribeiro-vina-mein": {
 "shop": "theis",
 "src": "theis_spansk.json",
-"name": "Hvidvin Blanco Ribeiro 2018 Viña Meín 91 p. Cellartracker 91 p. James Suckling Pris v. 1 stk. 259,95 kr 6 stk. 239,95 kr Spar 120,-",
+"name": "Hvidvin Blanco Ribeiro 2022 Viña Meín Perle fra Galicien – Spansk hvidvin i topklasse Pris v. 1 stk. 239,95 kr 6 stk. 219,95 kr Spar 120,-",
 "group": "galicien_bierzo",
 "url": "https://www.theis-vine.dk/products/blanco-ribeiro-vina-mein",
-"ps": 259.95,
-"p6": 239.95,
+"ps": 239.95,
+"p6": 219.95,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-12-11",
-"since": "2026-12-25"
+"since": "2026-12-31"
 },
 "theis|https://www.theis-vine.dk/products/bonnes-mares-grand-cru-domaine-francois-bertheau": {
 "shop": "theis",
@@ -24054,16 +24113,16 @@
 "theis|https://www.theis-vine.dk/products/clos-du-papillon-savennieres-domaine-baumard": {
 "shop": "theis",
 "src": "theis_loire_hvid.json",
-"name": "Hvidvin Clos du Papillon Savennières 2018 Domaine Baumard 90 p. Wine Spectator Pris v. 1 stk. 449,95 kr 6 stk. 409,95 kr Spar 240,-",
+"name": "Hvidvin Clos du Papillon Savennières 2019 Domaine Baumard 92 p. Decanter 94 p. René Langdahl Pris v. 1 stk. 449,95 kr",
 "group": "loire",
 "url": "https://www.theis-vine.dk/products/clos-du-papillon-savennieres-domaine-baumard",
 "ps": 449.95,
-"p6": 409.95,
+"p6": null,
 "p12": null,
 "before": null,
 "exp": null,
 "first": "2026-12-22",
-"since": "2026-12-29"
+"since": "2026-12-31"
 },
 "theis|https://www.theis-vine.dk/products/corton-rognet-grand-cru-domaine-taupenot-merme": {
 "shop": "theis",
@@ -32725,7 +32784,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-12-02"
+"since": "2026-12-02",
+"gone": "2026-12-31"
 },
 "uhrskov|https://www.uhrskov-vine.dk/cote-de-beaune-villages-2023-louis-jadot": {
 "shop": "uhrskov",
@@ -36271,7 +36331,8 @@
 "before": null,
 "exp": null,
 "first": "2026-11-24",
-"since": "2026-11-24"
+"since": "2026-11-24",
+"gone": "2026-12-31"
 },
 "uhrskov|https://www.uhrskov-vine.dk/magnum-barolo-2018-bartolo-mascarello-docg": {
 "shop": "uhrskov",
