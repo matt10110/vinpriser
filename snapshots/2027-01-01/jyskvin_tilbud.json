@@ -1,13 +1,13 @@
 {
  "url": "https://www.jyskvin.dk/vintilbud?products_per_page=90&sorts=p.price-ASC",
- "count": 331,
+ "count": 305,
  "per_group": {
-  "jysk_bourgogne": 183,
-  "jysk_riesling": 75,
-  "nebbiolo": 43,
-  "etna": 4,
+  "jysk_bourgogne": 169,
+  "jysk_riesling": 71,
+  "nebbiolo": 38,
+  "etna": 3,
   "jura": 6,
-  "galicien_bierzo": 20
+  "galicien_bierzo": 18
  },
  "items": [
   {
@@ -53,32 +53,26 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/chateau-arrogant-frog-chardonnay-2024-1629536",
-   "text": "Château Arrogant Frog Chardonnay 2024\nTHE HUMBLE WINEMAKER, FRANKRIG\n99,95 DKK v/6 stk.\n175,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n3 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-04 23:59:59",
+   "href": "https://www.jyskvin.dk/liberated-pinot-noir-2023-6431236",
+   "text": "Anbefalet\nBørsen\n90 point\nVinbladet\nLiberated Pinot Noir 2023\nLIBERATED WINERY, USA\n119,95 DKK v/6 stk.\n165,00 DKK v/1 stk.",
+   "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
    "href": "https://www.jyskvin.dk/murphy-goode-chardonnay-2023-6457836",
-   "text": "Murphy-Goode Chardonnay 2023\nMURPHY-GOODE WINERY, USA\n109,95 DKK v/6 stk.\n175,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
+   "text": "Murphy-Goode Chardonnay 2023\nMURPHY-GOODE WINERY, USA\n129,95 DKK v/6 stk.\n175,00 DKK v/1 stk.",
+   "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
    "href": "https://www.jyskvin.dk/murphy-goode-pinot-noir-2023-6459936",
-   "text": "92 point\nVinonyme\nVinministeriet\nMurphy-Goode Pinot Noir 2023\nMURPHY-GOODE WINERY, USA\n109,95 DKK v/1 stk.\n175,00 DKK\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
+   "text": "92 point\nVinonyme\nVinministeriet\nMurphy-Goode Pinot Noir 2023\nMURPHY-GOODE WINERY, USA\n129,95 DKK v/6 stk.\n175,00 DKK v/1 stk.",
+   "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
    "href": "https://www.jyskvin.dk/roger-goulart-cava-rose-brut-0-3198136",
-   "text": "92 point\nVinous\n90 point\nWine Spectator\nRoger Goulart Cava Rosé Brut\nROGER GOULART, SPANIEN\n119,00 DKK v/3 stk.\n149,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/liberated-pinot-noir-2023-6431236",
-   "text": "Liberated Pinot Noir 2023\nLIBERATED WINERY, USA\n119,95 DKK v/6 stk.\n165,00 DKK v/1 stk.",
+   "text": "92 point\nVinous\n90 point\nWine Spectator\nRoger Goulart Cava Rosé Brut\nROGER GOULART, SPANIEN\n129,95 DKK v/6 stk.\n169,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -86,12 +80,6 @@
    "href": "https://www.jyskvin.dk/chardonnay-trocken-2023-4279236",
    "text": "Chardonnay Trocken 2023\nSPINDLER LINDENHOF, TYSKLAND\n130,00 DKK v/6 stk.\n149,00 DKK v/1 stk.",
    "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/cremant-d-alsace-brut",
-   "text": "Finansbureauet\nHøj Genkøbsfaktor\nVinexpressen\nCrémant d'Alsace Brut\nVINS SIPP MACK, FRANKRIG\n139,00 DKK v/3 stk.\n195,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
    "hint": "jysk_bourgogne"
   },
   {
@@ -107,14 +95,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/macon-fuisse-les-pelees-2024-1620036",
-   "text": "GODT KØB\nDin Vin Guide\n93 point\nRasmus Christensen - Winewherever\nMâcon-Fuissé Les Pelées 2024\nDOMAINE SEBASTIEN GIROUX, FRANKRIG\n165,00 DKK v/6 stk.\n225,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
+   "href": "https://www.jyskvin.dk/real-wine-chardonnay-2023-6459336",
+   "text": "91 point\nRobert Parker’s Wine Advocate\n90 point\nJeb Dunnuck\nReal Wine Chardonnay 2022\nCHARLES SMITH - HOUSE OF SMITH, USA\n169,00 DKK v/6 stk.\n189,00 DKK v/1 stk.",
+   "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/real-wine-chardonnay-2023-6459336",
-   "text": "91 point\nRobert Parker’s Wine Advocate\n90 point\nJeb Dunnuck\nReal Wine Chardonnay 2022\nCHARLES SMITH - HOUSE OF SMITH, USA\n169,00 DKK v/6 stk.\n189,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/cremant-d-alsace-brut",
+   "text": "Finansbureauet\nHøj Genkøbsfaktor\nVinexpressen\nCrémant d'Alsace Brut\nVINS SIPP MACK, FRANKRIG\n175,00 DKK v/6 stk.\n195,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -137,6 +125,24 @@
    "hint": "jysk_bourgogne"
   },
   {
+   "href": "https://www.jyskvin.dk/chablis-2025-1640836",
+   "text": "Chablis 2025\nDOMAINE JOËLLE VRIGNAUD, FRANKRIG\n185,00 DKK v/3 stk.\n249,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n9 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-10 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/bourgogne-blanc-selection-2025-1648736",
+   "text": "Bourgogne Blanc Selection 2025\nP ET M. JACQUESON, FRANKRIG\n189,00 DKK v/1 stk.\n269,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136",
+   "text": "Bourgogne Blanc Selection 2024\nP ET M. JACQUESON, FRANKRIG\n189,00 DKK v/1 stk.\n269,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
    "href": "https://www.jyskvin.dk/bourgogne-chardonnay-cotes-d-auxerre-2023-1593236",
    "text": "93 point\nVin.connaisseur\nHoulbergs Vinblog\nBourgogne Chardonnay, Côtes d'…\nDOMAINE GRIVOT-GOISOT, FRANKRIG\n189,00 DKK v/6 stk.\n215,00 DKK v/1 stk.",
    "countdown": null,
@@ -149,9 +155,9 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/hautes-cotes-de-beaune-les-perrieres-2023-1608736",
-   "text": "93+ point\nVinexpressen\n93 point\nVinonyme\nHautes Côtes de Beaune 'La Perrières'…\nDOMAINE DENIS CARRÉ, FRANKRIG\n199,00 DKK v/2 stk.\n269,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
+   "href": "https://www.jyskvin.dk/macon-fuisse-les-pelees-2024-1620036",
+   "text": "GODT KØB\nDin Vin Guide\n93 point\nRasmus Christensen - Winewherever\nMâcon-Fuissé Les Pelées 2024\nDOMAINE SEBASTIEN GIROUX, FRANKRIG\n199,00 DKK v/6 stk.\n225,00 DKK v/1 stk.",
+   "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
@@ -167,20 +173,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/domaine-de-la-croisee-comtoise-chardonnay-2023-1519436",
-   "text": "Domaine de la Croisée Comtoise, Chardonna…\nDOMAINE DE LA CROISÉE COMTOISE, FRANKRIG\n210,00 DKK v/3 stk.\n235,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/domaine-de-la-croisee-comtoise-chardonnay-2022-1584636",
    "text": "91 point\nJyllands-Posten\nDomaine de la Croisée Comtoise, Chardonna…\nDOMAINE DE LA CROISÉE COMTOISE, FRANKRIG\n210,00 DKK v/3 stk.\n235,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/chablis-2023-1599336",
-   "text": "Din Vin Guide\nHoulbergs Vinblog\nChablis 2023\nDOMAINE JOËLLE VRIGNAUD, FRANKRIG\n215,00 DKK v/3 stk.\n249,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/domaine-de-la-croisee-comtoise-chardonnay-2023-1519436",
+   "text": "Domaine de la Croisée Comtoise, Chardonna…\nDOMAINE DE LA CROISÉE COMTOISE, FRANKRIG\n210,00 DKK v/3 stk.\n235,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -191,26 +191,8 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/champagne-tradition-0-1404436",
-   "text": "GODT KØB\nDin Vin Guide\nDin Vin Guide\nChampagne Tradition\nCHAMPAGNE M. HOSTOMME, FRANKRIG\n229,00 DKK v/2 stk.\n329,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/domaine-de-la-croisee-comtoise-chardonnay-saint-savin-2022-1584936",
-   "text": "Domaine de la Croisée Comtoise, Chardonna…\nDOMAINE DE LA CROISÉE COMTOISE, FRANKRIG\n234,00 DKK v/3 stk.\n264,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/bourgogne-rouge-les-lormes-2023-1608936",
-   "text": "92 point\nVin.connaisseur\n92 point\nRasmus Christensen - Winewherever\nBourgogne Rouge 'Les Lormes' 2023\nDOMAINE DENIS CARRÉ, FRANKRIG\n235,00 DKK v/3 stk.\n265,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/hautes-cotes-de-beaune-blanc-2023-1608436",
-   "text": "Hautes Côtes de Beaune Blanc 2023\nDOMAINE DENIS CARRÉ, FRANKRIG\n235,00 DKK v/3 stk.\n265,00 DKK v/1 stk.\nUdsolgt",
+   "text": "92 point\nVin.connaisseur\n92 point\nRasmus Christensen - Winewherever\nBourgogne Rouge 'Les Lormes' 2023\nDOMAINE DENIS CARRÉ, FRANKRIG\n235,00 DKK v/3 stk.\n265,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -221,20 +203,26 @@
    "hint": "jysk_bourgogne"
   },
   {
+   "href": "https://www.jyskvin.dk/rully-rouge-2024-1627936",
+   "text": "Rully Rouge 2024\nP ET M. JACQUESON, FRANKRIG\n235,00 DKK v/1 stk.\n319,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
    "href": "https://www.jyskvin.dk/vire-clesse-vieilles-vignes-masure-2023-1635436",
    "text": "Viré-Clessé Vieilles Vignes Mâsure 2023\nDOMAINE GONDARD-PERRIN, FRANKRIG\n235,00 DKK v/3 stk.\n265,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/bourgogne-blanc-selection-p-et-m-jacqueson-2024-1628136",
-   "text": "Bourgogne Blanc Selection 2024\nP ET M. JACQUESON, FRANKRIG\n239,00 DKK v/3 stk.\n269,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/hautes-cotes-de-beaune-la-perrieres-2024-1644036",
+   "text": "Vinbladet\nHautes Côtes de Beaune 'La Perrières'…\nDOMAINE DENIS CARRÉ, FRANKRIG\n239,00 DKK v/3 stk.\n269,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/hautes-cotes-de-beaune-la-perrieres-2024-1644036",
-   "text": "Hautes Côtes de Beaune 'La Perrières'…\nDOMAINE DENIS CARRÉ, FRANKRIG\n239,00 DKK v/3 stk.\n269,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/hautes-cotes-de-beaune-les-perrieres-2023-1608736",
+   "text": "93+ point\nVinexpressen\n93 point\nVinonyme\nHautes Côtes de Beaune 'La Perrières'…\nDOMAINE DENIS CARRÉ, FRANKRIG\n239,00 DKK v/3 stk.\n269,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -251,12 +239,6 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/bourgogne-pinot-noir-2023-1587836",
-   "text": "Bourgogne Pinot Noir 2023\nDOMAINE SORINE, FRANKRIG\n245,00 DKK v/3 stk.\n275,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/freccianera-franciacorta-25-blanc-de-blancs-brut-0-2408236",
    "text": "Freccianera Brut 25 Blanc de Blancs\nFRECCIANERA, ITALIEN\n249,00 DKK v/3 stk.\n279,00 DKK v/1 stk.",
    "countdown": null,
@@ -266,6 +248,36 @@
    "href": "https://www.jyskvin.dk/kelley-fox-willamette-valley-chardonnay-2024-6458236",
    "text": "94 point\nJeb Dunnuck\n93 point\nVinous\nKelley Fox Willamette Valley Chardonnay 2…\nKELLEY FOX WINES, USA\n249,00 DKK v/3 stk.\n279,00 DKK v/1 stk.",
    "countdown": null,
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/mercurey-2024-1647936",
+   "text": "Mercurey 2024\nP ET M. JACQUESON, FRANKRIG\n249,00 DKK v/1 stk.\n325,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/rully-la-barre-2023-1589336",
+   "text": "Rully 'La Barre' 2023\nP ET M. JACQUESON, FRANKRIG\n249,00 DKK v/1 stk.\n325,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/rully-la-barre-2025-1648236",
+   "text": "Rully 'La Barre' 2025\nP ET M. JACQUESON, FRANKRIG\n249,00 DKK v/1 stk.\n325,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/rully-blanc-2025-1648836",
+   "text": "Rully Blanc 2025\nP ET M. JACQUESON, FRANKRIG\n249,00 DKK v/1 stk.\n325,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/rully-les-chaponnieres-2025-1648136",
+   "text": "Rully, Les Chaponnières 2025\nP ET M. JACQUESON, FRANKRIG\n249,00 DKK v/1 stk.\n325,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
    "hint": "jysk_bourgogne"
   },
   {
@@ -287,33 +299,21 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/pouilly-fuisse-les-raidillons-2021-1545936",
-   "text": "92 point\nLiebhaverboligen\n92 point\nVinstyrke2\nPouilly-Fuissé Les Raidillons 2021\nDOMAINE SEBASTIEN GIROUX, FRANKRIG\n255,00 DKK v/3 stk.\n289,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/pouilly-fuisse-les-raidillons-2022-1642636",
    "text": "Pouilly-Fuissé Les Raidillons 2022\nDOMAINE SEBASTIEN GIROUX, FRANKRIG\n255,00 DKK v/3 stk.\n289,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
-   "text": "Santenay Villages Blanc, Les Champs Cl…\nBENOIT GIRARDIN, FRANKRIG\n259,00 DKK v/2 stk.\n329,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
+   "href": "https://www.jyskvin.dk/crouch-valley-chardonnay-2024-6961036",
+   "text": "93 point\nVinous\n93 point\nDecanter\nCrouch Valley Chardonnay 2024\nMARBURY, STORBRITANNIEN\n259,00 DKK v/1 stk.\n339,00 DKK\nTilbud\nDenne pris udløber om:\n8 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-09 23:59:59",
    "hint": "jysk_bourgogne"
   },
   {
    "href": "https://www.jyskvin.dk/vire-clesse-en-combe-2023-1635536",
    "text": "Viré-Clessé En Combe 2023\nDOMAINE GONDARD-PERRIN, FRANKRIG\n259,00 DKK v/3 stk.\n289,00 DKK v/1 stk.",
    "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/giant-steps-circle-of-fifths-chardonnay-2024-6065236",
-   "text": "96 point\nThe Wine Companion\n94 point\nRobert Parker’s Wine Advocate\nGiant Steps, Circle of Fifths Chardonnay 20…\nGIANT STEPS, AUSTRALIEN\n265,00 DKK v/2 stk.\n339,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
    "hint": "jysk_bourgogne"
   },
   {
@@ -325,12 +325,6 @@
   {
    "href": "https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2023-1642436",
    "text": "Pouilly-Fuissé Vieilles Vignes 2023\nDOMAINE SEBASTIEN GIROUX, FRANKRIG\n265,00 DKK v/3 stk.\n299,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/pouilly-fuisse-vieilles-vignes-2022-1580636",
-   "text": "Pouilly-Fuissé Vieilles Vignes 2022\nDOMAINE SEBASTIEN GIROUX, FRANKRIG\n265,00 DKK v/3 stk.\n299,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -365,32 +359,26 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/mercurey-2023-1589536",
-   "text": "Mercurey 2023\nP ET M. JACQUESON, FRANKRIG\n285,00 DKK v/3 stk.\n325,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/rully-rouge-2024-1627936",
-   "text": "Rully Rouge 2024\nP ET M. JACQUESON, FRANKRIG\n285,00 DKK v/3 stk.\n319,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/rully-la-barre-2023-1589336",
-   "text": "Rully 'La Barre' 2023\nP ET M. JACQUESON, FRANKRIG\n290,00 DKK v/3 stk.\n325,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/rully-blanc-2023-1588936",
-   "text": "Rully Blanc 2023\nP ET M. JACQUESON, FRANKRIG\n290,00 DKK v/3 stk.\n325,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
+   "href": "https://www.jyskvin.dk/crouch-valley-pinot-noir-2024-6961136",
+   "text": "93 point\nVinous\n92 point\nJames Suckling\nCrouch Valley Pinot Noir 2024\nMARBURY, STORBRITANNIEN\n289,00 DKK v/1 stk.\n379,00 DKK\nTilbud\nDenne pris udløber om:\n8 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-09 23:59:59",
    "hint": "jysk_bourgogne"
   },
   {
    "href": "https://www.jyskvin.dk/rully-les-chaponnieres-2023-1589236",
    "text": "Bedste køb\nRené Langdahl\nRully, Les Chaponnières 2023\nP ET M. JACQUESON, FRANKRIG\n290,00 DKK v/3 stk.\n325,00 DKK v/1 stk.\nUdsolgt",
+   "countdown": null,
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/champagne-tradition-0-1404436",
+   "text": "GODT KØB\nDin Vin Guide\nDin Vin Guide\nChampagne Tradition\nCHAMPAGNE M. HOSTOMME, FRANKRIG\n295,00 DKK v/2 stk.\n329,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/santenay-villages-blanc-les-champs-claude-2024-1622936",
+   "text": "Santenay Villages Blanc, Les Champs Cl…\nBENOIT GIRARDIN, FRANKRIG\n295,00 DKK v/3 stk.\n329,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -401,9 +389,39 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/crouch-valley-chardonnay-2024-6961036",
-   "text": "93 point\nVinous\n93 point\nDecanter\nCrouch Valley Chardonnay 2024\nMARBURY, STORBRITANNIEN\n299,00 DKK v/3 stk.\n339,00 DKK v/1 stk.",
-   "countdown": null,
+   "href": "https://www.jyskvin.dk/mercurey-premier-cru-les-naugues-2024-1628036",
+   "text": "Mercurey Premier Cru, Les Naugues 2024\nP ET M. JACQUESON, FRANKRIG\n299,00 DKK v/1 stk.\n369,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/mercurey-premier-cru-les-naugues-2025-1648536",
+   "text": "Mercurey Premier Cru, Les Naugues 2025\nP ET M. JACQUESON, FRANKRIG\n299,00 DKK v/1 stk.\n369,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/mercurey-premier-cru-les-velley-2025-1648636",
+   "text": "Mercurey Premier Cru, Les Velley 2025\nP ET M. JACQUESON, FRANKRIG\n299,00 DKK v/1 stk.\n369,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/rully-premier-cru-2024-1648036",
+   "text": "Rully Premier Cru 2024\nP ET M. JACQUESON, FRANKRIG\n299,00 DKK v/1 stk.\n369,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/rully-premier-cru-rouge-preaux-2025-1648436",
+   "text": "Rully Premier Cru Rouge Preaux 2025\nP ET M. JACQUESON, FRANKRIG\n299,00 DKK v/1 stk.\n369,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/rully-premier-cru-vauvry-2025-1648936",
+   "text": "Rully Premier Cru, Vauvry 2025\nP ET M. JACQUESON, FRANKRIG\n299,00 DKK v/1 stk.\n369,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
    "hint": "jysk_bourgogne"
   },
   {
@@ -419,32 +437,20 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/kelley-fox-mirabai-pinot-noir-2023-6453336",
-   "text": "94 point\nJyllands-Posten\n94 point\nJeb Dunnuck\nKelley Fox Mirabai Pinot Noir 2023\nKELLEY FOX WINES, USA\n315,00 DKK v/2 stk.\n385,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/ministry-of-clouds-chardonnay-2021-6036736",
    "text": "96 point\nThe Wine Companion\n94 point\nRené Langdahl\nMinistry of Clouds, Chardonnay 2021\nMINISTRY OF CLOUDS, AUSTRALIEN\n315,00 DKK v/3 stk.\n350,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
+   "href": "https://www.jyskvin.dk/rully-premier-cru-les-cloux-2025-1648336",
+   "text": "Rully Premier Cru, Les Cloux 2025\nP ET M. JACQUESON, FRANKRIG\n315,00 DKK v/1 stk.\n380,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
    "href": "https://www.jyskvin.dk/freccianera-extra-brut-millesimato-2022-2408436",
-   "text": "91 point\nDecanter World Wine Awards\nFreccianera Extra Brut Millesimato 2022\nFRECCIANERA, ITALIEN\n319,00 DKK v/3 stk.\n355,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/mercurey-premier-cru-les-naugues-2024-1628036",
-   "text": "Mercurey Premier Cru, Les Naugues 2024\nP ET M. JACQUESON, FRANKRIG\n329,00 DKK v/3 stk.\n369,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/rully-premier-cru-rouge-preaux-2024-1627836",
-   "text": "Rully Premier Cru Rouge Preaux 2024\nP ET M. JACQUESON, FRANKRIG\n329,00 DKK v/3 stk.\n369,00 DKK v/1 stk.\nUdsolgt",
+   "text": "92 point\nVinous\n91 point\nDecanter World Wine Awards\nFreccianera Extra Brut Millesimato 2022\nFRECCIANERA, ITALIEN\n319,00 DKK v/3 stk.\n355,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -467,14 +473,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/crouch-valley-pinot-noir-2024-6961136",
-   "text": "93 point\nVinous\n92 point\nJames Suckling\nCrouch Valley Pinot Noir 2024\nMARBURY, STORBRITANNIEN\n339,00 DKK v/3 stk.\n379,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/chablis-1er-cru-fourchaume-les-vaupulans-2023-1600636",
+   "text": "93 point\nJasper Morris - Inside Burgundy\nChablis 1er Cru, Fourchaume 'Les Vau…\nDOMAINE JOËLLE VRIGNAUD, FRANKRIG\n345,00 DKK v/3 stk.\n385,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/chablis-1er-cru-fourchaume-les-vaupulans-2023-1600636",
-   "text": "93 point\nJasper Morris - Inside Burgundy\nChablis 1er Cru, Fourchaume 'Les Vau…\nDOMAINE JOËLLE VRIGNAUD, FRANKRIG\n345,00 DKK v/3 stk.\n385,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/kelley-fox-mirabai-pinot-noir-2023-6453336",
+   "text": "94 point\nJyllands-Posten\n94 point\nJeb Dunnuck\nKelley Fox Mirabai Pinot Noir 2023\nKELLEY FOX WINES, USA\n345,00 DKK v/3 stk.\n385,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -485,14 +491,20 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/rully-premier-cru-2023-1589036",
-   "text": "Rully Premier Cru 2023\nP ET M. JACQUESON, FRANKRIG\n345,00 DKK v/3 stk.\n385,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/champagne-copinet-extra-quality-brut-0-1564636",
+   "text": "94 point\nFlaskehalsen\n90 point\nRobert Parker’s Wine Advocate\nChampagne Copinet Extra Quality Brut\nCHAMPAGNE MARIE COPINET, FRANKRIG\n349,00 DKK v/2 stk.\n395,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/champagne-copinet-extra-quality-brut-0-1564636",
-   "text": "94 point\nFlaskehalsen\n90 point\nRobert Parker’s Wine Advocate\nChampagne Copinet Extra Quality Brut\nCHAMPAGNE MARIE COPINET, FRANKRIG\n349,00 DKK v/2 stk.\n395,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/rully-premier-cru-les-gresigny-2024-1647736",
+   "text": "Rully, Premier Cru, Les Gresigny 2024\nP ET M. JACQUESON, FRANKRIG\n349,00 DKK v/1 stk.\n435,00 DKK\nUdsolgt\nDenne pris udløber om:\n11 dage 17 timer 41 min. 27 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
+   "href": "https://www.jyskvin.dk/maranges-1er-cru-clos-roussots-2022-1530436",
+   "text": "93 point\nVinbladet\nMaranges 1er Cru Clos Roussots 2022\nDOMAINE SORINE, FRANKRIG\n350,00 DKK v/3 stk.\n390,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -503,14 +515,8 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/maranges-1er-cru-clos-roussots-2022-1530436",
-   "text": "93 point\nVinbladet\nMaranges 1er Cru Clos Roussots 2022\nDOMAINE SORINE, FRANKRIG\n350,00 DKK v/3 stk.\n390,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/christophe-violot-guillemard-saint-romanine-clos-des-ducs-2021-1532036",
-   "text": "96 point\nFlaskehalsen\n95 point\nHoulbergs Vinblog\nSaint-Romain, Clos des Ducs 2021\nDOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRA…\n354,00 DKK v/3 stk.\n394,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/chardonnay-schlossberg-gg-2024-4283236",
+   "text": "94+ point\nFalstaff\nChardonnay, Schlossberg GG 2024\nWEINGUT MICHEL, TYSKLAND\n355,00 DKK v/3 stk.\n395,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -518,12 +524,6 @@
    "href": "https://www.jyskvin.dk/chardonnay-schlossberg-gg-2023-4276936",
    "text": "94+ point\nFalstaff\n92 point\nJames Suckling\nChardonnay, Schlossberg GG 2023\nWEINGUT MICHEL, TYSKLAND\n355,00 DKK v/3 stk.\n395,00 DKK v/1 stk.",
    "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/fixin-la-place-2024-1536836",
-   "text": "Fixin, La Place 2024\nDOMAINE GÉRARD SEGUIN, FRANKRIG\n355,00 DKK v/2 stk.\n445,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 11 sek.",
-   "countdown": "2026-12-31 23:59:59",
    "hint": "jysk_bourgogne"
   },
   {
@@ -539,20 +539,8 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/santenay-1-er-cru-rouge-clos-rousseau-2022-1530636",
-   "text": "94 point\nVin.connaisseur\nSantenay 1'er Cru Rouge Clos Rousseau…\nDOMAINE SORINE, FRANKRIG\n369,00 DKK v/3 stk.\n410,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/santenay-1-er-cru-rouge-clos-rousseau-2023-1588236",
    "text": "Santenay 1'er Cru Rouge Clos Rousseau…\nDOMAINE SORINE, FRANKRIG\n369,00 DKK v/3 stk.\n410,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536",
-   "text": "Santenay 1er Cru Beaurepaire 2022\nDOMAINE SORINE, FRANKRIG\n369,00 DKK v/3 stk.\n410,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -563,14 +551,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/saint-romain-clos-des-ducs-2023-1585936",
-   "text": "94 point\nRasmus Christensen - Winewherever\nSaint-Romain, Clos des Ducs 2023\nDOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRA…\n375,00 DKK v/3 stk.\n425,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/santenay-1er-cru-beaurepaire-2022-1530536",
+   "text": "Santenay 1er Cru Beaurepaire 2022\nDOMAINE SORINE, FRANKRIG\n369,00 DKK v/3 stk.\n410,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/kelley-fox-dux-vineyard-chardonnay-2023-6453436",
-   "text": "95 point\nJeb Dunnuck\n93 point\nRobert Parker’s Wine Advocate\nKelley Fox Dux Vineyard Chardonna…\nKELLEY FOX WINES, USA\n379,00 DKK v/3 stk.\n425,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/saint-romain-clos-des-ducs-2023-1585936",
+   "text": "94 point\nRasmus Christensen - Winewherever\nSaint-Romain, Clos des Ducs 2023\nDOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRA…\n375,00 DKK v/3 stk.\n425,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -582,13 +570,13 @@
   },
   {
    "href": "https://www.jyskvin.dk/cremant-d-alsace-extra-brut-magnum-0-1641144",
-   "text": "94 point\nFlaskehalsen\nFlaskehalsen\nCrémant d'Alsace Extra Brut Magnum\nVINS SIPP MACK, FRANKRIG\n395,00 DKK v/2 stk.\n455,00 DKK v/1 stk.",
+   "text": "94 point\nFlaskehalsen\nFlaskehalsen\nCrémant d'Alsace Extra Brut Magnum\nVINS SIPP MACK, FRANKRIG\n395,00 DKK v/2 stk.\n455,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/kelley-fox-dux-vineyard-chardonnay-2022-6446036",
-   "text": "94 point\nJeb Dunnuck\n94 point\nVinous\nKelley Fox Dux Vineyard Chardonna…\nKELLEY FOX WINES, USA\n395,00 DKK v/2 stk.\n439,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/fixin-la-place-2025-1645736",
+   "text": "Fixin, La Place 2025\nDOMAINE GÉRARD SEGUIN, FRANKRIG\n395,00 DKK v/3 stk.\n445,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -599,20 +587,26 @@
    "hint": "jysk_bourgogne"
   },
   {
+   "href": "https://www.jyskvin.dk/rully-premier-cru-clos-de-renarde-monopole-2024-1647836",
+   "text": "Rully Premier Cru 'Clos de Renarde' Mo…\nP ET M. JACQUESON, FRANKRIG\n395,00 DKK v/1 stk.\n485,00 DKK\nTilbud\nDenne pris udløber om:\n11 dage 17 timer 41 min. 24 sek.",
+   "countdown": "2027-01-12 23:59:59",
+   "hint": "jysk_bourgogne"
+  },
+  {
    "href": "https://www.jyskvin.dk/beaune-1er-cru-les-tuvilains-2023-1609236",
    "text": "Beaune 1er Cru 'Les Tuvilains' 2023\nDOMAINE DENIS CARRÉ, FRANKRIG\n400,00 DKK v/3 stk.\n455,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/pommard-en-brescul-2022-1609336",
-   "text": "Pommard 'En Brescul' 2022\nDOMAINE DENIS CARRÉ, FRANKRIG\n400,00 DKK v/3 stk.\n450,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/pommard-en-brescul-2021-1587036",
+   "text": "Pommard 'En Brescul' 2021\nDOMAINE DENIS CARRÉ, FRANKRIG\n400,00 DKK v/3 stk.\n450,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/pommard-en-brescul-2021-1587036",
-   "text": "Pommard 'En Brescul' 2021\nDOMAINE DENIS CARRÉ, FRANKRIG\n400,00 DKK v/3 stk.\n450,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/pommard-en-brescul-2022-1609336",
+   "text": "Pommard 'En Brescul' 2022\nDOMAINE DENIS CARRÉ, FRANKRIG\n400,00 DKK v/3 stk.\n450,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -629,13 +623,13 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/auxey-duresses-1er-cru-le-bas-des-duresses-2022-1586936",
+   "href": "https://www.jyskvin.dk/auxey-duresses-1er-cru-le-bas-des-duresses-2023-1608836",
    "text": "Auxey Duresses 1er Cru 'Le Bas des Duresses'…\nDOMAINE DENIS CARRÉ, FRANKRIG\n415,00 DKK v/3 stk.\n465,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/auxey-duresses-1er-cru-le-bas-des-duresses-2023-1608836",
+   "href": "https://www.jyskvin.dk/auxey-duresses-1er-cru-le-bas-des-duresses-2022-1586936",
    "text": "Auxey Duresses 1er Cru 'Le Bas des Duresses'…\nDOMAINE DENIS CARRÉ, FRANKRIG\n415,00 DKK v/3 stk.\n465,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
@@ -665,14 +659,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/giant-steps-sexton-vineyard-chardonnay-2024-6064636",
-   "text": "97 point\nThe Wine Companion\n96 point\nWine Spectator\nGiant Steps, Sexton Vineyard Chardonna…\nGIANT STEPS, AUSTRALIEN\n415,00 DKK v/3 stk.\n465,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/giant-steps-sexton-vineyard-chardonnay-2023-6062036",
+   "text": "98 point\nThe Wine Companion\n97 point\nJames Suckling\nGiant Steps, Sexton Vineyard Chardonna…\nGIANT STEPS, AUSTRALIEN\n415,00 DKK v/3 stk.\n465,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/giant-steps-sexton-vineyard-chardonnay-2023-6062036",
-   "text": "98 point\nThe Wine Companion\n97 point\nJames Suckling\nGiant Steps, Sexton Vineyard Chardonna…\nGIANT STEPS, AUSTRALIEN\n415,00 DKK v/3 stk.\n465,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/giant-steps-sexton-vineyard-chardonnay-2024-6064636",
+   "text": "97 point\nThe Wine Companion\n96 point\nWine Spectator\nGiant Steps, Sexton Vineyard Chardonna…\nGIANT STEPS, AUSTRALIEN\n415,00 DKK v/3 stk.\n465,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -713,38 +707,8 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/chassagne-montrachet-cuvee-heritage-2022-1567936",
-   "text": "Chassagne-Montrachet Cuvée Héritage 2022\nLUDOVIC MARTIN, FRANKRIG\n449,00 DKK v/2 stk.\n499,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/champagne-copinet-la-craie-chardonnay-0-1564736",
-   "text": "94 point\nVinonyme\n94 point\nHoulbergs Vinblog\nChampagne Copinet Nos pas dans la craie\nCHAMPAGNE MARIE COPINET, FRANKRIG\n459,00 DKK v/2 stk.\n510,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/champagne-copinet-la-pierre-pinot-noir-0-1564836",
    "text": "96 point\nFlaskehalsen\n94 point\nJames Suckling\nChampagne Copinet Nos pas dans la pierre\nCHAMPAGNE MARIE COPINET, FRANKRIG\n459,00 DKK v/2 stk.\n510,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/champagne-copinet-la-terre-complante-0-1564936",
-   "text": "Champagne Copinet Nos pas dans la terre\nCHAMPAGNE MARIE COPINET, FRANKRIG\n459,00 DKK v/2 stk.\n510,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2024-1536436",
-   "text": "Gevrey Chambertin, Vieilles Vignes 2024\nDOMAINE GÉRARD SEGUIN, FRANKRIG\n479,00 DKK v/2 stk.\n599,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 08 sek.",
-   "countdown": "2026-12-31 23:59:59",
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/chassagne-montrachet-cuvee-heritage-2021-1567436",
-   "text": "Chassagne-Montrachet Cuvée Héritage 2021\nLUDOVIC MARTIN, FRANKRIG\n484,00 DKK v/3 stk.\n539,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -761,20 +725,8 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/pommard-1er-cru-grands-epenots-clos-de-citeaux-2018-1363636",
-   "text": "Pommard Premier Cru Grands Epenots 'Clos…\nDOMAINE JEAN MONNIER & FILS, FRANKRIG\n494,00 DKK v/2 stk.\n584,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/champagne-blanc-de-blancs-reserve-grand-cru-0-1441136",
    "text": "Bedst til prisen\nGastromand\n93 point\nJyllands-Posten\nChampagne Blanc de Blancs, Réserve Gran…\nCHAMPAGNE M. HOSTOMME, FRANKRIG\n495,00 DKK v/2 stk.\n559,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/champagne-millesime-blanc-de-noir-premier-cru-2019-1487036",
-   "text": "Champagne, Millesime Blanc de Noir Premie…\nCHAMPAGNE M. HOSTOMME, FRANKRIG\n495,00 DKK v/2 stk.\n559,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -785,26 +737,20 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/chablis-magnum-2023-1599344",
-   "text": "Din Vin Guide\nHoulbergs Vinblog\nChablis, Magnum 2023\nDOMAINE JOËLLE VRIGNAUD, FRANKRIG\n499,00 DKK v/3 stk.\n555,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/champagne-millesime-blanc-de-noir-premier-cru-2019-1487036",
+   "text": "Champagne, Millesime Blanc de Noir Premie…\nCHAMPAGNE M. HOSTOMME, FRANKRIG\n495,00 DKK v/2 stk.\n559,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/champagne-millesime-extra-brut-2014-1386236",
-   "text": "93 point\nDin Vin Guide\n92 point\nWine Enthusiast\nChampagne Millésime Extra Brut 2014\nCHAMPAGNE DOYARD-MAHÉ, FRANKRIG\n499,00 DKK v/2 stk.\n555,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/chablis-magnum-2023-1599344",
+   "text": "Din Vin Guide\nHoulbergs Vinblog\nChablis, Magnum 2023\nDOMAINE JOËLLE VRIGNAUD, FRANKRIG\n499,00 DKK v/3 stk.\n555,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
    "href": "https://www.jyskvin.dk/gevrey-chambertin-vieilles-vignes-2023-1571736",
-   "text": "Gevrey Chambertin, Vieilles Vignes 2023\nDOMAINE GÉRARD SEGUIN, FRANKRIG\n509,00 DKK v/3 stk.\n575,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/christophe-violot-guillemard-meursault-sous-la-velle-2021-1532136",
-   "text": "Meursault, Sous La Velle 2021\nDOMAINE CHRISTOPHE VIOLOT-GUILLEMARD, FRA…\n540,00 DKK v/3 stk.\n600,00 DKK v/1 stk.\nUdsolgt",
+   "text": "Gevrey Chambertin, Vieilles Vignes 2023\nDOMAINE GÉRARD SEGUIN, FRANKRIG\n509,00 DKK v/3 stk.\n575,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -833,14 +779,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/pommard-1er-cru-les-charmots-2021-1587136",
-   "text": "Pommard 1er Cru 'Les Charmots' 2021\nDOMAINE DENIS CARRÉ, FRANKRIG\n580,00 DKK v/2 stk.\n655,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/pommard-1er-cru-les-charmots-2022-1609436",
+   "text": "94 point\nVinous\nPommard 1er Cru 'Les Charmots' 2022\nDOMAINE DENIS CARRÉ, FRANKRIG\n580,00 DKK v/2 stk.\n655,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/pommard-1er-cru-les-charmots-2022-1609436",
-   "text": "94 point\nVinous\nPommard 1er Cru 'Les Charmots' 2022\nDOMAINE DENIS CARRÉ, FRANKRIG\n580,00 DKK v/2 stk.\n655,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/pommard-1er-cru-les-charmots-2021-1587136",
+   "text": "Pommard 1er Cru 'Les Charmots' 2021\nDOMAINE DENIS CARRÉ, FRANKRIG\n580,00 DKK v/2 stk.\n655,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -917,32 +863,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/kelley-fox-weber-vineyard-pinot-noir-2022-6453736",
-   "text": "97 point\nJeb Dunnuck\n96 point\nRobert Parker’s Wine Advocate\nKelley Fox Weber Vineyard Pinot Noir 2…\nKELLEY FOX WINES, USA\n695,00 DKK v/3 stk.\n775,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/champagne-tradition-magnum-0-1535144",
    "text": "GODT KØB\nDin Vin Guide\nDin Vin Guide\nChampagne Tradition, Magnum\nCHAMPAGNE M. HOSTOMME, FRANKRIG\n710,00 DKK v/2 stk.\n795,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/kelley-fox-carter-vineyard-pinot-noir-2021-6444036",
-   "text": "98 point\nJeb Dunnuck\n93 point\nVinous\nKelley Fox Carter Vineyard Pinot Noir 2…\nKELLEY FOX WINES, USA\n719,00 DKK v/2 stk.\n799,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/champagne-vieilles-vignes-70-ans-millesime-brut-nature-2017-1463136",
    "text": "97 point\nHoulbergs Vinblog\nHoulbergs Vinblog\nChampagne Vieilles Vignes 70 ans, Millesi…\nCHAMPAGNE DOYARD-MAHÉ, FRANKRIG\n729,00 DKK v/2 stk.\n815,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/kelley-fox-freedom-hill-pinot-noir-2021-6444136",
-   "text": "98 point\nJeb Dunnuck\nKelley Fox Freedom Hill Pinot Noir 2021\nKELLEY FOX WINES, USA\n745,00 DKK v/2 stk.\n829,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -996,7 +924,7 @@
   },
   {
    "href": "https://www.jyskvin.dk/pinot-noir-kassen-vol-9-0-6956496",
-   "text": "92 point\nVinonyme\n93 point\nVinonyme\nPinot Noir-kassen vol.9\nBLANDET KASSE\n879,00 DKK v/1 stk.\n1.179,90 DKK",
+   "text": "93 point\nVinonyme\n92 point\nVin.connaisseur\nPinot Noir-kassen vol.9\nBLANDET KASSE\n879,00 DKK v/1 stk.\n1.179,90 DKK",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -1007,14 +935,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936",
-   "text": "Gevrey Chambertin 1er Cru Les Champeaux…\nDOMAINE TORTOCHOT, FRANKRIG\n930,00 DKK v/2 stk.\n1.055,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2023-1590336",
+   "text": "93 point\nVinous\nGevrey Chambertin 1er Cru Les Champeaux…\nDOMAINE TORTOCHOT, FRANKRIG\n930,00 DKK v/2 stk.\n1.055,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2023-1590336",
-   "text": "93 point\nVinous\nGevrey Chambertin 1er Cru Les Champeaux…\nDOMAINE TORTOCHOT, FRANKRIG\n930,00 DKK v/2 stk.\n1.055,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/gevrey-chambertin-1er-cru-les-champeaux-2022-1554936",
+   "text": "Gevrey Chambertin 1er Cru Les Champeaux…\nDOMAINE TORTOCHOT, FRANKRIG\n930,00 DKK v/2 stk.\n1.055,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -1026,7 +954,7 @@
   },
   {
    "href": "https://www.jyskvin.dk/chardonnay-kassen-vol-4-0-6953096",
-   "text": "91 point\nJyllands-Posten\nDin Vin Guide\nChardonnay-kassen Vol.4\nBLANDET KASSE\n979,00 DKK v/1 stk.\n1.290,00 DKK",
+   "text": "91 point\nJyllands-Posten\n92 point\nMad og Monopolet\nChardonnay-kassen Vol.4\nBLANDET KASSE\n979,00 DKK v/1 stk.\n1.290,00 DKK",
    "countdown": null,
    "hint": "jysk_bourgogne"
   },
@@ -1085,18 +1013,6 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/champagne-vikka-blanc-de-blancs-grand-cru-0-1598236",
-   "text": "Champagne Vikka Blanc de Blancs Gran…\nCHAMPAGNE M. HOSTOMME, FRANKRIG\n1.665,00 DKK v/2 stk.\n1.870,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
-   "href": "https://www.jyskvin.dk/pommery-champagne-cuvee-louise-rose-2004-1123836",
-   "text": "Pommery Champagne Cuvee Louise Rose 20…\nMAISON POMMERY & ASSOCIÉS, FRANKRIG\n2.219,00 DKK v/2 stk.\n2.465,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_bourgogne"
-  },
-  {
    "href": "https://www.jyskvin.dk/mazis-chambertin-grand-cru-2022-1555636",
    "text": "96 point\nThe World of Fine Wine\n94-96 point\nVinous\nMazis-Chambertin Grand Cru 2022\nDOMAINE TORTOCHOT, FRANKRIG\n2.700,00 DKK v/2 stk.\n3.130,00 DKK v/1 stk.",
    "countdown": null,
@@ -1109,8 +1025,14 @@
    "hint": "jysk_bourgogne"
   },
   {
-   "href": "https://www.jyskvin.dk/riesling-j-r-trocken-gutswein-2024-4278036",
-   "text": "Vin.connaisseur\n91 point\nVinministeriet\nRiesling J.R. Trocken Gutswein 2024\nWEINGUT JOSEF ROSCH, TYSKLAND\n85,00 DKK v/12 stk.\n145,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/riesling-j-r-feinherb-2025-4282736",
+   "text": "Riesling J.R. Feinherb 2025\nWEINGUT JOSEF ROSCH, TYSKLAND\n85,00 DKK v/12 stk.\n154,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "jysk_riesling"
+  },
+  {
+   "href": "https://www.jyskvin.dk/riesling-j-r-trocken-gutswein-2025-4282836",
+   "text": "Riesling J.R. Trocken Gutswein 2025\nWEINGUT JOSEF ROSCH, TYSKLAND\n85,00 DKK v/12 stk.\n154,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1127,15 +1049,15 @@
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/riesling-j-r-feinherb-2024-4269036",
-   "text": "Vin.connaisseur\nRiesling J.R. Feinherb 2024\nWEINGUT JOSEF ROSCH, TYSKLAND\n86,00 DKK v/12 stk.\n154,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/riesling-halbtrocken-1-liter-2025-4279440",
+   "text": "Gastro\nVinonyme\nRiesling Halbtrocken, 1 liter 2025\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n99,95 DKK v/6 stk.\n129,95 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/riesling-halbtrocken-1-liter-2025-4279440",
-   "text": "Gastro\nVinonyme\nRiesling Halbtrocken, 1 liter 2025\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n99,95 DKK v/6 stk.\n129,95 DKK v/1 stk.",
-   "countdown": null,
+   "href": "https://www.jyskvin.dk/riesling-trocken-forster-ungeheuer-2023-4271136",
+   "text": "Vin.connaisseur\n93 point\nVinonyme\nRiesling Trocken, Forster Ungeheuer 20…\nSPINDLER LINDENHOF, TYSKLAND\n99,95 DKK v/6 stk.\n165,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n0 dage 17 timer 41 min. 20 sek.",
+   "countdown": "2027-01-01 23:59:59",
    "hint": "jysk_riesling"
   },
   {
@@ -1165,12 +1087,6 @@
   {
    "href": "https://www.jyskvin.dk/riesling-kabinett-2024-4273936",
    "text": "Riesling Kabinett 2024\nWEINGUT FRIES, TYSKLAND\n145,00 DKK v/6 stk.\n165,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_riesling"
-  },
-  {
-   "href": "https://www.jyskvin.dk/riesling-tradition-2023-1599436",
-   "text": "90 point\nWine Enthusiast\nBest Buy\nWine Enthusiast\nRiesling Tradition 2023\nVINS SIPP MACK, FRANKRIG\n145,00 DKK v/6 stk.\n165,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1205,14 +1121,14 @@
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/blossom-fury-riesling-2022-6459536",
-   "text": "91 point\nVinous\n90 point\nRobert Parker’s Wine Advocate\nBlossom Fury Riesling 2024\nCHARLES SMITH - HOUSE OF SMITH, USA\n165,00 DKK v/6 stk.\n185,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/blossom-fury-riesling-2025-6460236",
+   "text": "Blossom Fury Riesling 2025\nCHARLES SMITH - HOUSE OF SMITH, USA\n165,00 DKK v/6 stk.\n185,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/blossom-fury-riesling-2025-6460236",
-   "text": "Blossom Fury Riesling 2025\nCHARLES SMITH - HOUSE OF SMITH, USA\n165,00 DKK v/6 stk.\n185,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/blossom-fury-riesling-2022-6459536",
+   "text": "91 point\nVinous\n90 point\nRobert Parker’s Wine Advocate\nBlossom Fury Riesling 2024\nCHARLES SMITH - HOUSE OF SMITH, USA\n165,00 DKK v/6 stk.\n185,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1236,7 +1152,7 @@
   },
   {
    "href": "https://www.jyskvin.dk/riesling-auslese-deidesheimer-herrgottsacker-1-2-fl-2015-4274524",
-   "text": "Riesling Auslese, Deidesheimer Herrgo…\nSPINDLER LINDENHOF, TYSKLAND\n179,95 DKK v/3 stk.\n205,00 DKK v/1 stk.\nUdsolgt",
+   "text": "Riesling Auslese, Deidesheimer Herrgo…\nSPINDLER LINDENHOF, TYSKLAND\n179,95 DKK v/3 stk.\n205,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1248,7 +1164,7 @@
   },
   {
    "href": "https://www.jyskvin.dk/niederhauser-hermannshohle-riesling-trocken-2025-4282936",
-   "text": "96 point\nStuart Pigott\n93 point\nDin Vin Guide\nNiederhäuser Hermannshöhle Riesl…\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n189,00 DKK v/3 stk.\n210,00 DKK v/1 stk.",
+   "text": "Gastro\n96 point\nStuart Pigott\nNiederhäuser Hermannshöhle Riesl…\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n189,00 DKK v/3 stk.\n210,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1268,6 +1184,12 @@
    "href": "https://www.jyskvin.dk/niederhauser-felsensteyer-riesling-trocken-2024-4278536",
    "text": "95 point\nJames Suckling\n94 point\nVinous\nNiederhäuser Felsensteyer Riesling…\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n195,00 DKK v/3 stk.\n219,00 DKK v/1 stk.",
    "countdown": null,
+   "hint": "jysk_riesling"
+  },
+  {
+   "href": "https://www.jyskvin.dk/riesling-grand-cru-rosacker-2022-1533436",
+   "text": "92 point\nWine Enthusiast\n91 point\nVinbladet\nRiesling Grand Cru Rosacker 2022\nVINS SIPP MACK, FRANKRIG\n199,00 DKK v/3 stk.\n285,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n0 dage 17 timer 41 min. 20 sek.",
+   "countdown": "2027-01-01 23:59:59",
    "hint": "jysk_riesling"
   },
   {
@@ -1295,9 +1217,9 @@
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/riesling-spatlese-2018-4275636",
-   "text": "92 point\nRobert Parker’s Wine Advocate\n93 point\nFalstaff\nRiesling Spätlese 2018\nWEINGUT ROBERT WEIL, TYSKLAND\n225,00 DKK v/3 stk.\n350,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 02 sek.",
-   "countdown": "2026-12-31 23:59:59",
+   "href": "https://www.jyskvin.dk/niederhauser-klamm-riesling-trocken-2025-4281736",
+   "text": "98 point\nStuart Pigott\n96 point\nVinous\nNiederhäuser Klamm, Riesling Trocken 2025\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n235,00 DKK v/3 stk.\n265,00 DKK v/1 stk.",
+   "countdown": null,
    "hint": "jysk_riesling"
   },
   {
@@ -1307,20 +1229,14 @@
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/niederhauser-klamm-riesling-trocken-2025-4281736",
-   "text": "98 point\nStuart Pigott\n96 point\nVinous\nNiederhäuser Klamm, Riesling Trocken 2025\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n235,00 DKK v/3 stk.\n265,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/riesling-trocken-kiedricher-2025-4280836",
+   "text": "95 point\nJames Suckling\n93+ point\nRobert Parker’s Wine Adv...\nRiesling Trocken, Kiedricher 2025\nWEINGUT ROBERT WEIL, TYSKLAND\n239,00 DKK v/3 stk.\n270,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
   {
    "href": "https://www.jyskvin.dk/riesling-trocken-kiedricher-2024-4275336",
    "text": "92 point\nRobert Parker’s Wine Advocate\n92 point\nJames Suckling\nRiesling Trocken, Kiedricher 2024\nWEINGUT ROBERT WEIL, TYSKLAND\n239,00 DKK v/3 stk.\n270,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_riesling"
-  },
-  {
-   "href": "https://www.jyskvin.dk/riesling-trocken-kiedricher-2025-4280836",
-   "text": "95 point\nJames Suckling\n93+ point\nRobert Parker’s Wine Adv...\nRiesling Trocken, Kiedricher 2025\nWEINGUT ROBERT WEIL, TYSKLAND\n239,00 DKK v/3 stk.\n270,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1349,26 +1265,14 @@
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/riesling-grand-cru-rosacker-2022-1533436",
-   "text": "92 point\nWine Enthusiast\n91 point\nVinbladet\nRiesling Grand Cru Rosacker 2022\nVINS SIPP MACK, FRANKRIG\n255,00 DKK v/3 stk.\n285,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/norheimer-dellchen-riesling-trocken-2024-4274836",
+   "text": "98 point\nJames Suckling\n95 point\nVinous\nNorheimer Dellchen, Riesling Trocken 2024\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n275,00 DKK v/3 stk.\n309,00 DKK v/1 stk.",
    "countdown": null,
-   "hint": "jysk_riesling"
-  },
-  {
-   "href": "https://www.jyskvin.dk/riesling-trocken-kiedrich-turmberg-2024-4275036",
-   "text": "96 point\nRobert Parker’s Wine Advocate\n96 point\nJames Suckling\nRiesling Trocken, Kiedrich Turmberg 2…\nWEINGUT ROBERT WEIL, TYSKLAND\n269,00 DKK v/2 stk.\n360,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 41 min. 02 sek.",
-   "countdown": "2026-12-31 23:59:59",
    "hint": "jysk_riesling"
   },
   {
    "href": "https://www.jyskvin.dk/norheimer-dellchen-riesling-trocken-2025-4281636",
    "text": "98 point\nStuart Pigott\n95 point\nRobert Parker’s Wine Advocate\nNorheimer Dellchen, Riesling Trocken 2025\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n275,00 DKK v/3 stk.\n309,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_riesling"
-  },
-  {
-   "href": "https://www.jyskvin.dk/norheimer-dellchen-riesling-trocken-2024-4274836",
-   "text": "98 point\nJames Suckling\n95 point\nVinous\nNorheimer Dellchen, Riesling Trocken 2024\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n275,00 DKK v/3 stk.\n309,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1409,8 +1313,8 @@
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/riesling-spatlese-2022-4259336",
-   "text": "93 point\nJames Suckling\nRiesling Spätlese 2022\nWEINGUT ROBERT WEIL, TYSKLAND\n305,00 DKK v/3 stk.\n345,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/riesling-spatlese-2018-4275636",
+   "text": "92 point\nRobert Parker’s Wine Advocate\n93 point\nFalstaff\nRiesling Spätlese 2018\nWEINGUT ROBERT WEIL, TYSKLAND\n315,00 DKK v/3 stk.\n350,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1423,12 +1327,6 @@
   {
    "href": "https://www.jyskvin.dk/riesling-heiligenstein-erste-lage-2024-4432136",
    "text": "96 point\nJames Suckling\n97 point\nWein Guide\nRiesling Heiligenstein Erste Lage 2024\nWEINGUT BRÜNDLMAYER, ØSTRIG\n335,00 DKK v/3 stk.\n375,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jysk_riesling"
-  },
-  {
-   "href": "https://www.jyskvin.dk/riesling-trocken-kiedrich-turmberg-2017-4234636",
-   "text": "94 point\nRobert Parker’s Wine Advocate\n94 point\nWine Enthusiast\nRiesling Trocken, Kiedrich Turmberg 2…\nWEINGUT ROBERT WEIL, TYSKLAND\n339,00 DKK v/3 stk.\n379,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1475,8 +1373,14 @@
    "hint": "jysk_riesling"
   },
   {
+   "href": "https://www.jyskvin.dk/riesling-grand-cru-rosacker-magnum-2020-1550144",
+   "text": "95 point\nDecanter\n92 point\nJyllands-Posten\nRiesling Grand Cru Rosacker, magnum 2…\nVINS SIPP MACK, FRANKRIG\n465,50 DKK v/1 stk.\n665,00 DKK\nTilbud\nDenne pris udløber om:\n0 dage 17 timer 41 min. 20 sek.",
+   "countdown": "2027-01-01 23:59:59",
+   "hint": "jysk_riesling"
+  },
+  {
    "href": "https://www.jyskvin.dk/riesling-trocken-kiedrich-grafenberg-gg-2021-4259136",
-   "text": "96 point\nJames Suckling\n95 point\nRobert Parker’s Wine Advocate\nRiesling Trocken, Kiedrich Gräfenberg…\nWEINGUT ROBERT WEIL, TYSKLAND\n490,00 DKK v/3 stk.\n545,00 DKK v/1 stk.",
+   "text": "96 point\nJames Suckling\n95 point\nRobert Parker’s Wine Advocate\nRiesling Trocken, Kiedrich Gräfenberg…\nWEINGUT ROBERT WEIL, TYSKLAND\n490,00 DKK v/3 stk.\n545,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1493,12 +1397,6 @@
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/riesling-trocken-kiedrich-grafenberg-gg-2016-4232436",
-   "text": "95 point\nRobert Parker’s Wine Advocate\n95 point\nVin under lup\nRiesling Trocken, Kiedrich Gräfenberg…\nWEINGUT ROBERT WEIL, TYSKLAND\n535,00 DKK v/2 stk.\n619,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_riesling"
-  },
-  {
    "href": "https://www.jyskvin.dk/riesling-trocken-kiedrich-grafenberg-gg-2015-4231136",
    "text": "95 point\nRobert Parker’s Wine Advocate\n95 point\nWine Spectator\nRiesling Trocken, Kiedrich Gräfenberg…\nWEINGUT ROBERT WEIL, TYSKLAND\n565,00 DKK v/2 stk.\n629,00 DKK v/1 stk.",
    "countdown": null,
@@ -1511,20 +1409,14 @@
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/niederhauser-hermannshohle-riesling-trocken-magnus-magnum-2024-4274744",
-   "text": "98 point\nJames Suckling\n96 point\nVinous\nNiederhäuser Hermannshöhle Riesl…\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n595,00 DKK v/2 stk.\n665,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "jysk_riesling"
-  },
-  {
    "href": "https://www.jyskvin.dk/niederhauser-hermannshohle-riesling-trocken-magnus-magnum-2025-4281544",
    "text": "98 point\nStuart Pigott\n95 point\nVinous\nNiederhäuser Hermannshöhle Riesl…\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n595,00 DKK v/2 stk.\n665,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
   {
-   "href": "https://www.jyskvin.dk/riesling-grand-cru-rosacker-magnum-2020-1550144",
-   "text": "95 point\nDecanter\n92 point\nJyllands-Posten\nRiesling Grand Cru Rosacker, magnum 2…\nVINS SIPP MACK, FRANKRIG\n599,00 DKK v/2 stk.\n665,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/niederhauser-hermannshohle-riesling-trocken-magnus-magnum-2024-4274744",
+   "text": "98 point\nJames Suckling\n96 point\nVinous\nNiederhäuser Hermannshöhle Riesl…\nWEINGUT JAKOB SCHNEIDER, TYSKLAND\n595,00 DKK v/2 stk.\n665,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1536,7 +1428,7 @@
   },
   {
    "href": "https://www.jyskvin.dk/riesling-kassen-vol-5-0-6921696",
-   "text": "TESTVINDER\nBottle News\nUgens yndlingsvin\nRené Langdahl\nRiesling-Kassen Vol.5\nBLANDET KASSE\n729,00 DKK v/1 stk.\n974,95 DKK\nUdsolgt",
+   "text": "Vin.connaisseur\nTESTVINDER\nBottle News\nRiesling-Kassen Vol.5\nBLANDET KASSE\n729,00 DKK v/1 stk.\n974,95 DKK\nUdsolgt",
    "countdown": null,
    "hint": "jysk_riesling"
   },
@@ -1560,7 +1452,19 @@
   },
   {
    "href": "https://www.jyskvin.dk/langhe-rosso-2025-2407636",
-   "text": "Langhe Rosso, Bussolino 2025\nMASSIMO RIVETTI, ITALIEN\n99,95 DKK v/6 stk.\n145,00 DKK v/1 stk.",
+   "text": "BEDSTE KØB\nDin Vin Guide\n90 point\nHoulbergs Vinblog\nLanghe Rosso, Bussolino 2025\nMASSIMO RIVETTI, ITALIEN\n99,95 DKK v/6 stk.\n145,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "nebbiolo"
+  },
+  {
+   "href": "https://www.jyskvin.dk/langhe-nebbiolo-il-2021-2410536",
+   "text": "91 point\nJames Suckling\nLanghe Nebbiolo \"Il\" 2021\nVIRNA BORGOGNO, ITALIEN\n119,95 DKK v/6 stk.\n245,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "nebbiolo"
+  },
+  {
+   "href": "https://www.jyskvin.dk/langhe-nebbiolo-il-2020-2411636",
+   "text": "90 point\nRobert Parker’s Wine Advocate\nLanghe Nebbiolo \"Il\" 2020\nVIRNA BORGOGNO, ITALIEN\n119,95 DKK v/6 stk.\n245,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
@@ -1578,13 +1482,19 @@
   },
   {
    "href": "https://www.jyskvin.dk/valtellina-superiore-sassella-2022-2390536",
-   "text": "93 point\nVinonyme\n92 point\nJames Suckling\nValtellina Superiore 'Sassella' 2022\nTRIACCA, ITALIEN\n145,00 DKK v/6 stk.\n165,00 DKK v/1 stk.",
+   "text": "93 point\nVinonyme\n92 point\nJames Suckling\nValtellina Superiore 'Sassella' 2022\nTRIACCA, ITALIEN\n145,00 DKK v/6 stk.\n165,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "nebbiolo"
   },
   {
    "href": "https://www.jyskvin.dk/valtellina-superiore-riserva-la-gatta-2020-2393236",
    "text": "Valtellina Superiore 'Riserva La Gatta' 2020\nTRIACCA, ITALIEN\n179,00 DKK v/3 stk.\n205,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "nebbiolo"
+  },
+  {
+   "href": "https://www.jyskvin.dk/barolo-noi-2019-2410636",
+   "text": "94 point\nJames Suckling\n94 point\nRobert Parker’s Wine Advocate\nBarolo, Noi 2019\nVIRNA BORGOGNO, ITALIEN\n199,00 DKK v/6 stk.\n355,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
@@ -1601,27 +1511,9 @@
    "hint": "nebbiolo"
   },
   {
-   "href": "https://www.jyskvin.dk/langhe-nebbiolo-il-2020-2411636",
-   "text": "90 point\nRobert Parker’s Wine Advocate\nLanghe Nebbiolo \"Il\" 2020\nVIRNA BORGOGNO, ITALIEN\n219,00 DKK v/6 stk.\n245,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/langhe-nebbiolo-il-2021-2410536",
-   "text": "91 point\nJames Suckling\nLanghe Nebbiolo \"Il\" 2021\nVIRNA BORGOGNO, ITALIEN\n219,00 DKK v/6 stk.\n245,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
    "href": "https://www.jyskvin.dk/barbaresco-froi-2021-2387636",
    "text": "92 point\nJames Suckling\n91 point\nWine Enthusiast\nBarbaresco, Froi 2021\nMASSIMO RIVETTI, ITALIEN\n275,00 DKK v/3 stk.\n315,00 DKK v/1 stk.",
    "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/barolo-neirane-2021-2392436",
-   "text": "94 point\nVinous\nGastro\nBarolo, Neirane 2021\nBOSCO AGOSTINO, ITALIEN\n275,00 DKK v/2 stk.\n365,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 40 min. 59 sek.",
-   "countdown": "2026-12-31 23:59:59",
    "hint": "nebbiolo"
   },
   {
@@ -1631,14 +1523,14 @@
    "hint": "nebbiolo"
   },
   {
-   "href": "https://www.jyskvin.dk/barolo-del-comune-la-morra-2021-2392336",
-   "text": "Barolo Del Comune La Morra 2021\nBOSCO AGOSTINO, ITALIEN\n299,00 DKK v/3 stk.\n335,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/barolo-cannubi-2018-2410736",
+   "text": "94 point\nJames Suckling\n94+ point\nRobert Parker’s Wine Adv...\nBarolo, Cannubi 2018\nVIRNA BORGOGNO, ITALIEN\n289,00 DKK v/6 stk.\n670,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "nebbiolo"
   },
   {
-   "href": "https://www.jyskvin.dk/barolo-noi-2019-2410636",
-   "text": "94 point\nJames Suckling\n94 point\nRobert Parker’s Wine Advocate\nBarolo, Noi 2019\nVIRNA BORGOGNO, ITALIEN\n319,00 DKK v/6 stk.\n355,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/barolo-del-comune-la-morra-2021-2392336",
+   "text": "Barolo Del Comune La Morra 2021\nBOSCO AGOSTINO, ITALIEN\n299,00 DKK v/3 stk.\n335,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
@@ -1655,26 +1547,8 @@
    "hint": "nebbiolo"
   },
   {
-   "href": "https://www.jyskvin.dk/barbaresco-fausoni-2019-2346236",
-   "text": "97 point\nLuca Gardini\n96 point\nVinous / Antonio Galloni\nBarbaresco, Fausoni 2019\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n549,00 DKK v/2 stk.\n615,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/barbaresco-fausoni-2018-2332936",
-   "text": "95 point\nWine Enthusiast\n94 point\nRobert Parker’s Wine Advocate\nBarbaresco, Fausoni 2018\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n549,00 DKK v/2 stk.\n615,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/barbaresco-pajore-2019-2346436",
-   "text": "98+ point\nLuca Gardini\n95 point\nRobert Parker’s Wine Advocate\nBarbaresco, Pajoré 2019\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n549,00 DKK v/2 stk.\n615,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
    "href": "https://www.jyskvin.dk/barbaresco-basarin-2020-2362236",
-   "text": "96 point\nKerin O Keefe\n95 point\nJames Suckling\nBarbaresco, Basarin 2020\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n565,00 DKK v/2 stk.\n635,00 DKK v/1 stk.\nUdsolgt",
+   "text": "96 point\nKerin O Keefe\n95 point\nJames Suckling\nBarbaresco, Basarin 2020\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n565,00 DKK v/2 stk.\n635,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
@@ -1691,20 +1565,14 @@
    "hint": "nebbiolo"
   },
   {
+   "href": "https://www.jyskvin.dk/barbaresco-cott-2021-2372436",
+   "text": "97 point\nRobert Parker’s Wine Advocate\n97 point\nJeb Dunnuck\nBarbaresco, Cottá 2021\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n600,00 DKK v/2 stk.\n690,00 DKK v/1 stk.\nUdsolgt",
+   "countdown": null,
+   "hint": "nebbiolo"
+  },
+  {
    "href": "https://www.jyskvin.dk/barbaresco-cotta-2023-2398236",
    "text": "96 point\nJeb Dunnuck\n95 point\nVinous\nBarbaresco, Cottá 2023\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n600,00 DKK v/2 stk.\n690,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/barbaresco-cott-2021-2372436",
-   "text": "97 point\nRobert Parker’s Wine Advocate\n97 point\nJeb Dunnuck\nBarbaresco, Cottá 2021\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n600,00 DKK v/2 stk.\n690,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/barbaresco-fausoni-2021-2372636",
-   "text": "96+ point\nVinous\n96+ point\nJeb Dunnuck\nBarbaresco, Fausoni 2021\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n600,00 DKK v/2 stk.\n690,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
@@ -1715,20 +1583,14 @@
    "hint": "nebbiolo"
   },
   {
+   "href": "https://www.jyskvin.dk/barbaresco-fausoni-2021-2372636",
+   "text": "96+ point\nVinous\n96+ point\nJeb Dunnuck\nBarbaresco, Fausoni 2021\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n600,00 DKK v/2 stk.\n690,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "nebbiolo"
+  },
+  {
    "href": "https://www.jyskvin.dk/barbaresco-pajore-2023-2398536",
    "text": "96 point\nVinous\n95+ point\nJeb Dunnuck\nBarbaresco, Pajoré 2023\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n600,00 DKK v/2 stk.\n690,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/barolo-ginestra-casa-mate-2015-2190836",
-   "text": "97 point\nRobert Parker’s Wine Advocate\n96 point\nVinous / Antonio Galloni\nBarolo, Ginestra Casa Maté 2015\nELIO GRASSO, ITALIEN\n625,00 DKK v/2 stk.\n695,00 DKK v/1 stk.\nUdsolgt",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/barbaresco-curra-2019-2362536",
-   "text": "96 point\nRobert Parker’s Wine Advocate\n96 point\nDoctorwine\nBarbaresco, Curra 2019\nAZIENDA AGRICOLA SOTTIMANO, ITALIEN\n700,00 DKK v/2 stk.\n810,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
@@ -1763,26 +1625,26 @@
    "hint": "nebbiolo"
   },
   {
-   "href": "https://www.jyskvin.dk/barolo-gavarini-vigna-chiniera-2020-2375036",
-   "text": "97 point\nVinous\n99 point\nLuca Gardini\nBarolo, Gavarini Vigna Chiniera 2020\nELIO GRASSO, ITALIEN\n795,00 DKK v/2 stk.\n885,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "nebbiolo"
-  },
-  {
    "href": "https://www.jyskvin.dk/barolo-gavarini-vigna-chiniera-2021-2391636",
    "text": "98 point\nJeb Dunnuck\n96+ point\nRobert Parker’s Wine Adv...\nBarolo, Gavarini Vigna Chiniera 2021\nELIO GRASSO, ITALIEN\n795,00 DKK v/2 stk.\n885,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
   {
-   "href": "https://www.jyskvin.dk/barolo-ginestra-casa-mate-2020-2375136",
-   "text": "100 point\nLuca Gardini\n97 point\nVinous\nBarolo, Ginestra Casa Maté 2020\nELIO GRASSO, ITALIEN\n795,00 DKK v/2 stk.\n885,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/barolo-gavarini-vigna-chiniera-2020-2375036",
+   "text": "97 point\nVinous\n99 point\nLuca Gardini\nBarolo, Gavarini Vigna Chiniera 2020\nELIO GRASSO, ITALIEN\n795,00 DKK v/2 stk.\n885,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
   {
    "href": "https://www.jyskvin.dk/barolo-ginestra-casa-mate-2021-2391736",
    "text": "97 point\nRobert Parker’s Wine Advocate\n98 point\nJeb Dunnuck\nBarolo, Ginestra Casa Maté 2021\nELIO GRASSO, ITALIEN\n795,00 DKK v/2 stk.\n885,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "nebbiolo"
+  },
+  {
+   "href": "https://www.jyskvin.dk/barolo-ginestra-casa-mate-2020-2375136",
+   "text": "100 point\nLuca Gardini\n97 point\nVinous\nBarolo, Ginestra Casa Maté 2020\nELIO GRASSO, ITALIEN\n795,00 DKK v/2 stk.\n885,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
   },
@@ -1812,15 +1674,9 @@
   },
   {
    "href": "https://www.jyskvin.dk/barolo-riserva-runcot-2020-2404136",
-   "text": "Barolo Riserva, Rüncot 2020\nELIO GRASSO, ITALIEN\n1.795,00 DKK v/2 stk.\n1.995,00 DKK v/1 stk.",
+   "text": "98+ point\nVinous\n98+ point\nJeb Dunnuck\nBarolo Riserva, Rüncot 2020\nELIO GRASSO, ITALIEN\n1.795,00 DKK v/2 stk.\n1.995,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "nebbiolo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/trainara-etna-bianco-doc-2024-2399036",
-   "text": "93 point\nRobert Parker’s Wine Advocate\n92 point\nDecanter World Wine Awards\nTrainara Etna Bianco DOC 2024\nGENERAZIONE ALESSANDRO, ITALIEN\n179,00 DKK v/3 stk.\n259,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 40 min. 56 sek.",
-   "countdown": "2026-12-31 23:59:59",
-   "hint": "etna"
   },
   {
    "href": "https://www.jyskvin.dk/vignazza-etna-rosato-2023-2398836",
@@ -1841,20 +1697,20 @@
    "hint": "etna"
   },
   {
-   "href": "https://www.jyskvin.dk/camino-de-los-arrieros-2022-3187636",
-   "text": "Anbefalet\nRené Langdahl\nHoulbergs Vinblog\nCamino de los Arrieros 2022\nALVAR DE DIOS, SPANIEN\n175,00 DKK v/3 stk.\n205,00 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "jura"
-  },
-  {
    "href": "https://www.jyskvin.dk/camino-de-los-arrieros-2023-3204536",
    "text": "94 point\nJames Suckling\nUGENS VINHIT\nVinexpressen\nCamino de los Arrieros 2023\nALVAR DE DIOS, SPANIEN\n175,00 DKK v/3 stk.\n205,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "jura"
   },
   {
+   "href": "https://www.jyskvin.dk/camino-de-los-arrieros-2022-3187636",
+   "text": "Anbefalet\nRené Langdahl\nHoulbergs Vinblog\nCamino de los Arrieros 2022\nALVAR DE DIOS, SPANIEN\n175,00 DKK v/3 stk.\n205,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "jura"
+  },
+  {
    "href": "https://www.jyskvin.dk/domaine-de-la-croisee-comtoise-trousseau-les-boutasses-2023-1519636",
-   "text": "Domaine de la Croisée Comtoise, Trousseau…\nDOMAINE DE LA CROISÉE COMTOISE, FRANKRIG\n229,00 DKK v/3 stk.\n255,00 DKK v/1 stk.",
+   "text": "Domaine de la Croisée Comtoise, Trousseau…\nDOMAINE DE LA CROISÉE COMTOISE, FRANKRIG\n229,00 DKK v/3 stk.\n255,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "jura"
   },
@@ -1884,25 +1740,19 @@
   },
   {
    "href": "https://www.jyskvin.dk/matilda-nieves-2023-3185736",
-   "text": "Vinhjernen\nTESTVINDER\nDin Vin Guide\nMatilda Nieves 2023\nBODEGAS RECTORAL DE AMANDI, SPANIEN\n115,00 DKK v/6 stk.\n155,00 DKK v/1 stk.",
+   "text": "Vinhjernen\nVinbladet\nMatilda Nieves 2023\nBODEGAS RECTORAL DE AMANDI, SPANIEN\n115,00 DKK v/6 stk.\n155,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "galicien_bierzo"
   },
   {
    "href": "https://www.jyskvin.dk/godello-pasal-de-esile-2024-3130936",
-   "text": "Gastro\n94 point\nRasmus Christensen - Winewherever\nGodello, Pasal de Esile 2024\nBODEGAS RECTORAL DE AMANDI, SPANIEN\n145,00 DKK v/3 stk.\n165,00 DKK v/1 stk.",
+   "text": "Gastro\n94 point\nRasmus Christensen - Winewherever\nGodello, Pasal de Esile 2024\nBODEGAS RECTORAL DE AMANDI, SPANIEN\n145,00 DKK v/3 stk.\n165,00 DKK v/1 stk.\nUdsolgt",
    "countdown": null,
    "hint": "galicien_bierzo"
   },
   {
    "href": "https://www.jyskvin.dk/godello-2025-3199336",
-   "text": "91 point\nDecanter World Wine Awards\nGodello 2025\nJOAQUIN REBOLLEDO, SPANIEN\n149,95 DKK v/3 stk.\n169,95 DKK v/1 stk.",
-   "countdown": null,
-   "hint": "galicien_bierzo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/godello-2024-3188836",
-   "text": "Godello 2024\nJOAQUIN REBOLLEDO, SPANIEN\n149,95 DKK v/3 stk.\n169,95 DKK v/1 stk.\nUdsolgt",
+   "text": "91 point\nDecanter World Wine Awards\nGodello 2025\nJOAQUIN REBOLLEDO, SPANIEN\n149,00 DKK v/3 stk.\n169,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "galicien_bierzo"
   },
@@ -1937,12 +1787,6 @@
    "hint": "galicien_bierzo"
   },
   {
-   "href": "https://www.jyskvin.dk/el-rapolao-2023-3130736",
-   "text": "95 point\nTim Atkin\n94+ point\nRobert Parker’s Wine Adv...\nEl Rapolao 2023\nESTÉVEZ BODEGAS Y VIÑEDOS, SPANIEN\n225,00 DKK v/2 stk.\n289,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 40 min. 50 sek.",
-   "countdown": "2026-12-31 23:59:59",
-   "hint": "galicien_bierzo"
-  },
-  {
    "href": "https://www.jyskvin.dk/pal-de-la-vega-2023-3130836",
    "text": "Ugens vin\n94+ point\nRobert Parker’s Wine Adv...\nPal de la Vega 2023\nESTÉVEZ BODEGAS Y VIÑEDOS, SPANIEN\n245,00 DKK v/3 stk.\n275,00 DKK v/1 stk.",
    "countdown": null,
@@ -1961,20 +1805,14 @@
    "hint": "galicien_bierzo"
   },
   {
-   "href": "https://www.jyskvin.dk/mata-los-pardos-2023-3130636",
-   "text": "95 point\nRobert Parker’s Wine Advocate\n96 point\nGuia Gourmets\nMata Los Pardos 2023\nESTÉVEZ BODEGAS Y VIÑEDOS, SPANIEN\n259,00 DKK v/3 stk.\n289,00 DKK v/1 stk.",
+   "href": "https://www.jyskvin.dk/el-rapolao-2023-3130736",
+   "text": "95 point\nTim Atkin\n94+ point\nRobert Parker’s Wine Adv...\nEl Rapolao 2023\nESTÉVEZ BODEGAS Y VIÑEDOS, SPANIEN\n259,00 DKK v/3 stk.\n289,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "galicien_bierzo"
   },
   {
-   "href": "https://www.jyskvin.dk/cobrana-2022-3177736",
-   "text": "Gastro\n95 point\nRobert Parker’s Wine Advocate\nCobrana 2022\nVERONICA ORTEGA, SPANIEN\n295,00 DKK v/2 stk.\n395,00 DKK v/1 stk.\nTilbud\nDenne pris udløber om:\n30 dage 17 timer 40 min. 50 sek.",
-   "countdown": "2026-12-31 23:59:59",
-   "hint": "galicien_bierzo"
-  },
-  {
-   "href": "https://www.jyskvin.dk/tormenta-2022-3177636",
-   "text": "96 point\nRené Langdahl\n95 point\nRobert Parker’s Wine Advocate\nTormenta 2022\nVERONICA ORTEGA, SPANIEN\n349,00 DKK v/3 stk.\n389,00 DKK v/1 stk.\nUdsolgt",
+   "href": "https://www.jyskvin.dk/mata-los-pardos-2023-3130636",
+   "text": "95 point\nRobert Parker’s Wine Advocate\n96 point\nGuia Gourmets\nMata Los Pardos 2023\nESTÉVEZ BODEGAS Y VIÑEDOS, SPANIEN\n259,00 DKK v/3 stk.\n289,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "galicien_bierzo"
   },
@@ -1986,7 +1824,13 @@
   },
   {
    "href": "https://www.jyskvin.dk/cobrana-2023-3196436",
-   "text": "96+ point\nRobert Parker’s Wine Adv...\n96 point\nVinous\nCobrana 2023\nVERONICA ORTEGA, SPANIEN\n355,00 DKK v/3 stk.\n395,00 DKK v/1 stk.",
+   "text": "96+ point\nRobert Parker’s Wine Adv...\nUgens Bedste Vin\nDin Vin Guide\nCobrana 2023\nVERONICA ORTEGA, SPANIEN\n355,00 DKK v/3 stk.\n395,00 DKK v/1 stk.",
+   "countdown": null,
+   "hint": "galicien_bierzo"
+  },
+  {
+   "href": "https://www.jyskvin.dk/cobrana-2022-3177736",
+   "text": "Gastro\n95 point\nRobert Parker’s Wine Advocate\nCobrana 2022\nVERONICA ORTEGA, SPANIEN\n355,00 DKK v/3 stk.\n395,00 DKK v/1 stk.",
    "countdown": null,
    "hint": "galicien_bierzo"
   },
